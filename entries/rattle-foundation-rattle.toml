@@ -1,0 +1,16 @@
+id = "rattle-foundation-rattle"
+name = "rattle (Rattle Foundation)"
+ecosystem = "both"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["fork", "installer", "prebuilt", "reproducible-build", "windows", "linux", "antt"]
+repo = "https://github.com/rattle-foundation/rattle"
+description = "Independent volunteer continuation of Anthropic's Rattle, not affiliated with Anthropic. Compiler packages install with one line on Linux, where they prove, and on Windows, where they build and run programs but prove nothing. AnTT is included, and the Linux compiler can be rebuilt from source byte for byte."
+platforms = ["linux", "windows"]
+upstream_fork = "Compiler packages for Linux and Windows with a one-line installer, a first proof with one command, and a compiler that rebuilds from source byte for byte."
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork with prebuilt packages"
