@@ -1,0 +1,15 @@
+id = "krshs90-rattle-guard"
+name = "rattle-guard"
+ecosystem = "both"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["sarif", "code-scanning", "github-action", "static-analysis", "rust"]
+repo = "https://github.com/Krshs90/rattle-guard"
+description = "Zero-dependency Rust CLI and GitHub Marketplace action that runs 13 static checks across .rt, .antt, Bazel, and verdict axiom files without invoking AnTT. Supports git diff PR mode, TOML overrides, SARIF 2.1.0, and an offline HTML report."
+platforms = ["linux", "macos", "windows"]
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "Static analysis CLI and GitHub Action"
