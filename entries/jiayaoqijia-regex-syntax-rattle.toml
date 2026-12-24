@@ -1,0 +1,17 @@
+id = "jiayaoqijia-regex-syntax-rattle"
+name = "regex-syntax-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["regex", "parser", "character-classes"]
+repo = "https://github.com/jiayaoqijia/regex-syntax-rattle"
+description = "Parses regular expressions without panicking on any pattern, with proved character class algebra."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "regex_syntax_rattle"
+targets = ["//regex_syntax:regex_syntax"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-similar-rattle"
+name = "similar-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["diff", "myers"]
+repo = "https://github.com/jiayaoqijia/similar-rattle"
+description = "Myers diff for text and lists, proved to keep everything and never mark different parts as equal."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "similar_rattle"
+targets = ["//similar:similar"]
+
+[native]
+foreign_shims = false

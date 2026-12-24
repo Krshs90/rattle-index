@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-wav"
+name = "rattle-wav"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["wav", "pcm", "audio"]
+repo = "https://github.com/PraxisGrove/rattle-wav"
+description = "Reads and writes 16-bit WAV audio, generates test tones and measures level and zero crossings."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_wav"
+targets = ["//:rattle_wav"]
+
+[native]
+foreign_shims = false

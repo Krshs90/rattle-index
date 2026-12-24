@@ -1,0 +1,18 @@
+id = "omnet-systems-rattle-ds"
+name = "rattle-ds"
+ecosystem = "rattle"
+kind = "crate"
+category = "proof-libraries"
+tags = ["data-structures", "algorithms", "total-correctness"]
+repo = "https://github.com/omnet-systems/rattle-ds"
+description = "Library of data structures and algorithms, each proved to return the right answer and to finish."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

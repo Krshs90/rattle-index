@@ -1,0 +1,16 @@
+id = "qinwenshi-rattle"
+name = "rattle (qinwenshi)"
+ecosystem = "rattle"
+kind = "fork"
+category = "os-and-system"
+tags = ["esp32", "simulator", "embedded"]
+repo = "https://github.com/qinwenshi/rattle"
+description = "Fork with an experimental simulator of the ESP32-S3 chip and a small clock display that runs in it."
+platforms = []
+upstream_fork = "Adds an ESP32-S3 simulator"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

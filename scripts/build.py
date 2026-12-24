@@ -435,8 +435,8 @@ def ri(name, alt, size=18):
 
 
 def ri_small(name, alt=""):
-    """A small icon beside its own label in an entry line. Kept short: GitHub stops rendering a README at 500 KiB."""
-    return f'<img src="{README_ICON}/{name}.svg" height="14" align="absmiddle" alt="{h(alt)}">'
+    """A small icon beside its own label in an entry line. By reference: GitHub stops rendering a README at 500 KiB."""
+    return f"![{alt}][{name}]"
 
 
 def readme_entry(x):
@@ -459,7 +459,7 @@ def readme_entry(x):
     tail = f"<br><sub>{' · '.join(facts)}</sub>"
     unavailable = " **repository unavailable**" if not x["available"] else ""
     return (
-        f'- ![{eco}][{ECO_ICON.get(x["ecosystem"], "rattle")}] **[{md_escape(x["name"])}]({x["url"]})** '
+        f'- ![{eco}] **[{md_escape(x["name"])}]({x["url"]})** '
         f'{md_escape(x["description"])}{unavailable}{tail}'
     )
 
@@ -585,7 +585,8 @@ def write_readme(cats, entries, audit_doc, compat_doc, at):
         f"<sub>Generated {at}. Icons: [art/icons](art/icons), built by `art/build_icons.py`.</sub>",
     ]
     # Entry lines name their ecosystem icon by reference, which is far shorter than an <img> tag on each.
-    lines += ["", *(f'[{icon}]: {README_ICON}/{icon}.svg "{h(ECOS[eco])}"' for eco, icon in ECO_ICON.items())]
+    lines += ["", *(f'[{ECOS[eco]}]: {README_ICON}/{icon}.svg "{h(ECOS[eco])}"' for eco, icon in ECO_ICON.items())]
+    lines += [f"[{icon.stem}]: {README_ICON}/small/{icon.name}" for icon in sorted((ROOT / README_ICON / "small").glob("*.svg"))]
     text = "\n".join(lines) + "\n"
     size = len(text.encode("utf-8"))
     if size > README_LIMIT:

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-pe"
+name = "rattle-pe"
+ecosystem = "both"
+kind = "crate"
+category = "os-and-system"
+tags = ["pe", "coff", "windows", "dll"]
+repo = "https://github.com/PraxisGrove/rattle-pe"
+description = "Parses and builds Windows executables and DLLs, mapping virtual addresses and checking checksums."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_pe"
+targets = ["//:rattle_pe"]
+
+[native]
+foreign_shims = false

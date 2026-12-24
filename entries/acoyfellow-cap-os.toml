@@ -1,0 +1,15 @@
+id = "acoyfellow-cap-os"
+name = "cap-os"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["capabilities", "plan9", "webassembly", "microkernel"]
+repo = "https://github.com/acoyfellow/cap-os"
+description = "Experimental microkernel for web isolates built on five capability calls. Its session guard is a small proved Rattle module."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

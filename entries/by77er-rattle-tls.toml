@@ -1,0 +1,17 @@
+id = "by77er-rattle-tls"
+name = "rattle-tls (by77er)"
+ecosystem = "rattle"
+kind = "binding"
+category = "crypto-and-security"
+tags = ["tls13", "rustls", "aws-lc"]
+repo = "https://github.com/by77er/rattle-tls"
+description = "Thin TLS 1.3 layer over rustls and AWS-LC. Only the wrapper is proved, not the cryptography beneath it."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_tls"
+targets = ["//tls:rattle_tls"]
+
+[native]
+foreign_shims = false

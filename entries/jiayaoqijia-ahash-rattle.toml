@@ -1,0 +1,17 @@
+id = "jiayaoqijia-ahash-rattle"
+name = "ahash-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["ahash", "hash-map", "hasher"]
+repo = "https://github.com/jiayaoqijia/ahash-rattle"
+description = "Port of aHash's portable fallback for hash maps, with output proved to match a written definition."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "ahash_rattle"
+targets = ["//ahash:ahash"]
+
+[native]
+foreign_shims = false

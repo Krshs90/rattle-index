@@ -1,0 +1,17 @@
+id = "jiayaoqijia-cssparser-rattle"
+name = "cssparser-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["css", "tokenizer"]
+repo = "https://github.com/jiayaoqijia/cssparser-rattle"
+description = "Tokenizes CSS according to the Syntax 3 standard and proves that strings cannot be escaped from."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "cssparser_rattle"
+targets = ["//cssparser:cssparser"]
+
+[native]
+foreign_shims = false

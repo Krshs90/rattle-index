@@ -1,0 +1,17 @@
+id = "jiayaoqijia-cookie-rattle"
+name = "cookie-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["cookies", "http"]
+repo = "https://github.com/jiayaoqijia/cookie-rattle"
+description = "Small strict parser and writer for HTTP cookie pairs that checks its output by reading it back."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "cookie_rattle"
+targets = ["//cookie:cookie"]
+
+[native]
+foreign_shims = false

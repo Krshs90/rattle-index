@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-netflow"
+name = "rattle-netflow"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["ipfix", "netflow", "sflow"]
+repo = "https://github.com/PraxisGrove/rattle-netflow"
+description = "Collects and exports IPFIX flow records, and reads the headers of sFlow datagrams."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_netflow"
+targets = ["//:rattle_netflow"]
+
+[native]
+foreign_shims = false

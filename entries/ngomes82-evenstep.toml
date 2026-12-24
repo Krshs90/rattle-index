@@ -10,7 +10,7 @@ platforms = ["linux"]
 
 [build]
 system = "bazel"
-targets = ["//evenstep:evenstep"]
+targets = ["//evenstep/engine:evenstep"]
 subdir = "engine"
 in_tree = "evenstep"
 

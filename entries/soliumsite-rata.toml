@@ -1,0 +1,15 @@
+id = "soliumsite-rata"
+name = "Rata"
+ecosystem = "rattle"
+kind = "app"
+category = "compression-and-archives"
+tags = ["windows", "zstandard", "context-menu"]
+repo = "https://github.com/soliumsite/Rata"
+description = "Archiver for the Windows right-click menu that offers Zstandard or an engine derived from Rattle's zlib."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

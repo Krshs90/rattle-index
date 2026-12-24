@@ -1,0 +1,17 @@
+id = "jtrefry-rattle-trail"
+name = "rattle-trail"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["game", "multiplayer", "web-framework"]
+repo = "https://github.com/jtrefry/rattle-trail"
+description = "Online 3D game of hikers and snakes that doubles as the showcase for two of the author's web frameworks."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_trail_api"
+subdir = "api"
+
+[native]
+foreign_shims = false

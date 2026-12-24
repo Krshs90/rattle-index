@@ -1,0 +1,17 @@
+id = "by77er-rattle-service"
+name = "rattle-service"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["middleware", "rate-limiting", "authentication"]
+repo = "https://github.com/by77er/rattle-service"
+description = "Composable request layers such as limits, timeouts and logging, independent of protocol, with proofs about whole stacks."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_service"
+targets = ["//service:rattle_service"]
+
+[native]
+foreign_shims = false

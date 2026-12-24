@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-btree"
+name = "rattle-btree"
+ecosystem = "both"
+kind = "crate"
+category = "databases"
+tags = ["b-plus-tree", "index", "range-scan"]
+repo = "https://github.com/PraxisGrove/rattle-btree"
+description = "B+Tree index with adjustable fan-out, deletes, range scans and checksummed leaf pages."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_btree"
+targets = ["//:rattle_btree"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-time-rattle"
+name = "time-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["datetime", "calendar", "duration"]
+repo = "https://github.com/jiayaoqijia/time-rattle"
+description = "Calendar dates, clock times and durations, with arithmetic and formatting proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "time_rattle"
+targets = ["//time:time"]
+
+[native]
+foreign_shims = false

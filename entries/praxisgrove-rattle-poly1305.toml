@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-poly1305"
+name = "rattle-poly1305"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["poly1305", "mac"]
+repo = "https://github.com/PraxisGrove/rattle-poly1305"
+description = "One-time Poly1305 authenticator, usable in one call or on streamed data."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_poly1305"
+targets = ["//:rattle_poly1305"]
+
+[native]
+foreign_shims = false

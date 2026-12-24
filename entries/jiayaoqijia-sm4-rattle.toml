@@ -1,0 +1,17 @@
+id = "jiayaoqijia-sm4-rattle"
+name = "sm4-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["sm4", "block-cipher", "gm-t"]
+repo = "https://github.com/jiayaoqijia/sm4-rattle"
+description = "The Chinese national cipher SM4, proved from its standard. It does not run in constant time."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "sm4_rattle"
+targets = ["//sm4:sm4"]
+
+[native]
+foreign_shims = false

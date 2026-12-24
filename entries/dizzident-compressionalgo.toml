@@ -1,0 +1,16 @@
+id = "dizzident-compressionalgo"
+name = "CompressionAlgo"
+ecosystem = "rattle"
+kind = "app"
+category = "compression-and-archives"
+tags = ["lossless", "compression", "experiment"]
+repo = "https://github.com/Dizzident/CompressionAlgo"
+description = "Search for a good lossless compressor in Rattle, with three working parts that trade speed for size."
+platforms = []
+
+[build]
+system = "bazel"
+module = "compression_algo"
+
+[native]
+foreign_shims = false

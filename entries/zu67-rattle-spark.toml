@@ -1,0 +1,15 @@
+id = "zu67-rattle-spark"
+name = "rattle-spark"
+ecosystem = "rattle"
+kind = "tool"
+category = "databases"
+tags = ["apache-spark", "sql", "code-generation"]
+repo = "https://github.com/Zu67/rattle-spark"
+description = "Compiles a limited set of Spark SQL expressions down to native Rattle code. For research, not production."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

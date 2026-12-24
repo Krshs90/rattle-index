@@ -1,0 +1,15 @@
+id = "superflipbench-superflipbench"
+name = "superflipbench"
+ecosystem = "rattle"
+kind = "app"
+category = "benchmarks"
+tags = ["rubiks-cube", "solver", "referee"]
+repo = "https://github.com/superflipbench/superflipbench"
+description = "Contest for Rubik's Cube solvers in any language, judged by a referee program with a correctness proof."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

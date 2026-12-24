@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-midi"
+name = "rattle-midi"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["midi", "smf", "music"]
+repo = "https://github.com/PraxisGrove/rattle-midi"
+description = "Standard MIDI files, formats 0 and 1, with running status and variable-length timing."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_midi"
+targets = ["//:rattle_midi"]
+
+[native]
+foreign_shims = false

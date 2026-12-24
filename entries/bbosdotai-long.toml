@@ -1,0 +1,18 @@
+id = "bbosdotai-long"
+name = "long"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["desktop-app", "webview", "tauri"]
+repo = "https://github.com/BBOSdotAI/long"
+description = "Desktop app framework: a web page in the system's own web view talks to a backend written in Rattle."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

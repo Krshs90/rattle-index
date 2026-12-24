@@ -11,7 +11,7 @@ platforms = ["linux"]
 [build]
 system = "bazel"
 module = "sattle"
-targets = ["//:sattle"]
+targets = ["//:sattle_solver"]
 
 [native]
 foreign_shims = false

@@ -1,0 +1,16 @@
+id = "chibionos-anttscript"
+name = "AnTTScript"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["typescript", "frontend", "contracts"]
+repo = "https://github.com/Chibionos/AnTTScript"
+description = "Tries the language's contracts on TypeScript for web pages, with proof packs for popular component libraries."
+platforms = []
+upstream_fork = "Adds AnTTScript, contracts for TypeScript front ends"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

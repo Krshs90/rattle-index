@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-rlp"
+name = "rattle-rlp"
+ecosystem = "both"
+kind = "crate"
+category = "domain-specific"
+tags = ["rlp", "ssz", "ethereum"]
+repo = "https://github.com/PraxisGrove/rattle-rlp"
+description = "Ethereum serialization for both layers: canonical RLP and SSZ with its Merkle roots."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_rlp"
+targets = ["//:rattle_rlp"]
+
+[native]
+foreign_shims = false

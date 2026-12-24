@@ -1,0 +1,15 @@
+id = "jehadurre-rattle-erd"
+name = "rattle-erd"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["er-diagram", "sql", "prisma", "svg"]
+repo = "https://github.com/JehadurRE/rattle-erd"
+description = "Draws entity relationship diagrams from database schemas as SVG with one small program."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

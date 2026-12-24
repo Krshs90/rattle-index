@@ -1,0 +1,15 @@
+id = "plomado-rattleproject"
+name = "rattleproject"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["project-management", "cli", "workspace"]
+repo = "https://github.com/plomado/rattleproject"
+description = "Command line workspace for several projects at once, built on the author's task log."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

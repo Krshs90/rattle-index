@@ -1,0 +1,16 @@
+id = "christopherowen-rattle-arm64"
+name = "rattle-arm64"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["arm64", "linux", "machine-model"]
+repo = "https://github.com/christopherowen/rattle-arm64"
+description = "Fork that targets ARM64 Linux and compares its machine model with a real processor."
+platforms = []
+upstream_fork = "Adds ARM64 Linux programs and a machine model"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

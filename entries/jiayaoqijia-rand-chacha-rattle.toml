@@ -1,0 +1,17 @@
+id = "jiayaoqijia-rand-chacha-rattle"
+name = "rand_chacha-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["chacha", "csprng"]
+repo = "https://github.com/jiayaoqijia/rand_chacha-rattle"
+description = "Random generators built from ChaCha with 8, 12 or 20 rounds, all output proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rand_chacha_rattle"
+targets = ["//rand_chacha:rand_chacha"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-fst-rattle"
+name = "fst-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["fst", "ordered-map", "automata"]
+repo = "https://github.com/jiayaoqijia/fst-rattle"
+description = "Compact ordered maps and sets stored as automata, searchable in place and safe on damaged data."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "fst_rattle"
+targets = ["//fst:fst"]
+
+[native]
+foreign_shims = false

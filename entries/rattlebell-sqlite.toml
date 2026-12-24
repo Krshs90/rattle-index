@@ -1,0 +1,18 @@
+id = "rattlebell-sqlite"
+name = "sqlite"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["sqlite", "sql", "embedded"]
+repo = "https://github.com/rattlebell/sqlite"
+description = "SQL database that shares its file format with SQLite, translated in full so that no C remains."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

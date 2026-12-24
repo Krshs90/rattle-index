@@ -1,10 +1,10 @@
 id = "punnerud-rattle"
-name = "rattle (punnerud macOS fork)"
+name = "rattle-mpe"
 ecosystem = "rattle"
 kind = "fork"
 category = "compilers-and-vms"
 tags = ["macos", "arm64", "apple-silicon", "mach-o"]
-repo = "https://github.com/punnerud/rattle-macos"
+repo = "https://github.com/punnerud/rattle-mpe"
 description = "Work-in-progress fork porting Rattle to build and emit native Apple Silicon arm64 Mach-O binaries on macOS without Docker or Rosetta."
 platforms = ["macos"]
 upstream_fork = "Native arm64 macOS / Mach-O compiler port (proofs skipped in WIP)"

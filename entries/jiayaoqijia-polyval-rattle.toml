@@ -1,0 +1,17 @@
+id = "jiayaoqijia-polyval-rattle"
+name = "polyval-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["polyval", "ghash", "universal-hash"]
+repo = "https://github.com/jiayaoqijia/polyval-rattle"
+description = "The universal hashes behind AES-GCM and AES-GCM-SIV, proved from RFC 8452."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "polyval_rattle"
+targets = ["//polyval:polyval"]
+
+[native]
+foreign_shims = false

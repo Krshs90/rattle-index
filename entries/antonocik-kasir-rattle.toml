@@ -1,0 +1,15 @@
+id = "antonocik-kasir-rattle"
+name = "kasir-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["point-of-sale", "terminal", "indonesian"]
+repo = "https://github.com/antonocik/kasir-rattle"
+description = "Cash register for the terminal, in Indonesian, with a cart, discounts, tax, receipts and daily totals."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

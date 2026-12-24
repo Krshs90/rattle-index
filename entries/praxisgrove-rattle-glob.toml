@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-glob"
+name = "rattle-glob"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["glob", "gitignore", "pattern-matching"]
+repo = "https://github.com/PraxisGrove/rattle-glob"
+description = "Glob and .gitignore matching whose running time cannot blow up on hostile patterns."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_glob"
+targets = ["//:rattle_glob"]
+
+[native]
+foreign_shims = false

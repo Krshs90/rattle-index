@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-hpack"
+name = "rattle-hpack"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["hpack", "http2", "huffman"]
+repo = "https://github.com/PraxisGrove/rattle-hpack"
+description = "Header compression for HTTP/2, with both tables and the Huffman code."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_hpack"
+targets = ["//:rattle_hpack"]
+
+[native]
+foreign_shims = false

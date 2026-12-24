@@ -1,0 +1,17 @@
+id = "parithosh-rattle-ssz"
+name = "rattle-ssz"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["ethereum", "ssz", "merkleization"]
+repo = "https://github.com/parithosh/rattle-ssz"
+description = "Ethereum's SSZ encoding with proofs that the code follows a formal version of the specification."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_ssz"
+targets = ["//:ssz"]
+
+[native]
+foreign_shims = false

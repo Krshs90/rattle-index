@@ -1,0 +1,15 @@
+id = "xiaohuangbo-rattle-vs-rust-adventure"
+name = "Rattle-vs-Rust-adventure"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["game", "multiplayer", "chinese"]
+repo = "https://github.com/xiaohuangbo/Rattle-vs-Rust-adventure"
+description = "Multiplayer crab-fishing game in Chinese, with the original web client running on a Rattle server."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

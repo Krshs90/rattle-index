@@ -1,0 +1,15 @@
+id = "lovezm-rattle-wiki"
+name = "rattle-wiki"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["website", "chinese", "project-status"]
+repo = "https://github.com/lovezm/rattle-wiki"
+description = "Community site in Chinese that follows issues, commits and stars of the Rattle repository."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

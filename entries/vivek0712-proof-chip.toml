@@ -1,0 +1,15 @@
+id = "vivek0712-proof-chip"
+name = "proof-chip"
+ecosystem = "rattle"
+kind = "app"
+category = "compilers-and-vms"
+tags = ["risc-v", "fpga", "hardware-verification"]
+repo = "https://github.com/Vivek0712/proof-chip"
+description = "RISC-V processor written by an AI model and checked with riscv-formal, along with the path from Rattle to an FPGA."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

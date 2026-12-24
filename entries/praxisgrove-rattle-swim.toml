@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-swim"
+name = "rattle-swim"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["swim", "gossip", "membership"]
+repo = "https://github.com/PraxisGrove/rattle-swim"
+description = "Cluster membership by gossip: nodes suspect, refute and spread news of failures."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_swim"
+targets = ["//:rattle_swim"]
+
+[native]
+foreign_shims = false

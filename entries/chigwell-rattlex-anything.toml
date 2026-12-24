@@ -1,0 +1,15 @@
+id = "chigwell-rattlex-anything"
+name = "rattlex-anything"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["porting", "record-replay", "differential-testing"]
+repo = "https://github.com/chigwell/rattlex-anything"
+description = "Records calls to an existing interface and replays them against a new Rattlex version to find differences."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

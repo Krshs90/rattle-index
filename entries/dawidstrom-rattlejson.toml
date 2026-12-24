@@ -1,0 +1,17 @@
+id = "dawidstrom-rattlejson"
+name = "rattlejson (dawidstrom)"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["json", "streaming", "network"]
+repo = "https://github.com/dawidstrom/rattlejson"
+description = "Early JSON library that favours small messages and input arriving in pieces from the network."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattlejson"
+targets = ["//:rattlejson"]
+
+[native]
+foreign_shims = false

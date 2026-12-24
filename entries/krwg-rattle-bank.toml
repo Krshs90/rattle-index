@@ -1,0 +1,15 @@
+id = "krwg-rattle-bank"
+name = "rattle-bank"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["ledger", "bank", "contracts"]
+repo = "https://github.com/krwg/rattle-bank"
+description = "Practice project that keeps accounts and balances under proved contracts, explained in English and Russian."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

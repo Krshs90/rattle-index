@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bls12381"
+name = "rattle-bls12381"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["bls12-381", "pairing", "aggregate-signatures"]
+repo = "https://github.com/PraxisGrove/rattle-bls12381"
+description = "BLS12-381 field and curve arithmetic with the ate pairing, hashing support and signatures that can be aggregated."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bls12381"
+targets = ["//:rattle_bls12381"]
+
+[native]
+foreign_shims = false

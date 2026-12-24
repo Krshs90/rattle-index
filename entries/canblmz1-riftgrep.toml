@@ -1,0 +1,17 @@
+id = "canblmz1-riftgrep"
+name = "riftgrep"
+ecosystem = "rattle"
+kind = "app"
+category = "text-and-parsing"
+tags = ["grep", "gzip", "logs"]
+repo = "https://github.com/canblmz1/riftgrep"
+description = "Searches gzip-compressed log files directly, without unpacking them to disk or starting a separate gzip."
+platforms = []
+
+[build]
+system = "bazel"
+module = "riftgrep"
+targets = ["//crates/riftgrep:riftgrep"]
+
+[native]
+foreign_shims = false

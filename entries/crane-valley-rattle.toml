@@ -1,0 +1,16 @@
+id = "crane-valley-rattle"
+name = "rattle (crane-valley)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["windows", "git", "portable-paths"]
+repo = "https://github.com/crane-valley/rattle"
+description = "Fork that can be cloned with ordinary Git on Windows, after renaming files with reserved names."
+platforms = []
+upstream_fork = "Uses portable paths and publishes checked libraries"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

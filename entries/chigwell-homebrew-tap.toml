@@ -1,0 +1,15 @@
+id = "chigwell-homebrew-tap"
+name = "homebrew-tap"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["homebrew", "macos", "rattlex"]
+repo = "https://github.com/chigwell/homebrew-tap"
+description = "Homebrew formula that installs the Rattlex compiler with its matching standard library."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

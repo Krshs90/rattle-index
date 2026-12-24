@@ -1,0 +1,17 @@
+id = "jiayaoqijia-slotmap-rattle"
+name = "slotmap-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["slotmap", "generational-index"]
+repo = "https://github.com/jiayaoqijia/slotmap-rattle"
+description = "Storage with stable keys, where an old key provably never reaches somebody else's value."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "slotmap_rattle"
+targets = ["//slotmap:slotmap"]
+
+[native]
+foreign_shims = false

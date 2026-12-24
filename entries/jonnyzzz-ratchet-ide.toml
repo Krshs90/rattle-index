@@ -1,0 +1,15 @@
+id = "jonnyzzz-ratchet-ide"
+name = "ratchet-ide"
+ecosystem = "both"
+kind = "editor"
+category = "editor-support"
+tags = ["intellij", "ide", "blood"]
+repo = "https://github.com/jonnyzzz/ratchet-ide"
+description = "Development environment based on IntelliJ Community for Rattle, AnTT and Blood that leaves out every AI feature."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "editor plugin"

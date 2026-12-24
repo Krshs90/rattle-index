@@ -1,0 +1,17 @@
+id = "zeroae-antt-distributed"
+name = "antt-distributed"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "proof-libraries"
+tags = ["distributed-systems", "io-automata", "logical-clocks"]
+repo = "https://github.com/zeroae/antt-distributed"
+description = "Theory for reasoning about distributed systems: transition systems, I/O automata, channels and clocks."
+platforms = []
+
+[build]
+system = "antt"
+mount = "distributed"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false

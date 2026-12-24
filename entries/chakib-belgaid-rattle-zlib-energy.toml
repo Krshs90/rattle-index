@@ -1,0 +1,15 @@
+id = "chakib-belgaid-rattle-zlib-energy"
+name = "rattle-zlib-energy"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["energy", "rapl", "zlib"]
+repo = "https://github.com/chakib-belgaid/rattle-zlib-energy"
+description = "Measures how much energy a processor spends on proved zlib, compared with Rust and Python versions."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

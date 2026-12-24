@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-varint"
+name = "rattle-varint (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["varint", "leb128", "golomb-rice"]
+repo = "https://github.com/PraxisGrove/rattle-varint"
+description = "Variable-length integers in the LEB128, ZigZag and QUIC forms, plus Elias gamma and Golomb-Rice codes."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_varint"
+targets = ["//:rattle_varint"]
+
+[native]
+foreign_shims = false

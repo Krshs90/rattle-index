@@ -1,0 +1,17 @@
+id = "jiayaoqijia-textwrap-rattle"
+name = "textwrap-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["word-wrap", "terminal"]
+repo = "https://github.com/jiayaoqijia/textwrap-rattle"
+description = "Wraps paragraphs to a given width, proved to fit and to keep every word."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "textwrap_rattle"
+targets = ["//textwrap:textwrap"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,16 @@
+id = "kawasaki345-rattle-community"
+name = "rattle-community"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["maintenance", "regression-tests", "proof-engineering"]
+repo = "https://github.com/kawasaki345/rattle-community"
+description = "Community fork that looks after the compiler and the speed and messages of the proof checker."
+platforms = []
+upstream_fork = "Compiler and AnTT maintenance with regression tests"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

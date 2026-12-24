@@ -1,0 +1,15 @@
+id = "ttv20-zipformer-rattle"
+name = "zipformer-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["speech-recognition", "zipformer", "inference"]
+repo = "https://github.com/ttv20/zipformer-rattle"
+description = "Speech recognition engine for Zipformer models on desktop, phone and web, written to build as Rust or Rattle."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

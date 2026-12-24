@@ -1,0 +1,17 @@
+id = "ry8h-discord-rt"
+name = "discord.rt"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["discord", "bot", "websocket"]
+repo = "https://github.com/ry8h/discord.rt"
+description = "Library for Discord bots with an interface like discord.js. The author does not call it ready for production."
+platforms = []
+
+[build]
+system = "bazel"
+module = "discord_rt"
+targets = ["//:discord"]
+
+[native]
+foreign_shims = false

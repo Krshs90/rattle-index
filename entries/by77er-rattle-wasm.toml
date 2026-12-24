@@ -1,0 +1,15 @@
+id = "by77er-rattle-wasm"
+name = "rattle-wasm"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["webassembly", "backend", "compiler-correctness"]
+repo = "https://github.com/by77er/rattle-wasm"
+description = "Compiles Rattle to WebAssembly and proves that a module keeps the program's claim if its host behaves as stated."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

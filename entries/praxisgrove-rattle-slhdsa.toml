@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-slhdsa"
+name = "rattle-slhdsa"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["slh-dsa", "post-quantum", "sphincs"]
+repo = "https://github.com/PraxisGrove/rattle-slhdsa"
+description = "Hash-based signatures of FIPS 205 in two fast 128-bit parameter sets."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_slhdsa"
+targets = ["//:rattle_slhdsa"]
+
+[native]
+foreign_shims = false

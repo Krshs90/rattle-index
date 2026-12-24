@@ -1,0 +1,18 @@
+id = "jdot-dev-rattleroute"
+name = "rattleroute"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["openrouter", "llm-gateway", "policy"]
+repo = "https://github.com/jdot-dev/rattleroute"
+description = "Local gateway in Rust that decides which model provider a prompt may reach. Rattle can check its policy."
+platforms = []
+
+[build]
+system = "bazel"
+module = "hk_policy"
+targets = ["//:hk_reservation", "//shadow:policy_shadow"]
+subdir = "rattle"
+
+[native]
+foreign_shims = false

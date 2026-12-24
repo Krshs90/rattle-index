@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ring"
+name = "rattle-ring"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["consistent-hashing", "maglev", "load-balancing"]
+repo = "https://github.com/PraxisGrove/rattle-ring"
+description = "Four ways to spread keys over servers with little movement: jump, Maglev, rendezvous and a virtual-node ring."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ring"
+targets = ["//:rattle_ring"]
+
+[native]
+foreign_shims = false

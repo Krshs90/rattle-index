@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-nlp"
+name = "rattle-nlp"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["stemming", "tf-idf", "string-search"]
+repo = "https://github.com/PraxisGrove/rattle-nlp"
+description = "Text search basics: word stemming, sound-alike codes, TF-IDF ranking and fast substring search."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_nlp"
+targets = ["//:rattle_nlp"]
+
+[native]
+foreign_shims = false

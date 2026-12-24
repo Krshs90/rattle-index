@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-fenwick"
+name = "rattle-fenwick"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["fenwick-tree", "segment-tree", "prefix-sum"]
+repo = "https://github.com/PraxisGrove/rattle-fenwick"
+description = "Fenwick tree with lower-bound search and a segment tree with lazy range updates."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_fenwick"
+targets = ["//:rattle_fenwick"]
+
+[native]
+foreign_shims = false

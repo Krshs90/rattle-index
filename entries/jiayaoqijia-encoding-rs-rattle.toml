@@ -1,0 +1,17 @@
+id = "jiayaoqijia-encoding-rs-rattle"
+name = "encoding_rs-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["character-encoding", "whatwg", "shift-jis"]
+repo = "https://github.com/jiayaoqijia/encoding_rs-rattle"
+description = "All forty legacy and modern text encodings that browsers support, proved against the WHATWG standard."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "encoding_rs_rattle"
+targets = ["//encoding_rs:encoding_rs"]
+
+[native]
+foreign_shims = false

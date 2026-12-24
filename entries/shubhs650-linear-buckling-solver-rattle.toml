@@ -1,0 +1,16 @@
+id = "shubhs650-linear-buckling-solver-rattle"
+name = "linear-buckling-solver-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["finite-elements", "buckling", "eigenvalues"]
+repo = "https://github.com/shubhs650/linear-buckling-solver-rattle"
+description = "Finds the loads at which a structure buckles, using finite elements coded from first principles."
+platforms = []
+
+[build]
+system = "bazel"
+module = "lbs"
+
+[native]
+foreign_shims = false

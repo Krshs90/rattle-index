@@ -1,0 +1,16 @@
+id = "anyrouterhq-rattle"
+name = "rattle (AnyRouterHQ)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["github-actions", "bootstrap", "ci"]
+repo = "https://github.com/AnyRouterHQ/rattle"
+description = "Fork that bootstraps the compiler in split CI jobs so that it fits into the time limit."
+platforms = []
+upstream_fork = "Adds a split bootstrap workflow"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

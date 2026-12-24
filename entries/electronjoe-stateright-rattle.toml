@@ -1,0 +1,17 @@
+id = "electronjoe-stateright-rattle"
+name = "stateright-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "verification-and-auditing"
+tags = ["model-checking", "distributed-systems", "stateright"]
+repo = "https://github.com/electronjoe/stateright-rattle"
+description = "Explores every reachable state of a protocol to find broken rules, after the Rust tool Stateright."
+platforms = []
+
+[build]
+system = "bazel"
+module = "stateright_rattle"
+targets = ["//stateright:stateright"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,16 @@
+id = "shoal-rat-rattle-ml"
+name = "rattle-ml"
+ecosystem = "rattle"
+kind = "fork"
+category = "math-and-science"
+tags = ["machine-learning", "ai-agents", "research"]
+repo = "https://github.com/shoal-rat/rattle-ml"
+description = "Edition for machine learning research, with reference experiments that tell an agent whether a change helped."
+platforms = []
+upstream_fork = "Adds machine learning kernels and experiments"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

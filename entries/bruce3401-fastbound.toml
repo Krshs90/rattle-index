@@ -1,0 +1,18 @@
+id = "bruce3401-fastbound"
+name = "fastbound"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["geofencing", "geometry", "gps"]
+repo = "https://github.com/bruce3401/fastbound"
+description = "Tells whether a path between two positions could have crossed a rectangular fence. Written in Rust, with its arithmetic proved in AnTT."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-dsu"
+name = "rattle-dsu"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["union-find", "rollback", "graph"]
+repo = "https://github.com/PraxisGrove/rattle-dsu"
+description = "Union-find in three forms: plain, weighted for difference constraints, and one that can undo merges."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_dsu"
+targets = ["//:rattle_dsu"]
+
+[native]
+foreign_shims = false

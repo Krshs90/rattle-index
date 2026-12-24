@@ -1,0 +1,17 @@
+id = "jiayaoqijia-gguf-rattle"
+name = "gguf-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["gguf", "llm", "model-format"]
+repo = "https://github.com/jiayaoqijia/gguf-rattle"
+description = "Opens GGUF model files and proves that malformed ones cannot cause a panic or a stray offset."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "gguf_rattle"
+targets = ["//gguf:gguf"]
+
+[native]
+foreign_shims = false

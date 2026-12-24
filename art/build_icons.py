@@ -10,6 +10,7 @@ Outputs
                                   #d-name (duotone) for category and page tiles
     art/icons/<name>.svg          single icons, for reuse anywhere
     .github/assets/icons/<name>.svg   README icons in mid tones that read on light and dark GitHub
+    .github/assets/icons/small/<name>.svg   the ones in README entry lines, where Markdown cannot set a size
 
     python art/build_icons.py [path to an unpacked @phosphor-icons/core/assets]
 
@@ -123,6 +124,8 @@ ICONS = {
     "shield": "shield-check",
     "grid": "squares-four",
 }
+SMALL = ["star", "warn", "archived", "end-to-end", "antt-proved", "with-axioms", "antt-with-axioms", "memory-safe",
+         "partial", "unproved", "pass", "axioms", "code", "fail", "timeout"]
 DUOTONE = [*CATEGORIES, "users", "user", "chart", "info"]
 
 SITE = {k: f"var(--i-{k},currentColor)" for k in ("accent", "ok", "bad", "warn", "info", "mute", "part")}
@@ -161,10 +164,10 @@ def single(name):
             f'fill="{PLAIN[spec(name)[1]]}">{glyph(name)}</svg>\n')
 
 
-def readme(name):
+def readme(name, size=20):
     # Categories and ecosystems carry the brand colour; GitHub's theme cannot be detected from an <img>.
     role = spec(name)[1] or ("accent" if name in CATEGORIES or name in OWN else None)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" '
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 256 256" '
             f'fill="{README[role]}">{glyph(name)}</svg>\n')
 
 
@@ -182,13 +185,16 @@ def main():
     (ROOT / "web" / "icons.svg").write_text(sprite(), encoding="utf-8")
     single_dir = ROOT / "art" / "icons"
     tile_dir = ROOT / ".github" / "assets" / "icons"
-    for d in (single_dir, tile_dir):
+    small_dir = tile_dir / "small"
+    for d in (single_dir, tile_dir, small_dir):
         d.mkdir(parents=True, exist_ok=True)
         for old in d.glob("*.svg"):
             old.unlink()
     for n in ICONS:
         (single_dir / f"{n}.svg").write_text(single(n), encoding="utf-8")
         (tile_dir / f"{n}.svg").write_text(readme(n), encoding="utf-8")
+    for n in SMALL:
+        (small_dir / f"{n}.svg").write_text(readme(n, 14), encoding="utf-8")
     print(f"{len(ICONS)} icons -> web/icons.svg, art/icons/, .github/assets/icons/")
 
 

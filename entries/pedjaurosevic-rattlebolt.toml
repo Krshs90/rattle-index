@@ -1,0 +1,15 @@
+id = "pedjaurosevic-rattlebolt"
+name = "rattlebolt"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["claude-code", "hooks", "reward-hacking"]
+repo = "https://github.com/pedjaurosevic/rattlebolt"
+description = "Blocks a coding agent from declaring work done until a proved gate and a small local model agree."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,15 @@
+id = "archiet-ltd-archiet-guard"
+name = "archiet-guard"
+ecosystem = "rattle"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["requirements", "traceability", "ci"]
+repo = "https://github.com/Archiet-Ltd/archiet-guard"
+description = "Continuous integration check that lists the requirements nobody has covered with a contract or a test."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,15 @@
+id = "second-state-rattle-wasm"
+name = "rattle-wasm (second-state)"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["webassembly", "wasmedge", "wasi"]
+repo = "https://github.com/second-state/rattle-wasm"
+description = "Early tooling for running Rattle in WasmEdge. The authors have retired it and moved the work to their fork."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

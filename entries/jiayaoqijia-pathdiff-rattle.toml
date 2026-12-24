@@ -1,0 +1,17 @@
+id = "jiayaoqijia-pathdiff-rattle"
+name = "pathdiff-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["path", "relative-path"]
+repo = "https://github.com/jiayaoqijia/pathdiff-rattle"
+description = "Works out the relative path between two Linux paths, proved for any pair."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "pathdiff_rattle"
+targets = ["//pathdiff:pathdiff"]
+
+[native]
+foreign_shims = false

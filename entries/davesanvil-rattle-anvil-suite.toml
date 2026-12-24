@@ -1,0 +1,17 @@
+id = "davesanvil-rattle-anvil-suite"
+name = "rattle-anvil-suite"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["engineering", "stl", "g-code", "tolerances"]
+repo = "https://github.com/davesanvil/rattle-anvil-suite"
+description = "Engineering helpers that check tolerance stacks, STL meshes and G-code limits, among other things."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_anvil_suite"
+targets = ["//crates/datumlock-rt:datumlock_rt", "//crates/anvil-tolstack:anvil_tolstack", "//crates/rattle-coldgate:rattle_coldgate", "//crates/rattle-gcode-guard:rattle_gcode_guard"]
+
+[native]
+foreign_shims = false

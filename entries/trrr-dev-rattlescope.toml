@@ -1,0 +1,15 @@
+id = "trrr-dev-rattlescope"
+name = "RattleScope"
+ecosystem = "antt"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["performance", "proof-checking", "reports"]
+repo = "https://github.com/trrr-dev/RattleScope"
+description = "Reads AnTT's timing reports and compares two runs to show where checking became slower."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

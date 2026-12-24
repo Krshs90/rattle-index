@@ -1,0 +1,18 @@
+id = "draht-dev-rattle-webserver"
+name = "rattle-webserver"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["http-server", "http1", "rattlebell"]
+repo = "https://github.com/draht-dev/rattle-webserver"
+description = "HTTP/1.1 server split into small packages for messages, wire format and transport."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

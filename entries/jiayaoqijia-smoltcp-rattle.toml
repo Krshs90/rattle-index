@@ -1,0 +1,17 @@
+id = "jiayaoqijia-smoltcp-rattle"
+name = "smoltcp-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["tcp-ip", "embedded", "sockets"]
+repo = "https://github.com/jiayaoqijia/smoltcp-rattle"
+description = "Network stack for embedded devices with proofs for its TCP, UDP and ICMP sockets."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "smoltcp_rattle"
+targets = ["//smoltcp:smoltcp"]
+
+[native]
+foreign_shims = false

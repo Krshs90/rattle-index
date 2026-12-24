@@ -1,0 +1,15 @@
+id = "jalilsynth-proofgap-mlkem"
+name = "proofgap-mlkem"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "verification-and-auditing"
+tags = ["ml-kem", "mutation-testing", "post-quantum"]
+repo = "https://github.com/JalilSynth/proofgap-mlkem"
+description = "Puts the same 18 bugs into three proved ML-KEM libraries and counts how many each set of proofs catches."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

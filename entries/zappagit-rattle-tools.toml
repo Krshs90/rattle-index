@@ -1,0 +1,15 @@
+id = "zappagit-rattle-tools"
+name = "rattle-tools (ZappaGit)"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["prove-loop", "python", "json"]
+repo = "https://github.com/ZappaGit/rattle-tools"
+description = "Python helper that shortens the edit and prove cycle and can answer in JSON."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

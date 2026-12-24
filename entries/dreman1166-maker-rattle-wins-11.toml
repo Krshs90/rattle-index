@@ -1,0 +1,15 @@
+id = "dreman1166-maker-rattle-wins-11"
+name = "Rattle-Wins-11"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["windows", "compiler-port", "backend"]
+repo = "https://github.com/dreman1166-maker/Rattle-Wins-11"
+description = "Port of the compiler that runs on Windows and produces programs for it. No proofs are included."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

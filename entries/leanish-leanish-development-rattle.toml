@@ -1,0 +1,15 @@
+id = "leanish-leanish-development-rattle"
+name = "leanish-development-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "toolchains-and-builds"
+tags = ["dependencies", "supply-chain", "cli"]
+repo = "https://github.com/leanish/leanish-development-rattle"
+description = "Rewrite of a dependency-guarding tool, made to see whether such a tool can be proved instead of tested."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

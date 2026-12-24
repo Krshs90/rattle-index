@@ -1,0 +1,15 @@
+id = "dbwls99706-flutter-inlay"
+name = "flutter-inlay"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["animation", "svg", "webassembly"]
+repo = "https://github.com/dbwls99706/flutter-inlay"
+description = "Browser editor that cuts artwork into pieces and animates them into other shapes, then exports HTML or SVG."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

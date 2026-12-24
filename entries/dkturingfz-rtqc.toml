@@ -1,0 +1,15 @@
+id = "dkturingfz-rtqc"
+name = "rtqc"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["bioinformatics", "fastq", "quality-control"]
+repo = "https://github.com/dkturingfz/rtqc"
+description = "Quality control for DNA sequencing files that covers FastQC's twelve modules, with its main statistics proved."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

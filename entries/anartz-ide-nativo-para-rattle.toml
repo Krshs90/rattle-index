@@ -1,0 +1,15 @@
+id = "anartz-ide-nativo-para-rattle"
+name = "ide-nativo-para-rattle"
+ecosystem = "rattle"
+kind = "editor"
+category = "editor-support"
+tags = ["ide", "spanish", "native-app"]
+repo = "https://github.com/anartz/ide-nativo-para-rattle"
+description = "Desktop development environment for Rattle and AnTT, written in Spanish first and also available in English."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "editor plugin"

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ldap"
+name = "rattle-ldap"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["ldap", "directory", "search-filter"]
+repo = "https://github.com/PraxisGrove/rattle-ldap"
+description = "LDAPv3 messages, plus a parser and evaluator for its search filters."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ldap"
+targets = ["//:rattle_ldap"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "querygraph-grotto"
+name = "grotto"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["docker", "prover", "launcher"]
+repo = "https://github.com/querygraph/grotto"
+description = "Rust library that downloads Rattle's prover, checks it and starts it in Docker for other tools."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

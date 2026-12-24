@@ -1,0 +1,17 @@
+id = "jiayaoqijia-quick-xml-rattle"
+name = "quick-xml-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["xml", "pull-parser", "namespaces"]
+repo = "https://github.com/jiayaoqijia/quick-xml-rattle"
+description = "Streaming XML reader and writer aware of namespaces, meant for trusted input and not a full validator."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "quick_xml_rattle"
+targets = ["//quick_xml:quick_xml"]
+
+[native]
+foreign_shims = false

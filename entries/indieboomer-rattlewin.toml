@@ -1,0 +1,15 @@
+id = "indieboomer-rattlewin"
+name = "rattlewin"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["windows", "pe", "code-generation"]
+repo = "https://github.com/indieboomer/rattlewin"
+description = "Produces tiny Windows programs that need no C runtime, such as a 3D maze of a few kilobytes."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

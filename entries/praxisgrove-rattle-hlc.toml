@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-hlc"
+name = "rattle-hlc"
+ecosystem = "both"
+kind = "crate"
+category = "domain-specific"
+tags = ["logical-clock", "vector-clock", "distributed-systems"]
+repo = "https://github.com/PraxisGrove/rattle-hlc"
+description = "Clocks for ordering events across machines: hybrid logical, Lamport and vector clocks."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_hlc"
+targets = ["//:rattle_hlc"]
+
+[native]
+foreign_shims = false

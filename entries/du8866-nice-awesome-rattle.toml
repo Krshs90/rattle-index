@@ -1,0 +1,15 @@
+id = "du8866-nice-awesome-rattle"
+name = "awesome-rattle"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["awesome-list", "chinese", "resources"]
+repo = "https://github.com/DU8866-nice/awesome-rattle"
+description = "Annotated list of Rattle projects and documents in Chinese and English, screened for phishing."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "curated link list"

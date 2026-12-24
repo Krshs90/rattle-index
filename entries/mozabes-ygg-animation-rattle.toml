@@ -1,0 +1,15 @@
+id = "mozabes-ygg-animation-rattle"
+name = "ygg-animation-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["animation", "webgpu", "webassembly"]
+repo = "https://github.com/mozabes/ygg-animation-rattle"
+description = "Web player for ygg-animation files that draws with WebGPU and aims to handle heavy files faster than the original."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

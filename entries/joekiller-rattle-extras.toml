@@ -1,0 +1,17 @@
+id = "joekiller-rattle-extras"
+name = "rattle-extras"
+ecosystem = "rattle"
+kind = "crate"
+category = "proof-libraries"
+tags = ["operators", "enums", "sha1", "base64"]
+repo = "https://github.com/joekiller/rattle-extras"
+description = "Assorted helper crates, for instance for operators on borrowed values and named enums, that grew out of a game data port."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_extras"
+targets = ["//op_ex:op_ex", "//digest:digest", "//keyvalues:keyvalues", "//repr_enum:repr_enum"]
+
+[native]
+foreign_shims = false

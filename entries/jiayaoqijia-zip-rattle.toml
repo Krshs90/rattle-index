@@ -1,0 +1,17 @@
+id = "jiayaoqijia-zip-rattle"
+name = "zip-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["zip", "deflate", "archive"]
+repo = "https://github.com/jiayaoqijia/zip-rattle"
+description = "ZIP archives with stored or deflated files; sizes, limits and checksums are proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "zip_rattle"
+targets = ["//zip:zip"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "tracework1-charmer"
+name = "Charmer"
+ecosystem = "rattle"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["contracts", "node.js", "counterexamples"]
+repo = "https://github.com/Tracework1/Charmer"
+description = "Shows which wrong programs a contract would still accept, using only Node and no compiler."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

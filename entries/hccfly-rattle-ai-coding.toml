@@ -1,0 +1,15 @@
+id = "hccfly-rattle-ai-coding"
+name = "rattle-ai-coding"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["chinese", "article", "formal-verification"]
+repo = "https://github.com/Hccfly/rattle-ai-coding"
+description = "Article in Chinese on what formal verification could change for code written by AI agents."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

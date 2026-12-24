@@ -1,0 +1,15 @@
+id = "eigmax-prove-rattle"
+name = "prove-rattle"
+ecosystem = "rattle"
+kind = "tool"
+category = "crypto-and-security"
+tags = ["zero-knowledge", "zkvm", "ziren"]
+repo = "https://github.com/eigmax/prove-rattle"
+description = "Produces zero-knowledge proofs that a Rattle program ran as claimed, on top of the Ziren virtual machine."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

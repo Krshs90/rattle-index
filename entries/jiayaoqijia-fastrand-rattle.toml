@@ -1,0 +1,17 @@
+id = "jiayaoqijia-fastrand-rattle"
+name = "fastrand-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["prng", "shuffle"]
+repo = "https://github.com/jiayaoqijia/fastrand-rattle"
+description = "Quick non-cryptographic random numbers whose ranges and shuffles are proved for any seed."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "fastrand_rattle"
+targets = ["//fastrand:fastrand"]
+
+[native]
+foreign_shims = false

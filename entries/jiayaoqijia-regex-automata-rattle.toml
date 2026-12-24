@@ -1,0 +1,17 @@
+id = "jiayaoqijia-regex-automata-rattle"
+name = "regex-automata-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["regex", "automata"]
+repo = "https://github.com/jiayaoqijia/regex-automata-rattle"
+description = "Regular expression matcher that finds the leftmost match, if any exists, within a bounded number of steps."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "regex_automata_rattle"
+targets = ["//regex_automata:regex_automata"]
+
+[native]
+foreign_shims = false

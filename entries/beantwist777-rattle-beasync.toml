@@ -1,0 +1,18 @@
+id = "beantwist777-rattle-beasync"
+name = "rattle-beasync"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["async-runtime", "scheduler"]
+repo = "https://github.com/beantwist777/rattle-beasync"
+description = "Asynchronous runtime that comes with tests and one example, laid out like the rattlebell fundamentals."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

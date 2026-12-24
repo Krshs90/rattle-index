@@ -1,0 +1,15 @@
+id = "bndrwe-rattlecompiler"
+name = "rattlecompiler"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["prebuilt-compiler", "download"]
+repo = "https://github.com/Bndrwe/rattlecompiler"
+description = "Ready-made copy of the compiler, so you can skip the build that takes hours."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

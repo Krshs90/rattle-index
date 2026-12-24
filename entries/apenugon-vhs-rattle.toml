@@ -1,0 +1,15 @@
+id = "apenugon-vhs-rattle"
+name = "vhs-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["terminal-recording", "gif", "demo"]
+repo = "https://github.com/apenugon/vhs-rattle"
+description = "Plays terminal demo scripts in the style of VHS and saves them as animated GIFs, with no browser involved."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

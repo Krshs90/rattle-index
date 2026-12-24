@@ -1,0 +1,15 @@
+id = "leeehh-rcore-rattle-root"
+name = "rCore-rattle-root"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["risc-v", "kernel", "rcore", "chinese"]
+repo = "https://github.com/leeehh/rCore-rattle-root"
+description = "Verifies the logic of the rCore teaching kernel with Rattle while the same source builds for RISC-V."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

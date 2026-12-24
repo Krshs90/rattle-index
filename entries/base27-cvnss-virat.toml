@@ -1,0 +1,16 @@
+id = "base27-cvnss-virat"
+name = "virat"
+ecosystem = "rattle"
+kind = "fork"
+category = "learning"
+tags = ["vietnamese", "documentation", "translation"]
+repo = "https://github.com/Base27-CVNSS/virat"
+description = "Vietnamese edition of the Rattle documentation with its own website."
+platforms = []
+upstream_fork = "Translates the documentation to Vietnamese"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

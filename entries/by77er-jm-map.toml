@@ -1,0 +1,17 @@
+id = "by77er-jm-map"
+name = "jm-map"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["minecraft", "map", "web-server"]
+repo = "https://github.com/by77er/jm-map"
+description = "Browser map of a running Minecraft world, assembled from what its players see and served by a Rattle program."
+platforms = []
+
+[build]
+system = "bazel"
+module = "jm_map"
+targets = ["//:jm_map"]
+
+[native]
+foreign_shims = false

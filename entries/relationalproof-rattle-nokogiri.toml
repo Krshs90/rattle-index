@@ -1,0 +1,17 @@
+id = "relationalproof-rattle-nokogiri"
+name = "rattle-nokogiri"
+ecosystem = "rattle"
+kind = "binding"
+category = "interop"
+tags = ["ruby", "nokogiri", "xml"]
+repo = "https://github.com/relationalproof/rattle-nokogiri"
+description = "Experimental native backend that lets Ruby's Nokogiri search XML through a Rattle library."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_nokogiri"
+targets = ["//axis:xmlaxis", "//html:htmlscan", "//native:rnbridge"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-rtsp"
+name = "rattle-rtsp"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["rtsp", "rtp", "streaming"]
+repo = "https://github.com/PraxisGrove/rattle-rtsp"
+description = "Controls media streams over RTSP and handles the RTP and RTCP packets that carry them."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_rtsp"
+targets = ["//:rattle_rtsp"]
+
+[native]
+foreign_shims = false

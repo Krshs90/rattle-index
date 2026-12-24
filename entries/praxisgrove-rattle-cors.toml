@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-cors"
+name = "rattle-cors"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["cors", "csp", "hsts", "cookies"]
+repo = "https://github.com/PraxisGrove/rattle-cors"
+description = "Browser-facing security policy for servers: CORS preflight decisions, HSTS and CSP headers, and strict cookies."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_cors"
+targets = ["//:rattle_cors"]
+
+[native]
+foreign_shims = false

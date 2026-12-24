@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ftp"
+name = "rattle-ftp"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["ftp", "ftps", "mlsd"]
+repo = "https://github.com/PraxisGrove/rattle-ftp"
+description = "Client-side FTP parsing: multi-line replies, passive-mode addresses and machine-readable listings."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ftp"
+targets = ["//:rattle_ftp"]
+
+[native]
+foreign_shims = false

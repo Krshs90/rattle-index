@@ -1,0 +1,17 @@
+id = "jiayaoqijia-safetensors-rattle"
+name = "safetensors-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["safetensors", "machine-learning", "model-format"]
+repo = "https://github.com/jiayaoqijia/safetensors-rattle"
+description = "Reads and writes model weights; a proof shows only valid files are accepted."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "safetensors_rattle"
+targets = ["//safetensors:safetensors"]
+
+[native]
+foreign_shims = false

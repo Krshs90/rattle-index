@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-arena"
+name = "rattle-arena (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "os-and-system"
+tags = ["slotmap", "string-interner", "lru"]
+repo = "https://github.com/PraxisGrove/rattle-arena"
+description = "Index-based containers without unsafe code: a slot map with generation checks, a string interner and a linked list for LRU caches."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_arena"
+targets = ["//:rattle_arena"]
+
+[native]
+foreign_shims = false

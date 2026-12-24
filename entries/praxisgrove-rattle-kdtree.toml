@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-kdtree"
+name = "rattle-kdtree"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["kd-tree", "quadtree", "nearest-neighbor"]
+repo = "https://github.com/PraxisGrove/rattle-kdtree"
+description = "Spatial search with a k-d tree for nearest points and a quadtree for rectangles."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_kdtree"
+targets = ["//:rattle_kdtree"]
+
+[native]
+foreign_shims = false

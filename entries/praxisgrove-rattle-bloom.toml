@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bloom"
+name = "rattle-bloom (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "databases"
+tags = ["bloom-filter", "xor-filter", "membership"]
+repo = "https://github.com/PraxisGrove/rattle-bloom"
+description = "Approximate set membership: blocked, growing and counting Bloom filters plus a static XOR filter."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bloom"
+targets = ["//:rattle_bloom"]
+
+[native]
+foreign_shims = false

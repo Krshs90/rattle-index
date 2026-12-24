@@ -1,0 +1,17 @@
+id = "jiayaoqijia-xxhash-rust-rattle"
+name = "xxhash-rust-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["xxh3", "hash", "streaming"]
+repo = "https://github.com/jiayaoqijia/xxhash-rust-rattle"
+description = "XXH3 in both output sizes, for buffers and streams, proved without giving up speed."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "xxhash_rust_rattle"
+targets = ["//xxhash_rust:xxhash_rust"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "napes-maston"
+name = "maston"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["package-registry", "theorem-search"]
+repo = "https://github.com/napes/maston"
+description = "Prototype registry for crates and proof libraries that can also search their theorems."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

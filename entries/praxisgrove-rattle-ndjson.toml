@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ndjson"
+name = "rattle-ndjson"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["ndjson", "jsonl", "streaming"]
+repo = "https://github.com/PraxisGrove/rattle-ndjson"
+description = "Decodes line-delimited JSON as chunks arrive, and JSON text sequences too."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ndjson"
+targets = ["//:rattle_ndjson"]
+
+[native]
+foreign_shims = false

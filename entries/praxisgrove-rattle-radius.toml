@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-radius"
+name = "rattle-radius"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["radius", "aaa", "authentication"]
+repo = "https://github.com/PraxisGrove/rattle-radius"
+description = "RADIUS packets for network login and accounting, with message authenticators and hidden passwords."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_radius"
+targets = ["//:rattle_radius"]
+
+[native]
+foreign_shims = false

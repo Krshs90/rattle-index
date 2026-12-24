@@ -1,0 +1,15 @@
+id = "vidit401-caliper"
+name = "caliper"
+ecosystem = "rattle"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["workbench", "fault-testing", "policy"]
+repo = "https://github.com/vidit401/caliper"
+description = "Local workbench for writing small policy programs, proving them and trying to break them."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

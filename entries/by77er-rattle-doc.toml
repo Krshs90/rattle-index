@@ -1,0 +1,15 @@
+id = "by77er-rattle-doc"
+name = "rattle-doc"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["documentation", "rustdoc", "api-docs"]
+repo = "https://github.com/by77er/rattle-doc"
+description = "Generates library documentation that also shows what is proved about each function and which assumptions it needs."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

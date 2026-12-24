@@ -1,0 +1,17 @@
+id = "ay27-ratjson"
+name = "ratjson"
+ecosystem = "rattle"
+kind = "app"
+category = "encoding-and-serialization"
+tags = ["json", "jsonpath", "jsonl"]
+repo = "https://github.com/ay27/ratjson"
+description = "JSON parser with pointer and path queries, line-by-line streaming and diffs, offered as a command and as bindings for C, Python and Rust."
+platforms = []
+
+[build]
+system = "bazel"
+module = "ratjson"
+targets = ["//crates/json_cli:ratjson"]
+
+[native]
+foreign_shims = false

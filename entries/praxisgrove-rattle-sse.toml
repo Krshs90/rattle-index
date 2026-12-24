@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-sse"
+name = "rattle-sse"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["server-sent-events", "streaming"]
+repo = "https://github.com/PraxisGrove/rattle-sse"
+description = "Parses and writes event streams for browsers and replays missed events after a reconnect."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_sse"
+targets = ["//:rattle_sse"]
+
+[native]
+foreign_shims = false

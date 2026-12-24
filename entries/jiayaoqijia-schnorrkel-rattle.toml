@@ -1,0 +1,17 @@
+id = "jiayaoqijia-schnorrkel-rattle"
+name = "schnorrkel-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["sr25519", "schnorr", "ristretto255"]
+repo = "https://github.com/jiayaoqijia/schnorrkel-rattle"
+description = "The sr25519 signatures used by Polkadot, proved all the way from the hash."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "schnorrkel_rattle"
+targets = ["//schnorrkel:schnorrkel"]
+
+[native]
+foreign_shims = false

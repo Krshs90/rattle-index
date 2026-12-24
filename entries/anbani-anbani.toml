@@ -1,0 +1,15 @@
+id = "anbani-anbani"
+name = "anbani"
+ecosystem = "rattle"
+kind = "app"
+category = "text-and-parsing"
+tags = ["georgian", "transliteration", "morphology"]
+repo = "https://github.com/anbani/anbani"
+description = "Tools for Georgian text: script conversion, transliteration, numbers and spelling. A native Rattle library ships beside the other versions."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in its latest release"

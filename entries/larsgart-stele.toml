@@ -1,0 +1,17 @@
+id = "larsgart-stele"
+name = "stele"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["key-value-store", "transactions", "embedded"]
+repo = "https://github.com/larsgart/stele"
+description = "Key-value store kept in a single file, with ordered keys and transactions proved down to the system calls."
+platforms = []
+
+[build]
+system = "bazel"
+module = "stele"
+targets = ["//cli:stele"]
+
+[native]
+foreign_shims = false

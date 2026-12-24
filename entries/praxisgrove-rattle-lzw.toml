@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-lzw"
+name = "rattle-lzw"
+ecosystem = "both"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["lzw", "bwt", "move-to-front"]
+repo = "https://github.com/PraxisGrove/rattle-lzw"
+description = "LZW in the bit orders of GIF and TIFF, with the Burrows-Wheeler and move-to-front transforms."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_lzw"
+targets = ["//:rattle_lzw"]
+
+[native]
+foreign_shims = false

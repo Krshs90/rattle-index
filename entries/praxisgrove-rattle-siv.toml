@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-siv"
+name = "rattle-siv"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["aes-siv", "aead", "misuse-resistant"]
+repo = "https://github.com/PraxisGrove/rattle-siv"
+description = "AES-SIV encryption, which stays safe when a nonce is used twice."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_siv"
+targets = ["//:rattle_siv"]
+
+[native]
+foreign_shims = false

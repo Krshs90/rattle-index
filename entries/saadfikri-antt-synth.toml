@@ -1,0 +1,15 @@
+id = "saadfikri-antt-synth"
+name = "antt-synth"
+ecosystem = "antt"
+kind = "tool"
+category = "agent-tooling"
+tags = ["proof-synthesis", "tactics", "proof-search"]
+repo = "https://github.com/saadfikri/antt-synth"
+description = "Looks for unfinished goals in AnTT files and tries to fill them with heuristic tactics."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,15 @@
+id = "chigwell-rattlex-python"
+name = "rattlex-python"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["python", "bindings", "wheels"]
+repo = "https://github.com/chigwell/rattlex-python"
+description = "Generates Python bindings and wheels from annotated Rattlex functions, so users can install them with pip."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

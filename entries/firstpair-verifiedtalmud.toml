@@ -1,0 +1,15 @@
+id = "firstpair-verifiedtalmud"
+name = "verifiedtalmud"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "domain-specific"
+tags = ["talmud", "text-corpus", "lean"]
+repo = "https://github.com/firstpair/verifiedtalmud"
+description = "Machine-checked statements about the wording of both Talmuds, proved in Lean and translated to AnTT."
+platforms = []
+
+[build]
+system = "antt"
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-cmac"
+name = "rattle-cmac"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["cmac", "aes", "mac"]
+repo = "https://github.com/PraxisGrove/rattle-cmac"
+description = "AES-CMAC message authentication for 128-bit and 256-bit keys, checked against the RFC vectors."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_cmac"
+targets = ["//:rattle_cmac"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jowharshamshiri-tincan"
+name = "tincan"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["framing", "crc32", "hex"]
+repo = "https://github.com/jowharshamshiri/tincan"
+description = "Wraps a payload in a text frame with a checksum, proved to unpack to the same bytes."
+platforms = []
+
+[build]
+system = "bazel"
+module = "can.tincan"
+targets = ["//:tincan"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "ali-jemo-rattle-bridge"
+name = "rattle-bridge (Ali-Jemo)"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["rust", "transpiler", "differential-testing"]
+repo = "https://github.com/Ali-Jemo/rattle-bridge"
+description = "Translates between Rust and Rattle in both directions and compares the two versions by running them."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

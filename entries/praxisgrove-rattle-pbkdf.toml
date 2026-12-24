@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-pbkdf"
+name = "rattle-pbkdf"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["pbkdf2", "scrypt", "password-hashing"]
+repo = "https://github.com/PraxisGrove/rattle-pbkdf"
+description = "Turns passwords into keys with PBKDF2 or the memory-hard scrypt."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_pbkdf"
+targets = ["//:rattle_pbkdf"]
+
+[native]
+foreign_shims = false

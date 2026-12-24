@@ -1,0 +1,17 @@
+id = "jiayaoqijia-num-integer-rattle"
+name = "num-integer-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["gcd", "integer-arithmetic", "roots"]
+repo = "https://github.com/jiayaoqijia/num-integer-rattle"
+description = "Integer helpers such as gcd, lcm, floor division and integer roots, proved for each integer type."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "num_integer_rattle"
+targets = ["//num_integer:num_integer"]
+
+[native]
+foreign_shims = false

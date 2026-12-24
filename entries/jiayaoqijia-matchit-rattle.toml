@@ -1,0 +1,17 @@
+id = "jiayaoqijia-matchit-rattle"
+name = "matchit-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["url-router", "http"]
+repo = "https://github.com/jiayaoqijia/matchit-rattle"
+description = "URL router proved to choose the right route for any table and any path."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "matchit_rattle"
+targets = ["//matchit:matchit"]
+
+[native]
+foreign_shims = false

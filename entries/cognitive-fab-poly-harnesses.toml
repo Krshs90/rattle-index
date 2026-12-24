@@ -1,0 +1,18 @@
+id = "cognitive-fab-poly-harnesses"
+name = "poly-harnesses"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["agent-harness", "shell-commands", "classifier"]
+repo = "https://github.com/cognitive-fab/poly-harnesses"
+description = "Agent harnesses that are checked before they run. The program that classifies shell commands is written and proved in Rattle."
+platforms = []
+
+[build]
+system = "bazel"
+module = "dsh_classify"
+targets = ["//:dsh_classify"]
+subdir = "spikes/rattle-classifier/crate"
+
+[native]
+foreign_shims = false

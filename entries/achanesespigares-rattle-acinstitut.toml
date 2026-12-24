@@ -1,0 +1,15 @@
+id = "achanesespigares-rattle-acinstitut"
+name = "rattle-acinstitut"
+ecosystem = "both"
+kind = "learning-resource"
+category = "learning"
+tags = ["spanish", "course", "contracts"]
+repo = "https://github.com/achanesespigares/rattle-acinstitut"
+description = "Guide in Spanish to reading and writing Rattle contracts, part of a series that teaches by looking at code."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

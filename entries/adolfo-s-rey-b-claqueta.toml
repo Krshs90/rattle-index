@@ -1,0 +1,17 @@
+id = "adolfo-s-rey-b-claqueta"
+name = "claqueta"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["video-editor", "ai-agents", "spanish"]
+repo = "https://github.com/adolfo-s-rey-b/claqueta"
+description = "Video editor meant for an agent instead of a person: it cuts, arranges and captions clips on the CPU. The timeline arithmetic is proved."
+platforms = []
+
+[build]
+system = "bazel"
+module = "claqueta"
+targets = ["//crates/cli:claqueta"]
+
+[native]
+foreign_shims = false

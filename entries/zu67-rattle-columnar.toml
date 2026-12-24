@@ -1,0 +1,18 @@
+id = "zu67-rattle-columnar"
+name = "rattle-columnar"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["apache-arrow", "columnar", "avx512"]
+repo = "https://github.com/Zu67/rattle-columnar"
+description = "Works on columns in Arrow's memory layout, joining decoding, filtering and projection into one pass."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

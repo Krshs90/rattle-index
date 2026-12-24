@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-pkcs12"
+name = "rattle-pkcs12"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["pkcs12", "keystore", "pfx"]
+repo = "https://github.com/PraxisGrove/rattle-pkcs12"
+description = "Password-protected .p12 and .pfx key stores, encrypted with AES-256 and authenticated by HMAC."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_pkcs12"
+targets = ["//:rattle_pkcs12"]
+
+[native]
+foreign_shims = false

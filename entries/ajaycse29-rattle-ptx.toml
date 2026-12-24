@@ -1,0 +1,16 @@
+id = "ajaycse29-rattle-ptx"
+name = "rattle-ptx"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "formal-models"
+tags = ["ptx", "nvidia", "cuda", "gpu"]
+repo = "https://github.com/AjayCSE29/rattle-ptx"
+description = "Models NVIDIA's PTX kernels and the CUDA driver calls around them in AnTT, together with a small stand-in for the driver library."
+platforms = []
+
+[build]
+system = "antt"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false

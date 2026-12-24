@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-brotli"
+name = "rattle-brotli"
+ecosystem = "both"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["brotli", "decompression", "lz77"]
+repo = "https://github.com/PraxisGrove/rattle-brotli"
+description = "Brotli building blocks: the bit reader, prefix codes, LZ77 expansion and meta-block handling."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_brotli"
+targets = ["//:rattle_brotli"]
+
+[native]
+foreign_shims = false

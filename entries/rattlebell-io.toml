@@ -1,0 +1,18 @@
+id = "rattlebell-io"
+name = "io (rattlebell)"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["http", "tls", "files", "rattlebell"]
+repo = "https://github.com/rattlebell/io"
+description = "Official rattlebell packages that need the operating system or the network, one folder for each package."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

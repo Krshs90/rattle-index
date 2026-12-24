@@ -1,0 +1,17 @@
+id = "ajambla-rattle-std-extra"
+name = "rattle-std-extra"
+ecosystem = "rattle"
+kind = "crate"
+category = "proof-libraries"
+tags = ["standard-library", "utilities"]
+repo = "https://github.com/AJambla/rattle-std-extra"
+description = "Collection of small proved modules that extend the standard library, open to contributions and still in its first phase."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_std_extra"
+targets = ["//modules/math/gcd:gcd", "//modules/bits/align_up:align_up", "//modules/algo/binary_search:binary_search", "//modules/collections/bounded_stack:bounded_stack"]
+
+[native]
+foreign_shims = false

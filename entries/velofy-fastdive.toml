@@ -1,0 +1,15 @@
+id = "velofy-fastdive"
+name = "fastdive"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["macos", "voice-assistant", "claude-code"]
+repo = "https://github.com/velofy/fastdive"
+description = "Voice companion for the Mac that carries out tasks through Claude Code. Its engine is written in Rattle."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

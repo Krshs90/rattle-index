@@ -1,7 +1,7 @@
 """Find new Rattle and AnTT repositories since the last run and draft entries for review.
 
     python scripts/scout.py --report scout.md [--json scout.json] [--since 2026-12-19]
-                            [--sources repos,topics,code,forks,tracker] [--queue-only] [--dry-run]
+                            [--sources repos,topics,owners,code,forks,tracker] [--queue-only] [--dry-run]
 """
 
 import argparse
@@ -33,11 +33,12 @@ RECHECKABLE = (
     "inspect failed",
     "model: too-little-code",
 )
-SOURCES = ("repos", "topics", "code", "forks", "tracker")
+SOURCES = ("repos", "topics", "owners", "code", "forks", "tracker")
+OWNERS_PER_QUERY = 20
 SELF = "safdafang/rattle-index"
 INCIDENTAL_FILES, INCIDENTAL_OF = 2, 300
 MAX_INSPECT = 200
-PRIORITY = ("code-search", "topic", "upstream", "readme-of", "fork-of", "repo-search")
+PRIORITY = ("code-search", "topic", "upstream", "readme-of", "same-owner", "fork-of", "repo-search")
 
 
 def priority(sources):
@@ -100,26 +101,49 @@ def worth_a_look(key, index, known):
     return decision == "excluded" and reason.startswith(RECHECKABLE) and days_since(checked) >= RECHECK_DAYS
 
 
+def new_repos_of(owners, since):
+    """Repositories created since then by people who already have one in the index."""
+    out = []
+    for i in range(0, len(owners), OWNERS_PER_QUERY):
+        fields = " ".join(
+            f"o{n}:repositoryOwner(login:{json.dumps(o)}){{repositories(first:100,ownerAffiliations:OWNER,isFork:false,"
+            "orderBy:{field:CREATED_AT,direction:DESC}){nodes{nameWithOwner createdAt}}}"
+            for n, o in enumerate(owners[i:i + OWNERS_PER_QUERY]))
+        for owner in ghapi.graphql(f"query{{{fields}}}", partial=True)["data"].values():
+            nodes = ((owner or {}).get("repositories") or {}).get("nodes") or []
+            out += [r["nameWithOwner"] for r in nodes if r and r["createdAt"] >= since]
+    return out
+
+
 def collect(since, sources, failed):
     found, forks = {}, {}
 
-    def searches(kind, queries):
+    def searches(find, queries):
         for label, q in queries:
             try:
-                items = ghapi.search(kind, q)
+                names = find(q)
             except RuntimeError as ex:
                 failed.append(f"{label}: {ex}"[:300])
                 continue
-            print(f"{label}: {len(items)}", flush=True)
-            for it in items:
-                add(found, it["repository"]["full_name"] if kind == "code" else it["full_name"], label)
+            print(f"{label}: {len(names)}", flush=True)
+            for name in names:
+                add(found, name, label)
+
+    def repos(q):
+        return ghapi.search_repos(q, since)
+
+    def code(q):
+        return [it["repository"]["full_name"] for it in ghapi.search("code", q)]
 
     if "repos" in sources:
-        searches("repositories", [(f"repo-search:{q}", f"{q} pushed:>={since}") for q in REPO_QUERIES])
+        searches(repos, [(f"repo-search:{q}", q) for q in REPO_QUERIES])
     if "topics" in sources:
-        searches("repositories", [(f"topic:{t}", f"topic:{t} pushed:>={since}") for t in TOPICS])
+        searches(repos, [(f"topic:{t}", f"topic:{t}") for t in TOPICS])
+    if "owners" in sources:
+        owners = sorted({key.split("/")[0] for key in in_index()})
+        searches(lambda names: new_repos_of(names, since), [("same-owner", owners)])
     if "code" in sources:
-        searches("code", [(f"code-search:{q}", q) for q in CODE_QUERIES])
+        searches(code, [(f"code-search:{q}", q) for q in CODE_QUERIES])
     if "forks" in sources:
         try:
             page = 1

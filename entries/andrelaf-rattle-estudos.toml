@@ -1,0 +1,15 @@
+id = "andrelaf-rattle-estudos"
+name = "rattle-estudos"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["portuguese", "exercises", "contracts"]
+repo = "https://github.com/andrelaf/rattle-estudos"
+description = "Solved exercises with commentary in Portuguese, for people learning Rattle and AnTT step by step."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

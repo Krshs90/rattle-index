@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-jsonrpc"
+name = "rattle-jsonrpc"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["json-rpc", "lsp", "dap"]
+repo = "https://github.com/PraxisGrove/rattle-jsonrpc"
+description = "JSON-RPC 2.0 messages and batches, with the header framing used by language servers."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_jsonrpc"
+targets = ["//:rattle_jsonrpc"]
+
+[native]
+foreign_shims = false

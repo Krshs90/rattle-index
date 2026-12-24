@@ -1,0 +1,15 @@
+id = "lewis-root-engineer-buddy"
+name = "engineer-buddy"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["coding-agent", "terminal", "local-first"]
+repo = "https://github.com/lewis-root/engineer-buddy"
+description = "Coding agent for the terminal that needs no API key. Part of its harness is written in Rattle."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

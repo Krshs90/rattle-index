@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-rope"
+name = "rattle-rope"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["rope", "piece-table", "text-editor"]
+repo = "https://github.com/PraxisGrove/rattle-rope"
+description = "Text storage for editors: a balanced rope and a piece table that can undo and redo."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_rope"
+targets = ["//:rattle_rope"]
+
+[native]
+foreign_shims = false

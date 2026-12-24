@@ -1,0 +1,17 @@
+id = "jiayaoqijia-hound-rattle"
+name = "hound-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["wav", "audio", "pcm"]
+repo = "https://github.com/jiayaoqijia/hound-rattle"
+description = "WAV files with integer or float samples. Sizes, offsets and conversions are proved, streaming is tested."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "hound_rattle"
+targets = ["//hound:hound"]
+
+[native]
+foreign_shims = false

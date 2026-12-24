@@ -1,0 +1,15 @@
+id = "m4rcus6-bossa"
+name = "bossa"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["claude-code", "plugin", "open-source"]
+repo = "https://github.com/M4rcus6/bossa"
+description = "Claude Code skills that speed up a function under a proved contract and port the result back to the original project."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

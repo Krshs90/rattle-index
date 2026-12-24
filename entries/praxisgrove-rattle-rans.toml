@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-rans"
+name = "rattle-rans"
+ecosystem = "both"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["rans", "entropy-coding", "bwt"]
+repo = "https://github.com/PraxisGrove/rattle-rans"
+description = "Entropy coding with range asymmetric numeral systems behind a block-sorting pipeline."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_rans"
+targets = ["//:rattle_rans"]
+
+[native]
+foreign_shims = false

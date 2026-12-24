@@ -1,16 +1,16 @@
 id = "freakynit-rattle-args"
-name = "rattle-args"
+name = "argsmith"
 ecosystem = "rattle"
 kind = "crate"
 category = "os-and-system"
 tags = ["cli", "argparse", "flags", "rust-dialect"]
-repo = "https://github.com/freakynit/rattle-args"
+repo = "https://github.com/freakynit/argsmith"
 description = "Zero-dependency command-line argument parsing crate in Rattle's Rust dialect handling short flags, grouped options, long key-value pairs and positional arguments."
 platforms = ["linux"]
 
 [build]
 system = "bazel"
-targets = ["//:rattle_args"]
+targets = ["//:argsmith"]
 
 [native]
 foreign_shims = false

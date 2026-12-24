@@ -1,0 +1,16 @@
+id = "skyboardsoftware-rattled"
+name = "rattled (skyboardsoftware)"
+ecosystem = "rattle"
+kind = "fork"
+category = "learning"
+tags = ["book", "codec", "toolchain"]
+repo = "https://github.com/skyboardsoftware/rattled"
+description = "Copy of the toolchain that goes with the TitanCodec teaching kit, with adapted documentation."
+platforms = []
+upstream_fork = "Documentation changes for the TitanCodec kit"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-linalg"
+name = "rattle-linalg"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["linear-algebra", "matrix", "eigenvalues"]
+repo = "https://github.com/PraxisGrove/rattle-linalg"
+description = "Matrix products, the LU, Cholesky and QR factorizations, and eigenvalues of symmetric matrices."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_linalg"
+targets = ["//:rattle_linalg"]
+
+[native]
+foreign_shims = false

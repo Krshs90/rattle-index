@@ -1,0 +1,15 @@
+id = "querygraph-den"
+name = "den"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["package-registry", "publishing"]
+repo = "https://github.com/querygraph/den"
+description = "Index of the den.rattle.fast registry, where a pull request publishes a package."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

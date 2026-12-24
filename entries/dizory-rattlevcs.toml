@@ -1,0 +1,15 @@
+id = "dizory-rattlevcs"
+name = "RattleVCS"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["git", "forge", "self-hosted"]
+repo = "https://github.com/Dizory/RattleVCS"
+description = "Self-hosted Git forge whose repository engine is its own Rattle code, reachable from ordinary Git clients."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-problem"
+name = "rattle-problem"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["problem-details", "etag", "pagination"]
+repo = "https://github.com/PraxisGrove/rattle-problem"
+description = "HTTP API conventions: structured error bodies, pagination links and ETag comparison."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_problem"
+targets = ["//:rattle_problem"]
+
+[native]
+foreign_shims = false

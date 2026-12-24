@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-hkdf"
+name = "rattle-hkdf"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["hkdf", "kdf", "tls13"]
+repo = "https://github.com/PraxisGrove/rattle-hkdf"
+description = "Key derivation with HKDF and the NIST counter mode, plus the labelled expansion that TLS 1.3 needs."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_hkdf"
+targets = ["//:rattle_hkdf"]
+
+[native]
+foreign_shims = false

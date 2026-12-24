@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bench"
+name = "rattle-bench (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "testing"
+tags = ["microbenchmark", "statistics", "regression"]
+repo = "https://github.com/PraxisGrove/rattle-bench"
+description = "Benchmark harness that reports percentiles, drops outliers and applies a t-test to spot slowdowns."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bench"
+targets = ["//:rattle_bench"]
+
+[native]
+foreign_shims = false

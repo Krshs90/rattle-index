@@ -1,0 +1,15 @@
+id = "shubhs650-thermal-solver-rattle"
+name = "thermal-solver-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["finite-elements", "heat-conduction", "thermal-stress"]
+repo = "https://github.com/shubhs650/thermal-solver-rattle"
+description = "Finite element analysis of heat flow and the stresses it causes, with no outside numerical library."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

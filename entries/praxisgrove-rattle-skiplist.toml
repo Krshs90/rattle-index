@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-skiplist"
+name = "rattle-skiplist"
+ecosystem = "both"
+kind = "crate"
+category = "databases"
+tags = ["skip-list", "mvcc", "range-scan"]
+repo = "https://github.com/PraxisGrove/rattle-skiplist"
+description = "Ordered skip list without unsafe code, also in a multi-version form that reads from snapshots."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_skiplist"
+targets = ["//:rattle_skiplist"]
+
+[native]
+foreign_shims = false

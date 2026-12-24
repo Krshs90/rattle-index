@@ -1,0 +1,16 @@
+id = "cykaan-rattle-tr"
+name = "rattle-tr"
+ecosystem = "rattle"
+kind = "fork"
+category = "proof-libraries"
+tags = ["rust-crates", "ports", "turkish"]
+repo = "https://github.com/cykaan/rattle-tr"
+description = "Turkish fork that ports widely used Rust crates into the tree, among them clap and a JPEG decoder."
+platforms = []
+upstream_fork = "Adds ports of many Rust crates"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

@@ -1,0 +1,15 @@
+id = "tobrun-lean-rattle-example"
+name = "lean-rattle-example"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["agentic-coding", "specification", "comparison"]
+repo = "https://github.com/tobrun/lean-rattle-example"
+description = "Example of an agent adding a feature under a specification that a person approved, for comparison with a Lean version."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

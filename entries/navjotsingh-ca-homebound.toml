@@ -1,0 +1,15 @@
+id = "navjotsingh-ca-homebound"
+name = "homebound"
+ecosystem = "antt"
+kind = "tool"
+category = "agent-tooling"
+tags = ["sandbox", "filesystem", "coding-agents"]
+repo = "https://github.com/NavjotSingh-ca/homebound"
+description = "Keeps a coding agent from touching files outside its project. The path rule it relies on is proved in AnTT."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

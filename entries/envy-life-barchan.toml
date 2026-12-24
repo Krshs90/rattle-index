@@ -1,0 +1,15 @@
+id = "envy-life-barchan"
+name = "barchan"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["ethereum", "evm", "yul", "smart-contracts"]
+repo = "https://github.com/Envy-Life/barchan"
+description = "Experiment that carries proved functions over to Ethereum by translating the compiler's output to Yul."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

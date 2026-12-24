@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-rand"
+name = "rattle-rand"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["prng", "csprng", "shuffle"]
+repo = "https://github.com/PraxisGrove/rattle-rand"
+description = "Seeded random generators, one of them based on ChaCha20, with unbiased ranges and shuffling."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_rand"
+targets = ["//:rattle_rand"]
+
+[native]
+foreign_shims = false

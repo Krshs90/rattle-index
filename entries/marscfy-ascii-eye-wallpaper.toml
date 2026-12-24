@@ -1,0 +1,15 @@
+id = "marscfy-ascii-eye-wallpaper"
+name = "ascii-eye-wallpaper"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["wallpaper", "ascii-art", "webgl"]
+repo = "https://github.com/marscfy/ascii-eye-wallpaper"
+description = "Animated desktop wallpaper of an eye made of characters that follows and reacts to the mouse."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

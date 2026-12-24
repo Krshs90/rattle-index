@@ -1,0 +1,15 @@
+id = "rattle-stack-contract-diff"
+name = "contract-diff"
+ecosystem = "rattle"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["github-actions", "code-review", "contracts"]
+repo = "https://github.com/rattle-stack/contract-diff"
+description = "GitHub Action that shows how a pull request alters the contracts, with line numbers."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

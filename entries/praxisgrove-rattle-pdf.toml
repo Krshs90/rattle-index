@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-pdf"
+name = "rattle-pdf"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["pdf", "document", "tables"]
+repo = "https://github.com/PraxisGrove/rattle-pdf"
+description = "Writes multi-page PDF documents with text, tables and vector shapes, and checks their structure."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_pdf"
+targets = ["//:rattle_pdf"]
+
+[native]
+foreign_shims = false

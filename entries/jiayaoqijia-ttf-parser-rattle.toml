@@ -1,0 +1,17 @@
+id = "jiayaoqijia-ttf-parser-rattle"
+name = "ttf-parser-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["truetype", "opentype", "fonts"]
+repo = "https://github.com/jiayaoqijia/ttf-parser-rattle"
+description = "Reads TrueType and OpenType fonts, proved to stay inside the file whatever it contains."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "ttf_parser_rattle"
+targets = ["//ttf_parser:ttf_parser"]
+
+[native]
+foreign_shims = false

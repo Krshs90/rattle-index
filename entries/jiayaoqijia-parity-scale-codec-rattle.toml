@@ -1,0 +1,17 @@
+id = "jiayaoqijia-parity-scale-codec-rattle"
+name = "parity-scale-codec-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["scale", "substrate", "polkadot"]
+repo = "https://github.com/jiayaoqijia/parity-scale-codec-rattle"
+description = "Polkadot's SCALE format, proved to give each value a single encoding."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "parity_scale_codec_rattle"
+targets = ["//parity_scale_codec:parity_scale_codec"]
+
+[native]
+foreign_shims = false

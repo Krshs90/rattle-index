@@ -1,0 +1,15 @@
+id = "martinshane-rattle-compiler-errors"
+name = "rattle-compiler-errors"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["compiler-errors", "diagnostics", "reference"]
+repo = "https://github.com/martinshane/rattle-compiler-errors"
+description = "Reference of compiler refusals, each with the rule behind it, a small failing case and a version that passes."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

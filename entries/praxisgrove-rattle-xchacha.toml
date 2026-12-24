@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-xchacha"
+name = "rattle-xchacha"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["xchacha20", "poly1305", "aead"]
+repo = "https://github.com/PraxisGrove/rattle-xchacha"
+description = "XChaCha20-Poly1305 encryption, whose nonces are long enough to pick at random."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_xchacha"
+targets = ["//:rattle_xchacha"]
+
+[native]
+foreign_shims = false

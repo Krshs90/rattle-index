@@ -1,0 +1,15 @@
+id = "quicqdev-pyrattle"
+name = "PyRattle (QuicqDev)"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["python", "json", "subprocess"]
+repo = "https://github.com/QuicqDev/PyRattle"
+description = "Python package that calls compiled Rattle programs and exchanges text or JSON with them."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

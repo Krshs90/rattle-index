@@ -1,0 +1,18 @@
+id = "shogochiai-rattle-ledger"
+name = "rattle-ledger (shogochiai)"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["distributed-systems", "crdt", "status-board"]
+repo = "https://github.com/shogochiai/rattle-ledger"
+description = "Shared board on which each machine records its own state, so that any one of them can describe them all."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

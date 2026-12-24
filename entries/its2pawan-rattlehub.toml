@@ -1,0 +1,15 @@
+id = "its2pawan-rattlehub"
+name = "rattlehub"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["package-registry", "cli", "website"]
+repo = "https://github.com/Its2Pawan/rattlehub"
+description = "Unofficial package index kept in a single JSON file, with a command that searches it and installs from GitHub."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

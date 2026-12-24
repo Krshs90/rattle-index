@@ -1,0 +1,15 @@
+id = "alexsiri7-lachesis"
+name = "lachesis"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["requirements", "mcp", "github-issues"]
+repo = "https://github.com/alexsiri7/lachesis"
+description = "Keeps requirements as Markdown in a repository and links them to issues for agents. A small part of its logic is proved."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

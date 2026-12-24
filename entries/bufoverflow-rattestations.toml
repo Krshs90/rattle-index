@@ -1,0 +1,15 @@
+id = "bufoverflow-rattestations"
+name = "rattestations"
+ecosystem = "rattle"
+kind = "tool"
+category = "crypto-and-security"
+tags = ["attestation", "aws-nitro", "enclave"]
+repo = "https://github.com/bufoverflow/rattestations"
+description = "Lets a data owner check both a program's proof and the enclave it runs in on AWS before any input is sent."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

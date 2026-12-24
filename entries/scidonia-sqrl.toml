@@ -1,0 +1,17 @@
+id = "scidonia-sqrl"
+name = "sqrl"
+ecosystem = "rattle"
+kind = "app"
+category = "databases"
+tags = ["sql", "parquet", "query-engine"]
+repo = "https://github.com/scidonia/sqrl"
+description = "Runs SQL queries over Parquet files through a typed plan and an optimizer, organised like DataFusion."
+platforms = []
+
+[build]
+system = "bazel"
+module = "sqrl"
+targets = ["//:sqrl"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "hvckfy-fang-atuin"
+name = "Fang-Atuin"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["shell-history", "sync-server", "atuin"]
+repo = "https://github.com/hvckfy/Fang-Atuin"
+description = "Server that Atuin's shell history client can sync with, built on the Fang web framework."
+platforms = []
+
+[build]
+system = "bazel"
+module = "fang_atuin"
+targets = ["//:fang_atuin"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "makarov-mm-chess3d-rattle"
+name = "chess3d-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["chess", "game", "3d"]
+repo = "https://github.com/makarov-mm/chess3d-rattle"
+description = "Chess against the computer on a 3D board beside a fireplace, ported from the author's Rust version."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

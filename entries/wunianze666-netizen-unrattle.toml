@@ -4,7 +4,7 @@ ecosystem = "rattle"
 kind = "tool"
 category = "interop"
 tags = ["migration", "rust-dialect", "cargo", "transpiler"]
-repo = "https://github.com/wunianze666-netizen/unrattle"
+repo = "https://github.com/wnzai/unrattle"
 description = "Offline converter from Rattle's Rust dialect to ordinary Cargo projects that logs each edit it makes and each construct it refuses."
 platforms = ["linux"]
 

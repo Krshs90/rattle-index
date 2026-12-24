@@ -1,0 +1,17 @@
+id = "smol-hu-plumb"
+name = "plumb"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["physics", "fixed-point", "deterministic"]
+repo = "https://github.com/smol-hu/plumb"
+description = "Rigid body physics in two dimensions with fixed-point numbers, proved free of overflow and crashes, suited to rollback games."
+platforms = []
+
+[build]
+system = "bazel"
+module = "plumb"
+targets = ["//cli:plumb"]
+
+[native]
+foreign_shims = false

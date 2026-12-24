@@ -1,0 +1,16 @@
+id = "rattlerack-rattle"
+name = "rattle (rattlerack)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["prebuilt-compiler", "github-actions", "rattlerack"]
+repo = "https://github.com/rattlerack/rattle"
+description = "Fork from which RattleRack builds and releases its Linux toolchain."
+platforms = []
+upstream_fork = "Adds bootstrap and release workflows for RattleRack"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

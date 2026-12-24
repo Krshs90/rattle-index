@@ -1,0 +1,15 @@
+id = "rattle-foundation-containers"
+name = "containers"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["docker", "container-images"]
+repo = "https://github.com/rattle-foundation/containers"
+description = "Container images with the compiler and with the AnTT checker, ready to pull."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

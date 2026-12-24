@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-i18n"
+name = "rattle-i18n"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["bcp47", "plural-rules", "localization"]
+repo = "https://github.com/PraxisGrove/rattle-i18n"
+description = "Language tags, Accept-Language matching, plural categories and digit grouping per locale."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_i18n"
+targets = ["//:rattle_i18n"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "xiule0108-volt"
+name = "volt"
+ecosystem = "rattle"
+kind = "app"
+category = "domain-specific"
+tags = ["power-grid", "power-flow", "dispatch"]
+repo = "https://github.com/xiule0108/volt"
+description = "Checks electricity schedules and feeder studies, and compares its results with established grid tools."
+platforms = []
+
+[build]
+system = "bazel"
+module = "volt"
+targets = ["//:volt"]
+
+[native]
+foreign_shims = false

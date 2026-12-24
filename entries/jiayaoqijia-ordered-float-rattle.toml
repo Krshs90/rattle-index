@@ -1,0 +1,17 @@
+id = "jiayaoqijia-ordered-float-rattle"
+name = "ordered-float-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["floating-point", "total-order"]
+repo = "https://github.com/jiayaoqijia/ordered-float-rattle"
+description = "Wrappers that let floats be sorted and hashed, with the ordering laws proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "ordered_float_rattle"
+targets = ["//ordered_float:ordered_float"]
+
+[native]
+foreign_shims = false

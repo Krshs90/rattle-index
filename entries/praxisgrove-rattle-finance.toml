@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-finance"
+name = "rattle-finance (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "domain-specific"
+tags = ["technical-indicators", "trading", "risk"]
+repo = "https://github.com/PraxisGrove/rattle-finance"
+description = "Trading indicators such as moving averages, RSI and MACD, together with order-book and risk measures."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_finance"
+targets = ["//:rattle_finance"]
+
+[native]
+foreign_shims = false

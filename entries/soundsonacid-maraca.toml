@@ -1,0 +1,15 @@
+id = "soundsonacid-maraca"
+name = "maraca (soundsonacid)"
+ecosystem = "rattle"
+kind = "editor"
+category = "editor-support"
+tags = ["language-server", "vscode", "cursor"]
+repo = "https://github.com/soundsonacid/maraca"
+description = "Unofficial language server, packaged as an extension for VS Code and Cursor on Linux."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "editor plugin"

@@ -1,0 +1,16 @@
+id = "raid-teyar-connect-four-proof"
+name = "connect-four-proof"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["connect-four", "game-solving", "search"]
+repo = "https://github.com/raid-teyar/connect-four-proof"
+description = "Solves Connect Four and proves that the player who starts can force a win."
+platforms = []
+
+[build]
+system = "bazel"
+module = "connect_four_theorem"
+
+[native]
+foreign_shims = false

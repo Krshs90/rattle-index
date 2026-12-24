@@ -1,0 +1,17 @@
+id = "papaonlegs-rattle-mcp"
+name = "rattle-mcp"
+ecosystem = "rattle"
+kind = "crate"
+category = "agent-tooling"
+tags = ["mcp", "json-rpc", "json-schema"]
+repo = "https://github.com/papaonlegs/rattle-mcp"
+description = "Building blocks for a Model Context Protocol server over standard streams or HTTP, with a core proved to finish."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_mcp"
+targets = ["//io:mcp_io", "//core:mcp_core"]
+
+[native]
+foreign_shims = false

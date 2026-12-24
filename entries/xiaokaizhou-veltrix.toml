@@ -1,0 +1,18 @@
+id = "xiaokaizhou-veltrix"
+name = "veltrix"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["cad", "path-tracing", "mcp"]
+repo = "https://github.com/xiaokaizhou/veltrix"
+description = "Parametric CAD program for agents and engineers, with its own mesher, path tracer and MCP server."
+platforms = []
+
+[build]
+system = "bazel"
+module = "veltrix"
+targets = ["//crates/veltrix_cli:veltrix"]
+subdir = "rattle_workspace"
+
+[native]
+foreign_shims = false

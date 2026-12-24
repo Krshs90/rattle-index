@@ -1,0 +1,17 @@
+id = "relationalproof-ratty"
+name = "ratty"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["terminal-emulator", "vt", "differential-testing"]
+repo = "https://github.com/relationalproof/ratty"
+description = "Terminal emulator core without a window: feed it bytes and read back styled cells, compared with Ghostty's library."
+platforms = []
+
+[build]
+system = "bazel"
+module = "ratty"
+targets = ["//vt:ratty_vt", "//replay:ratty_replay"]
+
+[native]
+foreign_shims = false

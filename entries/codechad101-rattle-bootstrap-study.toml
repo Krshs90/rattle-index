@@ -1,0 +1,15 @@
+id = "codechad101-rattle-bootstrap-study"
+name = "rattle-bootstrap-study"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "toolchains-and-builds"
+tags = ["bootstrap", "reproducible-builds", "self-hosting"]
+repo = "https://github.com/codechad101/rattle-bootstrap-study"
+description = "Study of rebuilding the compiler from source on a laptop until every byte of the output matches."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

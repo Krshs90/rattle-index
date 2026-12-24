@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ocsp"
+name = "rattle-ocsp"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["ocsp", "crl", "x509"]
+repo = "https://github.com/PraxisGrove/rattle-ocsp"
+description = "Certificate revocation checks through OCSP requests and responses or revocation lists."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ocsp"
+targets = ["//:rattle_ocsp"]
+
+[native]
+foreign_shims = false

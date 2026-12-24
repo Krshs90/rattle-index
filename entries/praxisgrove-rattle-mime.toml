@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-mime"
+name = "rattle-mime"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["mime", "content-negotiation", "quoted-printable"]
+repo = "https://github.com/PraxisGrove/rattle-mime"
+description = "Media types, Accept header negotiation, quoted-printable text and guessing a file's type from its first bytes."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_mime"
+targets = ["//:rattle_mime"]
+
+[native]
+foreign_shims = false

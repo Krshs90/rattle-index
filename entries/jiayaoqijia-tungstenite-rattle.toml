@@ -1,0 +1,17 @@
+id = "jiayaoqijia-tungstenite-rattle"
+name = "tungstenite-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["websocket", "http-upgrade"]
+repo = "https://github.com/jiayaoqijia/tungstenite-rattle"
+description = "WebSocket connections from either side. Frame handling is proved, input and output are tested, TLS is left out."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "tungstenite_rattle"
+targets = ["//tungstenite:tungstenite"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-im-rattle"
+name = "im-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["persistent-map", "hamt", "immutable"]
+repo = "https://github.com/jiayaoqijia/im-rattle"
+description = "Immutable hash map that shares memory between versions, with proofs of contents and sharing."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "im_rattle"
+targets = ["//im:im"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "isthisben-rattle-mini-bank"
+name = "rattle-mini-bank"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["bank-transfer", "python", "rust"]
+repo = "https://github.com/isthisben/rattle-mini-bank"
+description = "One bank transfer written in three languages, to show the bugs that only Rattle refused to build."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

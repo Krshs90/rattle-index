@@ -1,0 +1,17 @@
+id = "roflcopterpanda-rattle-network"
+name = "rattle-network"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["tcp-ip", "udp", "network-stack"]
+repo = "https://github.com/roflcopterpanda/rattle-network"
+description = "Network stack that runs in user space. Packet headers and checksums come first and are already proved."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_network"
+targets = ["//ffi:ffi", "//net:net", "//tcp:tcp", "//udp:udp"]
+
+[native]
+foreign_shims = false

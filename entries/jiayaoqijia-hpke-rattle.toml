@@ -1,0 +1,17 @@
+id = "jiayaoqijia-hpke-rattle"
+name = "hpke-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["hpke", "public-key-encryption", "rfc9180"]
+repo = "https://github.com/jiayaoqijia/hpke-rattle"
+description = "Hybrid public key encryption where the recipient provably recovers what was sent."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "hpke_rattle"
+targets = ["//hpke:hpke"]
+
+[native]
+foreign_shims = false

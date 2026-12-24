@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-coap"
+name = "rattle-coap"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["coap", "iot", "observe"]
+repo = "https://github.com/PraxisGrove/rattle-coap"
+description = "CoAP messages for constrained devices, including resource observation and block-wise transfers."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_coap"
+targets = ["//:rattle_coap"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bencode"
+name = "rattle-bencode"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["bencode", "bittorrent", "kademlia"]
+repo = "https://github.com/PraxisGrove/rattle-bencode"
+description = "BitTorrent's Bencode format with torrent info hashes and the XOR distance used by its DHT."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bencode"
+targets = ["//:rattle_bencode"]
+
+[native]
+foreign_shims = false

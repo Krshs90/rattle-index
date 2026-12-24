@@ -1,0 +1,16 @@
+id = "jlov7-rattle-constant-time"
+name = "rattle-constant-time"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "crypto-and-security"
+tags = ["constant-time", "side-channel", "x25519", "sha3"]
+repo = "https://github.com/jlov7/rattle-constant-time"
+description = "AnTT proofs that secrets never steer branches or memory access in the compiled code of X25519, SHA3-256 and Ed448 signing."
+platforms = []
+
+[build]
+system = "antt"
+native_extensions = ["char", "nat", "string"]
+
+[native]
+foreign_shims = false

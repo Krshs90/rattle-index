@@ -1,0 +1,17 @@
+id = "jiayaoqijia-png-rattle"
+name = "png-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["png", "image"]
+repo = "https://github.com/jiayaoqijia/png-rattle"
+description = "PNG images of all colour types and depths; the steps that determine pixel values are proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "png_rattle"
+targets = ["//png:png"]
+
+[native]
+foreign_shims = false

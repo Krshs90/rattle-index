@@ -1,0 +1,15 @@
+id = "apenugon-moviepy-rattle"
+name = "moviepy-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["video", "animation", "gif", "compositor"]
+repo = "https://github.com/apenugon/moviepy-rattle"
+description = "Turns timeline scripts into short motion graphics and writes PNG, GIF or raw video frames without FFmpeg."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

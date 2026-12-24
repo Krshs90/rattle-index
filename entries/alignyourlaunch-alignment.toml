@@ -1,0 +1,15 @@
+id = "alignyourlaunch-alignment"
+name = "alignment"
+ecosystem = "rattle"
+kind = "app"
+category = "domain-specific"
+tags = ["solana", "token-launchpad", "bonding-curve"]
+repo = "https://github.com/alignyourlaunch/alignment"
+description = "Solana launchpad where tokens sell along a bonding curve and then move to a liquidity pool. Both programs are in Rattle, unproved."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,15 @@
+id = "w0ikid-rattledb"
+name = "rattledb (w0ikid)"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["database", "binary-search", "russian"]
+repo = "https://github.com/w0ikid/rattledb"
+description = "First step toward a database: compares searching a single page in C and in Rattle, described in Russian."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

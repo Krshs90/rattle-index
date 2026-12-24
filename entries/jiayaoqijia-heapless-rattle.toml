@@ -1,0 +1,17 @@
+id = "jiayaoqijia-heapless-rattle"
+name = "heapless-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["no-std", "fixed-capacity", "embedded"]
+repo = "https://github.com/jiayaoqijia/heapless-rattle"
+description = "Vectors, strings, queues and maps that never allocate, for embedded use, with proofs."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "heapless_rattle"
+targets = ["//heapless:heapless"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,18 @@
+id = "0xr3da-rattle-graph"
+name = "rattle-graph (0xR3da)"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["graph", "csr", "dijkstra"]
+repo = "https://github.com/0xR3da/rattle-graph"
+description = "Early graph library: row degrees of a compressed sparse graph are proved, and shortest paths exist only as a Python model."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_graph"
+targets = ["//:csr"]
+subdir = "native"
+
+[native]
+foreign_shims = false

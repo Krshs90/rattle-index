@@ -1,0 +1,15 @@
+id = "echoeswang-yan"
+name = "yan"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["chinese", "language", "code-generation"]
+repo = "https://github.com/echoeswang/yan"
+description = "Programming language with Chinese keywords, an offline editor and an experimental generator of Rattle source."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,18 @@
+id = "hirokifukui-zhl16c-rattle"
+name = "zhl16c-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["diving", "decompression", "buhlmann"]
+repo = "https://github.com/hirokifukui/zhl16c-rattle"
+description = "Reference calculation of how long a diver may stay without decompression stops, with a proof. Not for real dives."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

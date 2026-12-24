@@ -1,0 +1,15 @@
+id = "s243a-maraca-pl"
+name = "maraca-pl"
+ecosystem = "both"
+kind = "tool"
+category = "editor-support"
+tags = ["syntax-checker", "prolog", "parser"]
+repo = "https://github.com/s243a/maraca-pl"
+description = "Checks the syntax of Rattle and AnTT files without the compiler, using a parser written in Prolog."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

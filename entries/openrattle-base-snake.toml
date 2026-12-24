@@ -1,0 +1,15 @@
+id = "openrattle-base-snake"
+name = "snake"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["game", "replay", "anti-cheat"]
+repo = "https://github.com/openrattle-base/snake"
+description = "Snake in the browser, where the server repeats the whole game in a Rattle program to confirm the score."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

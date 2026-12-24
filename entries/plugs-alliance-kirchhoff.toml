@@ -1,0 +1,16 @@
+id = "plugs-alliance-kirchhoff"
+name = "Kirchhoff"
+ecosystem = "rattle"
+kind = "app"
+category = "domain-specific"
+tags = ["pcb", "electronics", "mcp"]
+repo = "https://github.com/PLUGS-Alliance/Kirchhoff"
+description = "Circuit board design by agents through an MCP server that accepts an edit only when its checks pass. For research only."
+platforms = []
+
+[build]
+system = "bazel"
+module = "kirchhoff"
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-rate"
+name = "rattle-rate"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["rate-limiting", "token-bucket", "gcra"]
+repo = "https://github.com/PraxisGrove/rattle-rate"
+description = "Rate limiters of several designs, from token buckets to sliding windows, plus fair queueing."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_rate"
+targets = ["//:rattle_rate"]
+
+[native]
+foreign_shims = false

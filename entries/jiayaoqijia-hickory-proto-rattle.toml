@@ -1,0 +1,17 @@
+id = "jiayaoqijia-hickory-proto-rattle"
+name = "hickory-proto-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["dns", "wire-format"]
+repo = "https://github.com/jiayaoqijia/hickory-proto-rattle"
+description = "Reads and writes DNS message headers, with proofs about the reserved bits as well."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "hickory_proto_rattle"
+targets = ["//hickory_proto:hickory_proto"]
+
+[native]
+foreign_shims = false

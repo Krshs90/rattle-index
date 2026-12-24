@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-srp"
+name = "rattle-srp"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["srp", "pake", "authentication"]
+repo = "https://github.com/PraxisGrove/rattle-srp"
+description = "SRP-6a login, where the server never sees the password. It uses a 1024-bit group."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_srp"
+targets = ["//:rattle_srp"]
+
+[native]
+foreign_shims = false

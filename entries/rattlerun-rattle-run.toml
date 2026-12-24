@@ -1,0 +1,15 @@
+id = "rattlerun-rattle-run"
+name = "rattle.run"
+ecosystem = "rattle"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["proof-checking", "rebuild", "website"]
+repo = "https://github.com/rattlerun/rattle.run"
+description = "Rebuilds public projects with proofs turned on and publishes what passed, next to a guide with many examples."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

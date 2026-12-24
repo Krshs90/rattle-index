@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-dotenv"
+name = "rattle-dotenv"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["dotenv", "config", "interpolation"]
+repo = "https://github.com/PraxisGrove/rattle-dotenv"
+description = "Loads .env files with defaults, required variables and cycle checks, and masks secrets when printing."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_dotenv"
+targets = ["//:rattle_dotenv"]
+
+[native]
+foreign_shims = false

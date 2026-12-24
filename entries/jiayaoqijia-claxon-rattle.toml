@@ -1,0 +1,17 @@
+id = "jiayaoqijia-claxon-rattle"
+name = "claxon-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["flac", "audio", "decoder"]
+repo = "https://github.com/jiayaoqijia/claxon-rattle"
+description = "Decodes FLAC audio. Checksums, prediction and stereo handling carry proofs."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "claxon_rattle"
+targets = ["//claxon:claxon"]
+
+[native]
+foreign_shims = false

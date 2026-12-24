@@ -1,0 +1,17 @@
+id = "jiayaoqijia-rsa-rattle"
+name = "rsa-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["rsa", "pss", "pkcs1"]
+repo = "https://github.com/jiayaoqijia/rsa-rattle"
+description = "RSA signature checks for both common paddings, proved to agree with RFC 8017."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rsa_rattle"
+targets = ["//rsa:rsa"]
+
+[native]
+foreign_shims = false

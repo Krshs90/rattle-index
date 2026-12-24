@@ -1,0 +1,18 @@
+id = "thomasparas-qoi"
+name = "qoi"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["qoi", "image", "codec"]
+repo = "https://github.com/ThomasParas/qoi"
+description = "Codec for the simple QOI image format, with both directions proved against a specification on every build."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

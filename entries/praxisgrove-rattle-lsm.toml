@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-lsm"
+name = "rattle-lsm"
+ecosystem = "both"
+kind = "crate"
+category = "databases"
+tags = ["lsm-tree", "compaction", "storage-engine"]
+repo = "https://github.com/PraxisGrove/rattle-lsm"
+description = "Log-structured storage engine that joins the author's write-ahead log and SSTable crates, with compaction."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_lsm"
+targets = ["//:rattle_lsm"]
+
+[native]
+foreign_shims = false

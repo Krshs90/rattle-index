@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-dtls"
+name = "rattle-dtls"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["dtls", "anti-replay", "datagram"]
+repo = "https://github.com/PraxisGrove/rattle-dtls"
+description = "DTLS record layer pieces: framing, replay protection, stateless cookies and reassembly of fragments."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_dtls"
+targets = ["//:rattle_dtls"]
+
+[native]
+foreign_shims = false

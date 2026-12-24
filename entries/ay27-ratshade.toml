@@ -1,0 +1,17 @@
+id = "ay27-ratshade"
+name = "ratshade"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["3d-renderer", "shader", "mesh"]
+repo = "https://github.com/ay27/ratshade"
+description = "Renders 3D models in common formats to images without a display, and has a shader language in which every program ends."
+platforms = []
+
+[build]
+system = "bazel"
+module = "ratshade"
+targets = ["//crates/cli:ratshade"]
+
+[native]
+foreign_shims = false

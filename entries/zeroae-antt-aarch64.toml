@@ -1,0 +1,17 @@
+id = "zeroae-antt-aarch64"
+name = "antt-aarch64"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "formal-models"
+tags = ["arm64", "isa", "operational-semantics"]
+repo = "https://github.com/zeroae/antt-aarch64"
+description = "Model of 64-bit ARM processors and Linux processes on them, intended as a future compiler target."
+platforms = []
+
+[build]
+system = "antt"
+mount = "AArch64"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-fast-float2-rattle"
+name = "fast-float2-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["float-parsing", "decimal"]
+repo = "https://github.com/jiayaoqijia/fast-float2-rattle"
+description = "Parses decimal text into the closest f32 or f64, proved for any input, quick path included."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "fast_float2_rattle"
+targets = ["//fast_float2:fast_float2"]
+
+[native]
+foreign_shims = false

@@ -1,10 +1,10 @@
 id = "leifhauskendev-pfeffer-rattle"
-name = "pfeffer-rattle"
+name = "euchre-rattle"
 ecosystem = "rattle"
 kind = "crate"
 category = "domain-specific"
 tags = ["card-game", "euchre", "game-rules"]
-repo = "https://github.com/leifhauskendev/pfeffer-rattle"
+repo = "https://github.com/leifhauskendev/euchre-rattle"
 description = "Rules engine for Pfeffer, a trick-taking card game related to Euchre, with contracts for legal play and scoring."
 platforms = []
 

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-x25519"
+name = "rattle-x25519 (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["x25519", "ecdh", "key-exchange"]
+repo = "https://github.com/PraxisGrove/rattle-x25519"
+description = "X25519 key agreement that rejects weak public keys, on a constant-time ladder."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_x25519"
+targets = ["//:rattle_x25519"]
+
+[native]
+foreign_shims = false

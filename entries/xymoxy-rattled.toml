@@ -1,0 +1,15 @@
+id = "xymoxy-rattled"
+name = "rattled (xymoxy)"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["game", "macos", "simulation"]
+repo = "https://github.com/xymoxy/rattled"
+description = "Mac game in which millions of rats swarm after a small light at a steady frame rate."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

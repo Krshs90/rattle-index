@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-snmp"
+name = "rattle-snmp"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["snmp", "monitoring", "mib"]
+repo = "https://github.com/PraxisGrove/rattle-snmp"
+description = "SNMP packets for versions 1 to 3, with an object tree and version 3 authentication."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_snmp"
+targets = ["//:rattle_snmp"]
+
+[native]
+foreign_shims = false

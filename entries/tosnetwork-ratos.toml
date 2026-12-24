@@ -1,0 +1,17 @@
+id = "tosnetwork-ratos"
+name = "ratos"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["blockchain", "consensus", "validator"]
+repo = "https://github.com/tosnetwork/ratos"
+description = "Independent version of selected TOS blockchain rules, such as quorum weight, fees and transfers."
+platforms = []
+
+[build]
+system = "bazel"
+module = "ratos"
+targets = ["//tvm:tvm", "//fees:fees", "//pool:pool", "//cells:cells"]
+
+[native]
+foreign_shims = false

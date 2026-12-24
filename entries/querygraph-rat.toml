@@ -1,0 +1,15 @@
+id = "querygraph-rat"
+name = "rat"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["package-manager", "registry", "versioning"]
+repo = "https://github.com/querygraph/rat"
+description = "Package manager and registry tools that compare a library's contracts when judging a new version."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

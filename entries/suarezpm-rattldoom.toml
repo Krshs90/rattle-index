@@ -1,0 +1,16 @@
+id = "suarezpm-rattldoom"
+name = "RattlDOOM"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["doom", "game", "port"]
+repo = "https://github.com/SuarezPM/RattlDOOM"
+description = "Port of Doom made by AI agents, checked to reach the same game state as the C version at every step."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattloom"
+
+[native]
+foreign_shims = false

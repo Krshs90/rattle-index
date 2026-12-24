@@ -1,0 +1,16 @@
+id = "solizardking-rattle-clawd"
+name = "rattle-clawd"
+ecosystem = "rattle"
+kind = "fork"
+category = "domain-specific"
+tags = ["solana", "validator", "sbpf"]
+repo = "https://github.com/Solizardking/rattle-clawd"
+description = "Fork that starts porting a Solana validator to Rattle, beginning with its consensus core."
+platforms = []
+upstream_fork = "Adds a Solana validator port and sBPF tools"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

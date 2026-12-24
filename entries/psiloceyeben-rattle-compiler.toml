@@ -1,0 +1,15 @@
+id = "psiloceyeben-rattle-compiler"
+name = "rattle-compiler"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["github-actions", "compiler-build"]
+repo = "https://github.com/psiloceyeben/rattle-compiler"
+description = "Builds an unmodified copy of the compiler on standard GitHub machines."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

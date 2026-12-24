@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-geoip"
+name = "rattle-geoip"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["geoip", "cidr", "longest-prefix-match"]
+repo = "https://github.com/PraxisGrove/rattle-geoip"
+description = "Looks up IPv4 and IPv6 addresses in prefix tries, for location, network owner or access rules."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_geoip"
+targets = ["//:rattle_geoip"]
+
+[native]
+foreign_shims = false

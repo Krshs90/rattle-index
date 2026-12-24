@@ -1,0 +1,17 @@
+id = "dkturingfz-zstream-rt"
+name = "zstream-rt"
+ecosystem = "rattle"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["gzip", "deflate", "streaming"]
+repo = "https://github.com/dkturingfz/zstream-rt"
+description = "Decodes gzip, zlib and DEFLATE piece by piece in a fixed amount of memory. Work in progress."
+platforms = []
+
+[build]
+system = "bazel"
+module = "zstream"
+targets = ["//crc32:crc32", "//gunzip:gunzip", "//unzlib:unzlib", "//adler32:adler32"]
+
+[native]
+foreign_shims = false

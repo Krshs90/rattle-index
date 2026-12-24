@@ -1,0 +1,15 @@
+id = "05yuki-llm-fold12"
+name = "LLM-Fold12"
+ecosystem = "rattle"
+kind = "app"
+category = "compression-and-archives"
+tags = ["model-weights", "bf16", "gpu", "pytorch"]
+repo = "https://github.com/05yuki/LLM-Fold12"
+description = "Packs BF16 model weights into 12 bits without loss and unpacks them on the GPU, with plug-ins for PyTorch and other runtimes."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

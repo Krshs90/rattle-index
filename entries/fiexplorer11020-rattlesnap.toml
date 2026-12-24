@@ -1,0 +1,15 @@
+id = "fiexplorer11020-rattlesnap"
+name = "rattlesnap"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["code-screenshots", "syntax-highlighting", "cli"]
+repo = "https://github.com/FiExplorer11020/rattlesnap"
+description = "Command that turns source code into a styled picture within milliseconds and without a browser."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

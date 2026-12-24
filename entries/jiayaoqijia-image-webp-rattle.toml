@@ -1,0 +1,17 @@
+id = "jiayaoqijia-image-webp-rattle"
+name = "image-webp-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["webp", "image", "decoder"]
+repo = "https://github.com/jiayaoqijia/image-webp-rattle"
+description = "Handles lossy, lossless and transparent WebP images, proving the arithmetic behind the pixels."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "image_webp_rattle"
+targets = ["//webp:webp", "//webp_codes:webp_codes", "//webp_lossy:webp_lossy", "//webp_transform:webp_transform"]
+
+[native]
+foreign_shims = false

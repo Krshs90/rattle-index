@@ -1,0 +1,17 @@
+id = "jiayaoqijia-smallstr-rattle"
+name = "smallstr-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["small-string", "inline-storage"]
+repo = "https://github.com/jiayaoqijia/smallstr-rattle"
+description = "Strings that hold short text without allocating and provably act like ordinary ones."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "smallstr_rattle"
+targets = ["//smallstr:smallstr"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "m1rceadogaru-todo-rattle"
+name = "todo-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["todo", "web-app", "json"]
+repo = "https://github.com/M1rceaDogaru/todo-rattle"
+description = "To-do list with a web page, where storage, JSON and request handling are proved and the socket code stays simple."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

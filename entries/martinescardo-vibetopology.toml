@@ -1,0 +1,15 @@
+id = "martinescardo-vibetopology"
+name = "VibeTopology"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "proof-libraries"
+tags = ["univalent-foundations", "topology", "agda"]
+repo = "https://github.com/martinescardo/VibeTopology"
+description = "Machine translation of the Agda library TypeTopology to AnTT, including notes on the process. The experiment is finished."
+platforms = []
+
+[build]
+system = "antt"
+
+[native]
+foreign_shims = false

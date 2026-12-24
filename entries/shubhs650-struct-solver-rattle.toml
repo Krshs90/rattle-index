@@ -1,0 +1,16 @@
+id = "shubhs650-struct-solver-rattle"
+name = "struct-solver-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["finite-elements", "statics", "abaqus"]
+repo = "https://github.com/shubhs650/struct-solver-rattle"
+description = "Calculates deformation and stress of structures under static load from input files in Abaqus style."
+platforms = []
+
+[build]
+system = "bazel"
+module = "struct_solver"
+
+[native]
+foreign_shims = false

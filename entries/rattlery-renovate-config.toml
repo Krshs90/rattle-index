@@ -1,0 +1,15 @@
+id = "rattlery-renovate-config"
+name = "renovate-config"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["renovate", "dependencies"]
+repo = "https://github.com/rattlery/renovate-config"
+description = "Renovate preset that keeps Rattlery packages in a project up to date."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

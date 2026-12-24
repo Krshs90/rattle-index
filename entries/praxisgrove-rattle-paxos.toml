@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-paxos"
+name = "rattle-paxos"
+ecosystem = "both"
+kind = "crate"
+category = "domain-specific"
+tags = ["paxos", "consensus", "replicated-log"]
+repo = "https://github.com/PraxisGrove/rattle-paxos"
+description = "Paxos for a single value and for a replicated log with commits and compaction."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_paxos"
+targets = ["//:rattle_paxos"]
+
+[native]
+foreign_shims = false

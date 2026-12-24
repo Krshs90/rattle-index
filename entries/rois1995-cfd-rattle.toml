@@ -1,0 +1,17 @@
+id = "rois1995-cfd-rattle"
+name = "CFD_Rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["fluid-dynamics", "finite-volume", "simd"]
+repo = "https://github.com/rois1995/CFD_Rattle"
+description = "Finite volume solver for fluid flow that shares its contracts with a companion version in Lean."
+platforms = []
+
+[build]
+system = "bazel"
+module = "cfd_rattle"
+targets = ["//burgers1d:burgers1d", "//phase0/simd_smoke:simd_smoke", "//phase0/float_smoke:float_smoke", "//phase0/scalar_smoke:scalar_smoke"]
+
+[native]
+foreign_shims = false

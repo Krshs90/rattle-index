@@ -1,0 +1,15 @@
+id = "mattyv-matching-engine-ideas"
+name = "matching-engine-ideas"
+ecosystem = "rattle"
+kind = "app"
+category = "domain-specific"
+tags = ["order-book", "exchange", "low-latency", "c++"]
+repo = "https://github.com/mattyv/matching-engine-ideas"
+description = "Designs for an exchange matching engine in C++, with one of them ported to Rattle, proved and raced against the originals."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

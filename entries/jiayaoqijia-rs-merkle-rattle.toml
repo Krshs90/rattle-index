@@ -1,0 +1,17 @@
+id = "jiayaoqijia-rs-merkle-rattle"
+name = "rs_merkle-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["merkle-tree", "multiproof"]
+repo = "https://github.com/jiayaoqijia/rs_merkle-rattle"
+description = "Merkle trees with single and multi-leaf proofs, verified against a formal description of the tree."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rs_merkle_rattle"
+targets = ["//rs_merkle:rs_merkle"]
+
+[native]
+foreign_shims = false

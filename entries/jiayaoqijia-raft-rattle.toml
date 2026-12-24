@@ -1,0 +1,17 @@
+id = "jiayaoqijia-raft-rattle"
+name = "raft-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["raft", "consensus", "replicated-log"]
+repo = "https://github.com/jiayaoqijia/raft-rattle"
+description = "Decision logic of a single Raft node, covering elections and the replicated log, with proofs."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "raft_rattle"
+targets = ["//raft:raft"]
+
+[native]
+foreign_shims = false

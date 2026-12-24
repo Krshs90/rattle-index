@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-kerberos"
+name = "rattle-kerberos"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["kerberos", "authentication", "aes-cts"]
+repo = "https://github.com/PraxisGrove/rattle-kerberos"
+description = "Kerberos 5 tickets in DER along with the protocol's key derivation and AES encryption type."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_kerberos"
+targets = ["//:rattle_kerberos"]
+
+[native]
+foreign_shims = false

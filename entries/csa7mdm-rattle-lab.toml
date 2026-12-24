@@ -1,0 +1,15 @@
+id = "csa7mdm-rattle-lab"
+name = "rattle-lab"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["compiler-build", "zlib", "reproducibility"]
+repo = "https://github.com/csa7mdm/rattle-lab"
+description = "Build log and measurements of the compiler and its zlib, repeated on different processors."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

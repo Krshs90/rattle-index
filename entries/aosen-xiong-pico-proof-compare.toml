@@ -1,0 +1,16 @@
+id = "aosen-xiong-pico-proof-compare"
+name = "pico-proof-compare"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "formal-models"
+tags = ["pico", "immutability", "type-system", "proof-comparison"]
+repo = "https://github.com/aosen-xiong/pico-proof-compare"
+description = "The same immutability type calculus formalized in seven proof systems, AnTT among them, to compare the results."
+platforms = []
+
+[build]
+system = "antt"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false

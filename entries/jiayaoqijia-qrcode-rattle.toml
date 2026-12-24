@@ -1,0 +1,17 @@
+id = "jiayaoqijia-qrcode-rattle"
+name = "qrcode-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["qr-code", "svg", "reed-solomon"]
+repo = "https://github.com/jiayaoqijia/qrcode-rattle"
+description = "Makes QR codes of any version as text or SVG, with error correction proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "qrcode_rattle"
+targets = ["//qrcode:qrcode"]
+
+[native]
+foreign_shims = false

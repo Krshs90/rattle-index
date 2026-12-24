@@ -1,0 +1,17 @@
+id = "jiayaoqijia-frost-ristretto255-rattle"
+name = "frost-ristretto255-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["frost", "threshold-signatures", "ristretto255"]
+repo = "https://github.com/jiayaoqijia/frost-ristretto255-rattle"
+description = "Threshold signing with FROST: a proof shows that a quorum of honest signers always succeeds."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "frost_ristretto255_rattle"
+targets = ["//frost_ristretto255:frost_ristretto255"]
+
+[native]
+foreign_shims = false

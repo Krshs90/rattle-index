@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-timer"
+name = "rattle-timer"
+ecosystem = "both"
+kind = "crate"
+category = "os-and-system"
+tags = ["timing-wheel", "scheduler"]
+repo = "https://github.com/PraxisGrove/rattle-timer"
+description = "Hierarchical timing wheel that starts and advances timers in constant time, with periodic jobs."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_timer"
+targets = ["//:rattle_timer"]
+
+[native]
+foreign_shims = false

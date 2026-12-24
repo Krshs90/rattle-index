@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-lexer"
+name = "rattle-lexer"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["lexer", "pratt-parser", "diagnostics"]
+repo = "https://github.com/PraxisGrove/rattle-lexer"
+description = "Groundwork for writing a language front end: spans, a cursor, operator precedence and error carets."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_lexer"
+targets = ["//:rattle_lexer"]
+
+[native]
+foreign_shims = false

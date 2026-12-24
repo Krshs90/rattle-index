@@ -1,0 +1,15 @@
+id = "ethaenall-gossamer"
+name = "gossamer"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["physics", "cloth", "fluid-simulation"]
+repo = "https://github.com/ethaenall/gossamer"
+description = "Real-time simulation of water and cloth in small demos, with the mathematics they share checked by Open Rattle."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

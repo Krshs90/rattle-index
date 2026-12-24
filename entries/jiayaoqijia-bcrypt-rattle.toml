@@ -1,0 +1,17 @@
+id = "jiayaoqijia-bcrypt-rattle"
+name = "bcrypt-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["bcrypt", "password-hashing"]
+repo = "https://github.com/jiayaoqijia/bcrypt-rattle"
+description = "Password hashing and checking with bcrypt, proved to follow its definition down to the stored text."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "bcrypt_rattle"
+targets = ["//bcrypt:bcrypt"]
+
+[native]
+foreign_shims = false

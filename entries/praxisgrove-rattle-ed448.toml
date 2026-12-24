@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ed448"
+name = "rattle-ed448 (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["ed448", "x448", "signatures"]
+repo = "https://github.com/PraxisGrove/rattle-ed448"
+description = "Key exchange and signatures on the 448-bit Goldilocks curve."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ed448"
+targets = ["//:rattle_ed448"]
+
+[native]
+foreign_shims = false

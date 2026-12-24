@@ -1,0 +1,16 @@
+id = "elefthei-rattle"
+name = "rattle (elefthei)"
+ecosystem = "rattle"
+kind = "fork"
+category = "proof-libraries"
+tags = ["codata", "coinduction", "streams"]
+repo = "https://github.com/elefthei/rattle"
+description = "Fork that brings codata and coinductive proofs to AnTT and uses them on a program with an endless stream."
+platforms = []
+upstream_fork = "Adds codata and coinduction to the AnTT library"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

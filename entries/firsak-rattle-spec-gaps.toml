@@ -1,0 +1,15 @@
+id = "firsak-rattle-spec-gaps"
+name = "rattle-spec-gaps"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "verification-and-auditing"
+tags = ["specification", "mutation-testing", "server"]
+repo = "https://github.com/Firsak/rattle-spec-gaps"
+description = "Plants 58 mistakes in a small proved server to show which ones the proofs let through, and why."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

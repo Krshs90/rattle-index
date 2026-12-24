@@ -1,0 +1,17 @@
+id = "jiayaoqijia-base64ct-rattle"
+name = "base64ct-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["base64", "constant-time"]
+repo = "https://github.com/jiayaoqijia/base64ct-rattle"
+description = "Base64 that avoids data-dependent branches and lookups, in eight alphabets, with a correctness proof."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "base64ct_rattle"
+targets = ["//base64ct:base64ct"]
+
+[native]
+foreign_shims = false

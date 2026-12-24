@@ -1,0 +1,18 @@
+id = "leofilllium-strike"
+name = "strike"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["web-framework", "rest-api", "openapi", "postgresql"]
+repo = "https://github.com/leofilllium/strike"
+description = "Web framework for typed REST endpoints that documents itself, with PostgreSQL support. Experimental and unproved."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

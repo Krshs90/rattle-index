@@ -1,0 +1,16 @@
+id = "unraveltao-unravel"
+name = "Unravel"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["language-fork", "zed", "language-server"]
+repo = "https://github.com/unraveltao/Unravel"
+description = "Language derived from Rattle with its own file type, language server and support for the Zed editor."
+platforms = []
+upstream_fork = "Renamed language with its own LSP and Zed support"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

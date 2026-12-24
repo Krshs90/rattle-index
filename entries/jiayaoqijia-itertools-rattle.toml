@@ -1,0 +1,17 @@
+id = "jiayaoqijia-itertools-rattle"
+name = "itertools-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["iterators", "adaptors"]
+repo = "https://github.com/jiayaoqijia/itertools-rattle"
+description = "More than twenty extra iterator adaptors, such as grouping and merging, with a proof for each."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "itertools_rattle"
+targets = ["//itertools:itertools"]
+
+[native]
+foreign_shims = false

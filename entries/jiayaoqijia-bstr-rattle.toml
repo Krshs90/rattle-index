@@ -1,0 +1,17 @@
+id = "jiayaoqijia-bstr-rattle"
+name = "bstr-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["byte-strings", "utf-8", "search"]
+repo = "https://github.com/jiayaoqijia/bstr-rattle"
+description = "String operations on bytes that need not be valid UTF-8, such as search, trimming and line splitting."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "bstr_rattle"
+targets = ["//bstr:bstr"]
+
+[native]
+foreign_shims = false

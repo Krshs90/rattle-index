@@ -1,0 +1,17 @@
+id = "jiayaoqijia-vsss-rs-rattle"
+name = "vsss-rs-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["secret-sharing", "shamir", "feldman"]
+repo = "https://github.com/jiayaoqijia/vsss-rs-rattle"
+description = "Splits a secret into shares and proves both recovery with a quorum and secrecy below it."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "vsss_rs_rattle"
+targets = ["//vsss_rs:vsss_rs"]
+
+[native]
+foreign_shims = false

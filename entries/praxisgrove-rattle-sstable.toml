@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-sstable"
+name = "rattle-sstable"
+ecosystem = "both"
+kind = "crate"
+category = "databases"
+tags = ["sstable", "leveldb", "bloom-filter"]
+repo = "https://github.com/PraxisGrove/rattle-sstable"
+description = "Immutable sorted tables like those of LevelDB, with shared key prefixes, a Bloom filter and checksums."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_sstable"
+targets = ["//:rattle_sstable"]
+
+[native]
+foreign_shims = false

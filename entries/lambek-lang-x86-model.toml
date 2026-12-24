@@ -1,0 +1,17 @@
+id = "lambek-lang-x86-model"
+name = "x86-model"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "formal-models"
+tags = ["x86", "isa", "lean"]
+repo = "https://github.com/lambek-lang/x86-model"
+description = "The formal x86 processor model from Open Rattle as a repository of its own, in Lean and AnTT."
+platforms = []
+
+[build]
+system = "antt"
+mount = "X86"
+native_extensions = ["nat"]
+
+[native]
+foreign_shims = false

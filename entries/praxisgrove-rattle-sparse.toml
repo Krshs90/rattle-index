@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-sparse"
+name = "rattle-sparse"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["sparse-matrix", "csr", "conjugate-gradient"]
+repo = "https://github.com/PraxisGrove/rattle-sparse"
+description = "Sparse matrices in COO and CSR form with products, and a conjugate gradient solver."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_sparse"
+targets = ["//:rattle_sparse"]
+
+[native]
+foreign_shims = false

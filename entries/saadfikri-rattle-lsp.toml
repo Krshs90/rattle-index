@@ -1,0 +1,15 @@
+id = "saadfikri-rattle-lsp"
+name = "rattle-lsp"
+ecosystem = "rattle"
+kind = "editor"
+category = "editor-support"
+tags = ["language-server", "diagnostics"]
+repo = "https://github.com/saadfikri/rattle-lsp"
+description = "Language server that brings errors and other editor features to Rattle files."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "editor plugin"

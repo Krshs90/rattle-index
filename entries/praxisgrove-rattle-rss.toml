@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-rss"
+name = "rattle-rss"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["rss", "atom", "feeds"]
+repo = "https://github.com/PraxisGrove/rattle-rss"
+description = "Generates RSS and Atom feeds with proper escaping and reads their entries back."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_rss"
+targets = ["//:rattle_rss"]
+
+[native]
+foreign_shims = false

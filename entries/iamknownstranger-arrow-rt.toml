@@ -1,0 +1,18 @@
+id = "iamknownstranger-arrow-rt"
+name = "arrow-rt"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["apache-arrow", "ipc", "columnar"]
+repo = "https://github.com/iamknownstranger/arrow-rt"
+description = "Reads uncompressed Arrow streams that have one column of floats and computes on them, with a bridge to Rust."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

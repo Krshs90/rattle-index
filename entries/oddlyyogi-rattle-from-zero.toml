@@ -1,0 +1,15 @@
+id = "oddlyyogi-rattle-from-zero"
+name = "rattle-from-zero"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["video-course", "ledger"]
+repo = "https://github.com/oddlyyogi/rattle-from-zero"
+description = "Companion code for a video course that builds a bank ledger and proves that no money disappears."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

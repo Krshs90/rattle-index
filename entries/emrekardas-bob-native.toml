@@ -1,0 +1,15 @@
+id = "emrekardas-bob-native"
+name = "bob-native"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["3d-modeling", "macos", "rust"]
+repo = "https://github.com/emrekardas/bob-native"
+description = "Mac version of the Bob 3D modeller, obtained by translating its Rattle source to Rust."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

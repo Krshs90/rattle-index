@@ -1,0 +1,15 @@
+id = "southpolesteve-rattle-workers"
+name = "rattle-workers"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["cloudflare-workers", "webassembly", "serverless"]
+repo = "https://github.com/southpolesteve/rattle-workers"
+description = "Runs Rattle code inside a Cloudflare Worker by lowering the compiler's intermediate form to WebAssembly."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

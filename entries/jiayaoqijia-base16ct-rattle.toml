@@ -1,0 +1,17 @@
+id = "jiayaoqijia-base16ct-rattle"
+name = "base16ct-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["hex", "base16", "secrets"]
+repo = "https://github.com/jiayaoqijia/base16ct-rattle"
+description = "Hex encoding meant for secrets. Results are proved, constant timing is not."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "base16ct_rattle"
+targets = ["//base16ct:base16ct"]
+
+[native]
+foreign_shims = false

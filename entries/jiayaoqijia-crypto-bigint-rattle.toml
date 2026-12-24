@@ -1,0 +1,17 @@
+id = "jiayaoqijia-crypto-bigint-rattle"
+name = "crypto-bigint-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["bigint", "montgomery", "modular-arithmetic"]
+repo = "https://github.com/jiayaoqijia/crypto-bigint-rattle"
+description = "Fixed-width big integers for cryptographic code, including Montgomery arithmetic, proved exact."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "crypto_bigint_rattle"
+targets = ["//crypto_bigint:crypto_bigint"]
+
+[native]
+foreign_shims = false

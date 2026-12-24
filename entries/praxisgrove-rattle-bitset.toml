@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bitset"
+name = "rattle-bitset"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["bitset", "rank-select", "succinct"]
+repo = "https://github.com/PraxisGrove/rattle-bitset"
+description = "Dense bit sets, a succinct bit vector answering rank and select, and arrays of fixed-width packed integers."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bitset"
+targets = ["//:rattle_bitset"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "ndokutovich-rattle-budget"
+name = "rattle-budget"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["allocation", "rounding", "budget"]
+repo = "https://github.com/ndokutovich/rattle-budget"
+description = "Divides a whole-number budget among four weighted shares, as a test project for the Definitely Proved toolchain."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_budget"
+targets = ["//app:app", "//lib:rattle_budget_lib"]
+
+[native]
+foreign_shims = false

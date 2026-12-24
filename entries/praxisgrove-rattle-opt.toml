@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-opt"
+name = "rattle-opt"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["optimization", "simplex", "nelder-mead"]
+repo = "https://github.com/PraxisGrove/rattle-opt"
+description = "Root finding, function minimization with or without gradients, and a simplex solver for linear programs."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_opt"
+targets = ["//:rattle_opt"]
+
+[native]
+foreign_shims = false

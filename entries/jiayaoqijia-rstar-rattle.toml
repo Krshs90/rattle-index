@@ -1,0 +1,17 @@
+id = "jiayaoqijia-rstar-rattle"
+name = "rstar-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["r-tree", "spatial-index", "nearest-neighbor"]
+repo = "https://github.com/jiayaoqijia/rstar-rattle"
+description = "Spatial index for points with proved nearest-neighbour and box queries."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rstar_rattle"
+targets = ["//rstar:rstar"]
+
+[native]
+foreign_shims = false

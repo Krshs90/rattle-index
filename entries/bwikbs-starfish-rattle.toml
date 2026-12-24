@@ -1,0 +1,15 @@
+id = "bwikbs-starfish-rattle"
+name = "starfish-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["browser-engine", "html", "png"]
+repo = "https://github.com/bwikbs/starfish-rattle"
+description = "Port of the starfish browser engine that draws a static web page to a PNG picture."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

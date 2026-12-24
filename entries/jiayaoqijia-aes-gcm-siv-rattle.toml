@@ -1,0 +1,17 @@
+id = "jiayaoqijia-aes-gcm-siv-rattle"
+name = "aes-gcm-siv-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["aes-gcm-siv", "aead", "misuse-resistant"]
+repo = "https://github.com/jiayaoqijia/aes-gcm-siv-rattle"
+description = "Nonce-misuse-resistant AES encryption that follows RFC 8452 for all inputs, by proof."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "aes_gcm_siv_rattle"
+targets = ["//aes_gcm_siv:aes_gcm_siv"]
+
+[native]
+foreign_shims = false

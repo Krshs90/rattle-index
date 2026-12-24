@@ -1,0 +1,15 @@
+id = "rahmanziaur-rattle"
+name = "rattle"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["tutorial", "students", "beginners"]
+repo = "https://github.com/rahmanziaur/rattle"
+description = "Tutorial for computer science students who already know the basics of C or Java."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

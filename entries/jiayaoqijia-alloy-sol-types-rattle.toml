@@ -1,0 +1,17 @@
+id = "jiayaoqijia-alloy-sol-types-rattle"
+name = "alloy-sol-types-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["solidity", "abi", "ethereum"]
+repo = "https://github.com/jiayaoqijia/alloy-sol-types-rattle"
+description = "Encodes and decodes Solidity calls, errors and values, with proofs that they survive the trip."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "alloy_sol_types_rattle"
+targets = ["//alloy_sol_types:alloy_sol_types"]
+
+[native]
+foreign_shims = false

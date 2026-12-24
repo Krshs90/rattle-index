@@ -1,0 +1,16 @@
+id = "disturbing-rattle"
+name = "rattle (disturbing)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["maintenance", "bug-fixes", "language-server"]
+repo = "https://github.com/disturbing/rattle"
+description = "Caretaker fork called d-rattle that collects fixes for the compiler, editor tools and library until upstream returns."
+platforms = []
+upstream_fork = "Ports fixes in reviewed waves, released as d-rattle"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

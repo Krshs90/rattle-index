@@ -1,10 +1,10 @@
 id = "silent-wolf-labs-rattle-gtpu"
-name = "rattle-gtpu"
+name = "rattle-gtpu-comparison"
 ecosystem = "rattle"
 kind = "crate"
 category = "networking"
 tags = ["gtp-u", "5g", "telecom", "tunneling"]
-repo = "https://github.com/Silent-Wolf-Labs/rattle-gtpu"
+repo = "https://github.com/Silent-Wolf-Labs/rattle-gtpu-comparison"
 description = "Codec for GTP-U, the tunnelling protocol that carries mobile user traffic in 4G and 5G cores. Experimental, with proofs."
 platforms = ["linux"]
 

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-redb-rattle"
+name = "redb-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["key-value-store", "transactions", "crash-safety"]
+repo = "https://github.com/jiayaoqijia/redb-rattle"
+description = "Embedded key-value store. Its commits are proved to be all or nothing, even across crashes."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "redb_rattle"
+targets = ["//redb:redb"]
+
+[native]
+foreign_shims = false

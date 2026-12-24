@@ -1,0 +1,15 @@
+id = "rattle-foundation-setup-rattle"
+name = "setup-rattle (rattle-foundation)"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["github-actions", "ci", "windows"]
+repo = "https://github.com/rattle-foundation/setup-rattle"
+description = "GitHub Action that installs a checked copy of the compiler and proves a project on each push."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

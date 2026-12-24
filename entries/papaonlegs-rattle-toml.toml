@@ -1,0 +1,17 @@
+id = "papaonlegs-rattle-toml"
+name = "rattle-toml"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["toml", "config", "parser"]
+repo = "https://github.com/papaonlegs/rattle-toml"
+description = "TOML 1.0 parser that never panics and reports the line and column of an error."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_toml"
+targets = ["//:rattle_toml"]
+
+[native]
+foreign_shims = false

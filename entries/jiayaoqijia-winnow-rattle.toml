@@ -1,0 +1,17 @@
+id = "jiayaoqijia-winnow-rattle"
+name = "winnow-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["parser-combinators", "parsing"]
+repo = "https://github.com/jiayaoqijia/winnow-rattle"
+description = "Parser combinators whose behaviour is described by a single proved relation."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "winnow_rattle"
+targets = ["//winnow:winnow"]
+
+[native]
+foreign_shims = false

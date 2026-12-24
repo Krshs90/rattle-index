@@ -1,0 +1,16 @@
+id = "shubhs650-nonlinear-solver-rattle"
+name = "nonlinear-solver-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["finite-elements", "sparse-solver", "nonlinear"]
+repo = "https://github.com/shubhs650/nonlinear-solver-rattle"
+description = "Nonlinear structural analysis in 3D on top of its own direct solver for sparse systems."
+platforms = []
+
+[build]
+system = "bazel"
+module = "nonlinear_solver"
+
+[native]
+foreign_shims = false

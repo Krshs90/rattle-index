@@ -1,0 +1,18 @@
+id = "muhammadhuraizasghar-rattle-verified-agent-budget-guard"
+name = "rattle-verified-agent-budget-guard"
+ecosystem = "rattle"
+kind = "crate"
+category = "agent-tooling"
+tags = ["budget", "cost-control", "rust"]
+repo = "https://github.com/muhammadhuraizasghar/rattle-verified-agent-budget-guard"
+description = "Contracts for a guard that stops an agent from overspending, with a tested Rust version of the same interface."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

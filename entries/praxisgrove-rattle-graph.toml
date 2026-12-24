@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-graph"
+name = "rattle-graph"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["graph-algorithms", "shortest-path", "scc"]
+repo = "https://github.com/PraxisGrove/rattle-graph"
+description = "Classic graph algorithms: shortest paths, strongly connected components, topological order, spanning trees and flow."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_graph"
+targets = ["//:rattle_graph"]
+
+[native]
+foreign_shims = false

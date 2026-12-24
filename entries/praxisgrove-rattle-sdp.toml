@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-sdp"
+name = "rattle-sdp"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["sdp", "webrtc", "ice"]
+repo = "https://github.com/PraxisGrove/rattle-sdp"
+description = "Session descriptions for calls, with ICE candidates and codec negotiation between two sides."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_sdp"
+targets = ["//:rattle_sdp"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "bumbuboon-rattle-vs-rust-colab"
+name = "rattle-vs-rust-colab"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["google-colab", "rust", "japanese"]
+repo = "https://github.com/bumbuboon/rattle-vs-rust-colab"
+description = "Speed comparison of Rattle and Rust that anyone can rerun on Google Colab, written up in Japanese."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

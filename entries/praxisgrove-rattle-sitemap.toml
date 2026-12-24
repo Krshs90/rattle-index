@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-sitemap"
+name = "rattle-sitemap"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["robots-txt", "sitemap", "seo"]
+repo = "https://github.com/PraxisGrove/rattle-sitemap"
+description = "Decides what a crawler may fetch from robots.txt, and builds XML sitemaps and their indexes."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_sitemap"
+targets = ["//:rattle_sitemap"]
+
+[native]
+foreign_shims = false

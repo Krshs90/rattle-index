@@ -1,0 +1,17 @@
+id = "jiayaoqijia-etherparse-rattle"
+name = "etherparse-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["packet-parsing", "ethernet", "tcp-ip"]
+repo = "https://github.com/jiayaoqijia/etherparse-rattle"
+description = "Splits network packets into their layers and proves that those stay in bounds and never overlap."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "etherparse_rattle"
+targets = ["//etherparse:etherparse"]
+
+[native]
+foreign_shims = false

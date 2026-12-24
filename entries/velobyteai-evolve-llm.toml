@@ -1,0 +1,15 @@
+id = "velobyteai-evolve-llm"
+name = "EVOLVE-LLM"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["llm-serving", "openai-api", "scheduling"]
+repo = "https://github.com/VelobyteAI/EVOLVE-LLM"
+description = "Language model server with proved request handling and batching, based on the EVOLVE library."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,15 @@
+id = "salimovartem-rattle-gitcall-proofs"
+name = "rattle-gitcall-proofs"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["corezoid", "manual-proofs", "examples"]
+repo = "https://github.com/salimovartem/rattle-gitcall-proofs"
+description = "Example for the Corezoid platform of a contract that the automatic prover cannot settle, with the proof written by hand."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

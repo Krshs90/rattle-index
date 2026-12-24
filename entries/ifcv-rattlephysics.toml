@@ -1,0 +1,18 @@
+id = "ifcv-rattlephysics"
+name = "RattlePhysics"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["physics", "particles", "fluid"]
+repo = "https://github.com/ifcv/RattlePhysics"
+description = "Two-dimensional particles and a sloshing liquid surface, computed in integers so each run repeats exactly."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

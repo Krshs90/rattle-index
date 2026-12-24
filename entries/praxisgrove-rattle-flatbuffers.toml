@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-flatbuffers"
+name = "rattle-flatbuffers"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["flatbuffers", "zero-copy"]
+repo = "https://github.com/PraxisGrove/rattle-flatbuffers"
+description = "FlatBuffers without copying: a reader, a bounds checker and a builder that shares equal vtables."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_flatbuffers"
+targets = ["//:rattle_flatbuffers"]
+
+[native]
+foreign_shims = false

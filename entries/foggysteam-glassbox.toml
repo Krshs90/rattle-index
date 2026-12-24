@@ -1,0 +1,18 @@
+id = "foggysteam-glassbox"
+name = "glassbox"
+ecosystem = "rattle"
+kind = "app"
+category = "compilers-and-vms"
+tags = ["risc-v", "emulator", "linux", "time-travel"]
+repo = "https://github.com/foggysteam/glassbox"
+description = "RISC-V emulator with proofs of what it executes. It runs Linux and Doom, and can rewind to an earlier point in time."
+platforms = []
+
+[build]
+system = "bazel"
+module = "glassbox"
+targets = ["//glassbox:glassbox"]
+subdir = "proven"
+
+[native]
+foreign_shims = false

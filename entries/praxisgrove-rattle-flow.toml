@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-flow"
+name = "rattle-flow"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["max-flow", "min-cut", "dinic"]
+repo = "https://github.com/PraxisGrove/rattle-flow"
+description = "Maximum flow by Dinic's algorithm, minimum cuts and cheapest-flow allocation."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_flow"
+targets = ["//:rattle_flow"]
+
+[native]
+foreign_shims = false
