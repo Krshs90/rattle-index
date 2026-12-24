@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-scrypt"
+name = "rattle-scrypt"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["scrypt", "kdf", "password-hashing"]
+repo = "https://github.com/PraxisGrove/rattle-scrypt"
+description = "The scrypt key derivation function by itself, tested on the vectors of its RFC."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_scrypt"
+targets = ["//:rattle_scrypt"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "mingyang91-rcore-rattle-sail"
+name = "rcore-rattle-sail"
+ecosystem = "rattle"
+kind = "tool"
+category = "formal-models"
+tags = ["risc-v", "sail", "lean"]
+repo = "https://github.com/mingyang91/rcore-rattle-sail"
+description = "Lean lemmas about the official RISC-V model, and the tooling that carries them over to AnTT for a small kernel."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,17 @@
+id = "konoyo-014-waverattle"
+name = "WaveRattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["acoustics", "fdtd", "finite-elements", "cuda"]
+repo = "https://github.com/Konoyo-014/WaveRattle"
+description = "Simulates sound in rooms and around heads with several wave and ray methods, on CPU or GPU, driven from Python."
+platforms = []
+
+[build]
+system = "bazel"
+module = "wave_rattle"
+targets = ["//crates/waverattle:waverattle"]
+
+[native]
+foreign_shims = false

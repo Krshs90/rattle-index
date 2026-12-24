@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-scram"
+name = "rattle-scram"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["scram", "sasl", "authentication"]
+repo = "https://github.com/PraxisGrove/rattle-scram"
+description = "Password login by SCRAM-SHA-256 where client and server prove themselves to each other."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_scram"
+targets = ["//:rattle_scram"]
+
+[native]
+foreign_shims = false

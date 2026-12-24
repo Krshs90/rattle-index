@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-heap"
+name = "rattle-heap"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["priority-queue", "scheduler", "delay-queue"]
+repo = "https://github.com/PraxisGrove/rattle-heap"
+description = "Priority queues for scheduling, including one with updatable entries and one that releases items after a delay."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_heap"
+targets = ["//:rattle_heap"]
+
+[native]
+foreign_shims = false

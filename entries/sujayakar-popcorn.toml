@@ -11,7 +11,7 @@ platforms = ["linux"]
 [build]
 system = "bazel"
 module = "popcorn"
-targets = ["//os:os", "//tiny:tiny", "//kernel:kernel"]
+targets = ["//kernel:kernel", "//system:system"]
 
 [native]
 foreign_shims = false

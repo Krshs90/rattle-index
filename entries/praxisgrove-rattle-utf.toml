@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-utf"
+name = "rattle-utf"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["unicode", "utf-16", "punycode"]
+repo = "https://github.com/PraxisGrove/rattle-utf"
+description = "Converts between UTF encodings, detects byte order marks and handles Punycode domain labels."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_utf"
+targets = ["//:rattle_utf"]
+
+[native]
+foreign_shims = false

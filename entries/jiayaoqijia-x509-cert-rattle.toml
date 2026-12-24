@@ -1,0 +1,17 @@
+id = "jiayaoqijia-x509-cert-rattle"
+name = "x509-cert-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["x509", "certificates", "der"]
+repo = "https://github.com/jiayaoqijia/x509-cert-rattle"
+description = "Certificate parsing and writing in which each certificate provably has a single encoding."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "x509_cert_rattle"
+targets = ["//der:der", "//spki:spki", "//x509:x509"]
+
+[native]
+foreign_shims = false

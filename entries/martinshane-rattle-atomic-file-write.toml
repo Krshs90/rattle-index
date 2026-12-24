@@ -1,0 +1,17 @@
+id = "martinshane-rattle-atomic-file-write"
+name = "rattle-atomic-file-write"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["atomic-write", "fsync", "files"]
+repo = "https://github.com/martinshane/rattle-atomic-file-write"
+description = "Command that swaps a file's contents for its standard input without ever leaving a half-written file, with every step proved."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_put"
+targets = ["//put:put"]
+
+[native]
+foreign_shims = false

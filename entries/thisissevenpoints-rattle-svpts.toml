@@ -1,0 +1,16 @@
+id = "thisissevenpoints-rattle-svpts"
+name = "Rattle-Svpts"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["windows", "rust-backend", "gui"]
+repo = "https://github.com/thisissevenpoints/Rattle-Svpts"
+description = "Fork documented in Chinese that runs AnTT on Windows and compiles Rattle by way of Rust."
+platforms = []
+upstream_fork = "Adds a Windows port and a Rust backend"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

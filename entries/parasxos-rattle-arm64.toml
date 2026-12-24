@@ -1,0 +1,16 @@
+id = "parasxos-rattle-arm64"
+name = "rattle-arm64 (parasxos)"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["arm64", "linux", "assembler"]
+repo = "https://github.com/parasxos/rattle-arm64"
+description = "Source preview of a native ARM64 Linux compiler. Parts of its backend are proved, the end-to-end theorem is still open."
+platforms = []
+upstream_fork = "Adds a native ARM64 Linux backend and runtime"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

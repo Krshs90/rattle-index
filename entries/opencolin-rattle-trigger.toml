@@ -1,0 +1,15 @@
+id = "opencolin-rattle-trigger"
+name = "rattle-trigger"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["trigger.dev", "human-review", "workflow"]
+repo = "https://github.com/opencolin/rattle-trigger"
+description = "Workflow in which an agent proposes a program and contract, a person reviews it and only proved builds ship."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

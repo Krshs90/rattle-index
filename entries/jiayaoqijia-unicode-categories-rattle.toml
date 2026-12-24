@@ -1,0 +1,17 @@
+id = "jiayaoqijia-unicode-categories-rattle"
+name = "unicode_categories-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["unicode", "general-category"]
+repo = "https://github.com/jiayaoqijia/unicode_categories-rattle"
+description = "Looks up the Unicode general category of a character, with the whole table proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "unicode_categories_rattle"
+targets = ["//unicode_categories:unicode_categories"]
+
+[native]
+foreign_shims = false

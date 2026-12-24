@@ -1,0 +1,15 @@
+id = "garyriver-tour-of-rattle"
+name = "tour-of-rattle"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["interactive", "tutorial", "web"]
+repo = "https://github.com/garyriver/tour-of-rattle"
+description = "Browser lessons that walk through Rattle and AnTT in the manner of the Go language tour."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

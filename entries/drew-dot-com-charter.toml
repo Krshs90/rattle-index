@@ -1,0 +1,15 @@
+id = "drew-dot-com-charter"
+name = "charter"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["hosting", "x402", "payments", "containers"]
+repo = "https://github.com/drew-dot-com/charter"
+description = "Marketplace where agents rent container hosting by the hour and pay in stablecoins. Its money rules are moving to proved Rattle."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

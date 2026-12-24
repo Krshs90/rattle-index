@@ -1,0 +1,17 @@
+id = "jiayaoqijia-bzip2-rattle"
+name = "bzip2-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["bzip2", "decompression"]
+repo = "https://github.com/jiayaoqijia/bzip2-rattle"
+description = "Decompresses bzip2 under a fixed output budget. Some steps are proved, and the driver around them is tested."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "bzip2_rattle"
+targets = ["//bzip2:bzip2"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,18 @@
+id = "thevilledev-pyttle"
+name = "pyttle"
+ecosystem = "rattle"
+kind = "binding"
+category = "interop"
+tags = ["python", "extension-modules", "pyo3"]
+repo = "https://github.com/thevilledev/pyttle"
+description = "Framework for writing Python extension modules in Rattle, comparable to what PyO3 offers Rust programmers."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

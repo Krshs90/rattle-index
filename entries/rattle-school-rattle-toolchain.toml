@@ -1,0 +1,15 @@
+id = "rattle-school-rattle-toolchain"
+name = "rattle-toolchain (rattle-school)"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["prebuilt-compiler", "docker", "macos"]
+repo = "https://github.com/rattle-school/rattle-toolchain"
+description = "Compiler already built for Linux, usable on a Mac through Docker."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

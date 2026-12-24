@@ -1,0 +1,18 @@
+id = "blizzeq-verified-merit-clear"
+name = "verified-merit-clear"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["electricity-market", "auction", "fixed-point"]
+repo = "https://github.com/Blizzeq/verified-merit-clear"
+description = "Clears a one-slot electricity auction by merit order in fixed point, proved and compared with a Python version."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

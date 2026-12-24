@@ -1,0 +1,17 @@
+id = "papaonlegs-rattle-store"
+name = "rattle-store"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["record-store", "secondary-index", "journal"]
+repo = "https://github.com/papaonlegs/rattle-store"
+description = "Durable tables of typed records with secondary indexes and batches that apply fully or not at all."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_store"
+targets = ["//:rattle_store"]
+
+[native]
+foreign_shims = false

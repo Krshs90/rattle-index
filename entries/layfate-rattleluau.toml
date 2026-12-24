@@ -1,0 +1,15 @@
+id = "layfate-rattleluau"
+name = "RattleLuau"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["roblox", "luau", "transpiler"]
+repo = "https://github.com/Layfate/RattleLuau"
+description = "Lets you write Roblox games in Rattle's Rust dialect by turning it into Luau."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

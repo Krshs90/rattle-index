@@ -1,0 +1,15 @@
+id = "chigwell-rpack"
+name = "rpack"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["package-manager", "dependencies", "rattlex"]
+repo = "https://github.com/chigwell/rpack"
+description = "Fetches dependencies from Git for Rattlex projects and picks one version of each for the Bazel build."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-modbus"
+name = "rattle-modbus"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["modbus", "industrial", "scada"]
+repo = "https://github.com/PraxisGrove/rattle-modbus"
+description = "Modbus messages over TCP and serial lines for industrial devices."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_modbus"
+targets = ["//:rattle_modbus"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-aes-rattle"
+name = "aes-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["aes", "ctr", "cbc"]
+repo = "https://github.com/jiayaoqijia/aes-rattle"
+description = "The AES block cipher with CTR and CBC modes. Decryption is proved to undo encryption."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "aes_rattle"
+targets = ["//aes:aes"]
+
+[native]
+foreign_shims = false

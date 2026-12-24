@@ -1,0 +1,15 @@
+id = "victorstewart-prodigy"
+name = "prodigy"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["orchestration", "containers", "deployment"]
+repo = "https://github.com/victorstewart/prodigy"
+description = "Orchestrator that provisions machines and deploys containers. Early software with a partly proved Rattle component."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in its latest release"

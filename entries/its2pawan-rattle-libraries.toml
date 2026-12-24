@@ -1,0 +1,17 @@
+id = "its2pawan-rattle-libraries"
+name = "rattle-libraries"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["json", "http", "websocket", "discord"]
+repo = "https://github.com/Its2Pawan/rattle-libraries"
+description = "Bundle of libraries for web and chat programs, covering JSON, HTTP, WebSocket and the Discord protocol."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_libraries"
+targets = ["//rattle-tls:rattle-tls", "//rattle-http:rattle-http", "//rattle-json:rattle-json"]
+
+[native]
+foreign_shims = false

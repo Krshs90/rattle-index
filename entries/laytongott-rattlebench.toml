@@ -1,0 +1,15 @@
+id = "laytongott-rattlebench"
+name = "RattleBench"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["rust", "c++", "go", "compile-time"]
+repo = "https://github.com/LaytonGott/RattleBench"
+description = "Compares Rattle with three other languages by speed, memory, file size and build time."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

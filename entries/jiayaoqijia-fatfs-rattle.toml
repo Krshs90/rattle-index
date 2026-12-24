@@ -1,0 +1,17 @@
+id = "jiayaoqijia-fatfs-rattle"
+name = "fatfs-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["fat32", "filesystem"]
+repo = "https://github.com/jiayaoqijia/fatfs-rattle"
+description = "Read-only access to FAT volumes, proved to match its definition even on corrupted disks."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "fatfs_rattle"
+targets = ["//fatfs:fatfs"]
+
+[native]
+foreign_shims = false

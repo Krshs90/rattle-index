@@ -1,0 +1,17 @@
+id = "jiayaoqijia-ruzstd-rattle"
+name = "ruzstd-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["zstd", "decompression"]
+repo = "https://github.com/jiayaoqijia/ruzstd-rattle"
+description = "Decompresses Zstandard safely on any input, with individual steps proved from the RFC."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "ruzstd_rattle"
+targets = ["//ruzstd:ruzstd"]
+
+[native]
+foreign_shims = false

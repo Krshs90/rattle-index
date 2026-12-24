@@ -1,0 +1,15 @@
+id = "velofy-recoon"
+name = "recoon"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["screen-recording", "webcam", "macos"]
+repo = "https://github.com/velofy/recoon"
+description = "Screen recorder with a movable webcam picture. Its clock and audio mixer come from a Rattle core."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

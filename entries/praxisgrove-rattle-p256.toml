@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-p256"
+name = "rattle-p256"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["p256", "ecdsa", "ecdh"]
+repo = "https://github.com/PraxisGrove/rattle-p256"
+description = "NIST P-256 curve with shared secrets, compressed points and deterministic ECDSA."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_p256"
+targets = ["//:rattle_p256"]
+
+[native]
+foreign_shims = false

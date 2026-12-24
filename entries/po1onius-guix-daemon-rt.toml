@@ -1,0 +1,15 @@
+id = "po1onius-guix-daemon-rt"
+name = "guix-daemon-rt"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["guix", "build-daemon", "packages"]
+repo = "https://github.com/po1onius/guix-daemon-rt"
+description = "Replacement for the Guix build daemon that schedules builds and collects garbage without the original C++ code."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

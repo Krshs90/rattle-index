@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-mldsa"
+name = "rattle-mldsa (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["ml-dsa", "post-quantum", "signatures"]
+repo = "https://github.com/PraxisGrove/rattle-mldsa"
+description = "Lattice signatures of FIPS 204 at all three security levels."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_mldsa"
+targets = ["//:rattle_mldsa"]
+
+[native]
+foreign_shims = false

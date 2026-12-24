@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-sip"
+name = "rattle-sip"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["sip", "voip", "sdp"]
+repo = "https://github.com/PraxisGrove/rattle-sip"
+description = "SIP messages for setting up calls, with the session descriptions inside them."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_sip"
+targets = ["//:rattle_sip"]
+
+[native]
+foreign_shims = false

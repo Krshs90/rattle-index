@@ -1,0 +1,15 @@
+id = "empt-y-cairn-os"
+name = "Cairn-OS"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["operating-system", "containers", "qemu"]
+repo = "https://github.com/Empt-y/Cairn-OS"
+description = "Hobby operating system in Rust and Rattle where each app gets its own container. So far it reaches a command prompt in QEMU."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

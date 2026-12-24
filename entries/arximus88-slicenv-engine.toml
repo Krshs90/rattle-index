@@ -1,0 +1,17 @@
+id = "arximus88-slicenv-engine"
+name = "slicenv-engine"
+ecosystem = "rattle"
+kind = "app"
+category = "domain-specific"
+tags = ["3d-printing", "slicer", "stl"]
+repo = "https://github.com/arximus88/slicenv-engine"
+description = "Start of a 3D printing slicer. It draws a quick preview of each layer's outer wall and cannot produce prints yet."
+platforms = []
+
+[build]
+system = "bazel"
+module = "slicenv_engine"
+targets = ["//:slicenv_engine"]
+
+[native]
+foreign_shims = false

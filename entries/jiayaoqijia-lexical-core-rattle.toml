@@ -1,0 +1,17 @@
+id = "jiayaoqijia-lexical-core-rattle"
+name = "lexical-core-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["number-parsing", "float-formatting"]
+repo = "https://github.com/jiayaoqijia/lexical-core-rattle"
+description = "Converts numbers to and from text, proving the value as well as where an error is reported."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "lexical_core_rattle"
+targets = ["//lexical_core:lexical_core"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,18 @@
+id = "erikgoldman-uroko-sync"
+name = "uroko-sync"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["multiplayer", "netcode", "ecs"]
+repo = "https://github.com/ErikGoldman/uroko-sync"
+description = "Keeps fast multiplayer games in step by predicting ahead at a fixed tick, on top of the Uroko ECS."
+platforms = []
+
+[build]
+system = "bazel"
+module = "uroko_sync"
+targets = ["//cue:cue", "//link:link", "//wire:wire", "//clock:clock"]
+subdir = "rattle"
+
+[native]
+foreign_shims = false

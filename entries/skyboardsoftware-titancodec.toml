@@ -1,0 +1,15 @@
+id = "skyboardsoftware-titancodec"
+name = "titancodec"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["codec", "book", "go"]
+repo = "https://github.com/skyboardsoftware/titancodec"
+description = "Teaching kit around a real codec, with exercises in AnTT, Rattle and Go that accompany a book."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

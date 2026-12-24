@@ -1,0 +1,18 @@
+id = "zerosize-dev-cap"
+name = "cap"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["json", "avx512", "simd"]
+repo = "https://github.com/zerosize-dev/cap"
+description = "JSON parser with hand-written AVX-512 kernels whose machine code is proved safe."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

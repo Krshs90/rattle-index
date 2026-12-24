@@ -1,0 +1,15 @@
+id = "vincentkoc-maze-eval"
+name = "maze-eval"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["maze-solver", "languages", "search"]
+repo = "https://github.com/vincentkoc/maze-eval"
+description = "Times five languages, Rattle among them, on the same small maze and replays the race in the browser."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

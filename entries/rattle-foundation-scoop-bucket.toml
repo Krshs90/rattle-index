@@ -1,0 +1,15 @@
+id = "rattle-foundation-scoop-bucket"
+name = "scoop-bucket"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["scoop", "windows"]
+repo = "https://github.com/rattle-foundation/scoop-bucket"
+description = "Installs the Rattle Foundation builds on Windows with the Scoop package manager."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

@@ -1,0 +1,15 @@
+id = "nelsonifenna-rattle-alpha2-reproduction"
+name = "rattle-alpha2-reproduction"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "verification-and-auditing"
+tags = ["reproducible-builds", "ever-guild"]
+repo = "https://github.com/Nelsonifenna/rattle-alpha2-reproduction"
+description = "Record of an independent attempt to reproduce an alpha release of the Ever Guild distribution."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

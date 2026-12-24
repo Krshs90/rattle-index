@@ -1,0 +1,18 @@
+id = "igor-kupczynski-hatchet-rattle"
+name = "hatchet-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["durable-execution", "workflow", "linear-types"]
+repo = "https://github.com/igor-kupczynski/hatchet-rattle"
+description = "Unofficial Hatchet workflow experiment in which the compiler refuses tasks that could be replayed wrongly or forgotten."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

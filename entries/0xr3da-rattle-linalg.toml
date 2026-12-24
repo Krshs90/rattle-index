@@ -1,0 +1,18 @@
+id = "0xr3da-rattle-linalg"
+name = "rattle-linalg (0xR3da)"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["linear-algebra", "matrix-vector", "dot-product"]
+repo = "https://github.com/0xR3da/rattle-linalg"
+description = "Tiny linear algebra crate whose dot product and matrix-vector kernels for 2x2 byte matrices are proved exact."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_linalg"
+targets = ["//dense:dense"]
+subdir = "native"
+
+[native]
+foreign_shims = false

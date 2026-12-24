@@ -1,0 +1,15 @@
+id = "apenugon-pbr-rattle"
+name = "pbr-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["textures", "pbr", "procedural"]
+repo = "https://github.com/apenugon/pbr-rattle"
+description = "Generates repeatable material textures, from colour and normals to roughness and height, as sets of PNG files."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

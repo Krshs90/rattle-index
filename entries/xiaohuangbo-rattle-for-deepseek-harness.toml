@@ -1,0 +1,16 @@
+id = "xiaohuangbo-rattle-for-deepseek-harness"
+name = "rattle_for_deepseek_harness"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["chinese", "deepseek", "macos", "language-fork"]
+repo = "https://github.com/xiaohuangbo/rattle_for_deepseek_harness"
+description = "Fork for Chinese speakers that merges Open Rattle's changes and adds a plug-in for the DeepSeek harness."
+platforms = []
+upstream_fork = "Merges Open Rattle, adds Chinese support and builds"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-x448-rattle"
+name = "x448-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["x448", "ecdh", "key-exchange"]
+repo = "https://github.com/jiayaoqijia/x448-rattle"
+description = "Diffie-Hellman key agreement on Curve448, proved to match RFC 7748."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "x448_rattle"
+targets = ["//x448:x448"]
+
+[native]
+foreign_shims = false

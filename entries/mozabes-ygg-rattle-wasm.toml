@@ -1,0 +1,15 @@
+id = "mozabes-ygg-rattle-wasm"
+name = "ygg-rattle-wasm"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["webassembly", "threads", "webgpu", "node.js"]
+repo = "https://github.com/mozabes/ygg-rattle-wasm"
+description = "Builds Rattle programs for browsers and Node, including threads, files, sockets and WebGPU."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

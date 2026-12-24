@@ -1,0 +1,15 @@
+id = "karembenchikha-rattle-bench"
+name = "rattle-bench (KaremBenChikha)"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["web-server", "node.js", "rust", "load-testing"]
+repo = "https://github.com/KaremBenChikha/rattle-bench"
+description = "Compares one small web app in three languages, and shows how overload brought down the server proved free of panics."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

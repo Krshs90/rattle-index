@@ -1,0 +1,15 @@
+id = "ravistakumar-chartless"
+name = "chartless"
+ecosystem = "antt"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["coding-agents", "proof-tasks", "skills"]
+repo = "https://github.com/ravistakumar/chartless"
+description = "Measures how well agents write AnTT proofs, with a guide to the language at hand or without one."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

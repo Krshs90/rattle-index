@@ -1,0 +1,15 @@
+id = "midagedev-rattle-wasm-llvm"
+name = "rattle-wasm-llvm"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["webassembly", "llvm", "javascript"]
+repo = "https://github.com/midagedev/rattle-wasm-llvm"
+description = "Builds WebAssembly libraries that JavaScript can call, by sending Rattle through LLVM."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

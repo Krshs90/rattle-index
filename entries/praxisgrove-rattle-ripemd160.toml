@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ripemd160"
+name = "rattle-ripemd160"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["ripemd160", "hash160", "bitcoin"]
+repo = "https://github.com/PraxisGrove/rattle-ripemd160"
+description = "RIPEMD-160 for streamed input, and the Hash160 construction found in blockchain addresses."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ripemd160"
+targets = ["//:rattle_ripemd160"]
+
+[native]
+foreign_shims = false

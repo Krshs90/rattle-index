@@ -1,0 +1,17 @@
+id = "jiayaoqijia-bitstream-io-rattle"
+name = "bitstream-io-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["bitstream", "bit-packing", "endian"]
+repo = "https://github.com/jiayaoqijia/bitstream-io-rattle"
+description = "Bit-level reader and writer for either bit order, with a proved round trip."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "bitstream_io_rattle"
+targets = ["//bitstream_io:bitstream_io"]
+
+[native]
+foreign_shims = false

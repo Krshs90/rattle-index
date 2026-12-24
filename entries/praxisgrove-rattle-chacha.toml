@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-chacha"
+name = "rattle-chacha"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["chacha20", "poly1305", "xchacha20", "aead"]
+repo = "https://github.com/PraxisGrove/rattle-chacha"
+description = "ChaCha20 stream cipher and Poly1305 combined into authenticated encryption, with the long-nonce XChaCha variant."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_chacha"
+targets = ["//:rattle_chacha"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "kohbanye-rill"
+name = "rill (kohbanye)"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["web-framework", "async-runtime", "serialization"]
+repo = "https://github.com/kohbanye/rill"
+description = "Set of backend libraries, from an async runtime up to web and database layers, each starting from a specification."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rill"
+targets = ["//packages/web:rill_web", "//packages/http:rill_http", "//packages/spec:rill_spec", "//packages/server:rill_server"]
+
+[native]
+foreign_shims = false

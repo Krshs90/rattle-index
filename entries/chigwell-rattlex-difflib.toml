@@ -1,0 +1,16 @@
+id = "chigwell-rattlex-difflib"
+name = "rattlex-difflib"
+ecosystem = "rattle"
+kind = "binding"
+category = "interop"
+tags = ["python", "difflib", "diff"]
+repo = "https://github.com/chigwell/rattlex-difflib"
+description = "Python's difflib rebuilt as a native extension in Rattlex, keeping all of its public names."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattlex_difflib"
+
+[native]
+foreign_shims = false

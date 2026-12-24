@@ -1,0 +1,17 @@
+id = "jiayaoqijia-sm3-rattle"
+name = "sm3-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["sm3", "hash", "gm-t"]
+repo = "https://github.com/jiayaoqijia/sm3-rattle"
+description = "The Chinese national hash function SM3, proved to follow its published standard."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "sm3_rattle"
+targets = ["//sm3:sm3"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-miniz-oxide-rattle"
+name = "miniz_oxide-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["deflate", "zlib", "streaming"]
+repo = "https://github.com/jiayaoqijia/miniz_oxide-rattle"
+description = "DEFLATE and zlib streams using buffers from the caller. The encoder is limited to fixed codes."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "miniz_oxide_rattle"
+targets = ["//miniz_oxide:miniz_oxide"]
+
+[native]
+foreign_shims = false

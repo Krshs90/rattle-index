@@ -1,0 +1,17 @@
+id = "jiayaoqijia-zune-jpeg-rattle"
+name = "zune-jpeg-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["jpeg", "image", "decoder"]
+repo = "https://github.com/jiayaoqijia/zune-jpeg-rattle"
+description = "Decodes baseline and progressive JPEG images. It is memory-safe on any file, and pixel math is proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "zune_jpeg_rattle"
+targets = ["//zune_jpeg:zune_jpeg"]
+
+[native]
+foreign_shims = false

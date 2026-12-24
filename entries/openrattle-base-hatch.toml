@@ -1,0 +1,15 @@
+id = "openrattle-base-hatch"
+name = "hatch"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["image-generation", "machine-learning", "pixel-art"]
+repo = "https://github.com/openrattle-base/hatch"
+description = "Small image model that learns to draw pixel snakes, with training and drawing both done in Rattle."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

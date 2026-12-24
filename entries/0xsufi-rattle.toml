@@ -1,0 +1,16 @@
+id = "0xsufi-rattle"
+name = "rattle (0xSufi)"
+ecosystem = "rattle"
+kind = "fork"
+category = "verification-and-auditing"
+tags = ["soundness", "regression-tests", "hardening"]
+repo = "https://github.com/0xSufi/rattle"
+description = "Fork that hunts for soundness holes and records a test for each finding."
+platforms = []
+upstream_fork = "Adds soundness tests and a record of re-tested findings"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

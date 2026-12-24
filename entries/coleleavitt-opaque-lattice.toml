@@ -1,0 +1,18 @@
+id = "coleleavitt-opaque-lattice"
+name = "opaque-lattice"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["opaque", "post-quantum", "ml-kem", "pake"]
+repo = "https://github.com/coleleavitt/opaque-lattice"
+description = "Password login that hides the password from the server and resists quantum attacks, with every primitive written from scratch."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

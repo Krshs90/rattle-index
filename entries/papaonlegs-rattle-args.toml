@@ -1,0 +1,17 @@
+id = "papaonlegs-rattle-args"
+name = "rattle-args (papaonlegs)"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["argparse", "command-line", "python"]
+repo = "https://github.com/papaonlegs/rattle-args"
+description = "Reads command lines the way Python's argparse does, down to its help text, errors and exit codes."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_args"
+targets = ["//:rattle_args"]
+
+[native]
+foreign_shims = false

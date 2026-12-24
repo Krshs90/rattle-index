@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ed25519"
+name = "rattle-ed25519"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["ed25519", "signatures", "eddsa"]
+repo = "https://github.com/PraxisGrove/rattle-ed25519"
+description = "Ed25519 key pairs, signing and strict signature checks in a crate of their own."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ed25519"
+targets = ["//:rattle_ed25519"]
+
+[native]
+foreign_shims = false

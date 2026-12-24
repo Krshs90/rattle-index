@@ -1,0 +1,17 @@
+id = "xeb-tesla-cli"
+name = "tesla-cli"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["tesla", "cli", "vehicle"]
+repo = "https://github.com/xeb/tesla-cli"
+description = "Terminal client for a Tesla car's climate, locks and charging, with unit conversions and limits proved."
+platforms = []
+
+[build]
+system = "bazel"
+module = "tesla"
+targets = ["//:tesla", "//:tesla_dev"]
+
+[native]
+foreign_shims = false

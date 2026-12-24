@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-fft"
+name = "rattle-fft"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["fft", "ntt", "convolution"]
+repo = "https://github.com/PraxisGrove/rattle-fft"
+description = "Fourier transforms for complex and real input, window functions, convolution and an exact modular variant."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_fft"
+targets = ["//:rattle_fft"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-metrics"
+name = "rattle-metrics"
+ecosystem = "both"
+kind = "crate"
+category = "os-and-system"
+tags = ["prometheus", "openmetrics", "histogram"]
+repo = "https://github.com/PraxisGrove/rattle-metrics"
+description = "Counters, gauges and histograms exported as Prometheus text, and a parser to read that text back."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_metrics"
+targets = ["//:rattle_metrics"]
+
+[native]
+foreign_shims = false

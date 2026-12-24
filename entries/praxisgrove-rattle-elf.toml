@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-elf"
+name = "rattle-elf"
+ecosystem = "both"
+kind = "crate"
+category = "os-and-system"
+tags = ["elf", "symbols", "build-id"]
+repo = "https://github.com/PraxisGrove/rattle-elf"
+description = "Inspects 64-bit ELF files down to symbols, relocations and build IDs, and can assemble a simple executable."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_elf"
+targets = ["//:rattle_elf"]
+
+[native]
+foreign_shims = false

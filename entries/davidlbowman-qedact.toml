@@ -11,7 +11,7 @@ platforms = []
 [build]
 system = "bazel"
 module = "qedact"
-targets = ["//qedact:qedact", "//io/hex:hex"]
+targets = ["//tools/cli:cli", "//libs/hex:hex"]
 
 [native]
 foreign_shims = false

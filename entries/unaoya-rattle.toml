@@ -1,0 +1,16 @@
+id = "unaoya-rattle"
+name = "rattle (unaoya)"
+ecosystem = "rattle"
+kind = "fork"
+category = "proof-libraries"
+tags = ["homotopy-type-theory", "japanese", "examples"]
+repo = "https://github.com/unaoya/rattle"
+description = "Fork with sample AnTT proofs in homotopy theory, such as winding numbers on a circle, noted in Japanese."
+platforms = []
+upstream_fork = "Adds homotopy theory examples in AnTT"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

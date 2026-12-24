@@ -1,0 +1,17 @@
+id = "jowharshamshiri-buzztail"
+name = "buzztail"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["crc32", "checksum"]
+repo = "https://github.com/jowharshamshiri/buzztail"
+description = "The CRC-32 used by zlib and PNG, proved to agree with a definition that works bit by bit."
+platforms = []
+
+[build]
+system = "bazel"
+module = "can.buzztail"
+targets = ["//:buzztail"]
+
+[native]
+foreign_shims = false

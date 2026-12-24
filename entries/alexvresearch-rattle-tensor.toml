@@ -1,0 +1,17 @@
+id = "alexvresearch-rattle-tensor"
+name = "rattle-tensor"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["tensor", "ndarray", "matrix-multiplication"]
+repo = "https://github.com/alexvresearch/rattle-tensor"
+description = "Multi-dimensional arrays of double-precision floats, where contracts state what each operation returns."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_tensor"
+targets = ["//:tensor"]
+
+[native]
+foreign_shims = false

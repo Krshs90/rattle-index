@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-actor"
+name = "rattle-actor"
+ecosystem = "both"
+kind = "crate"
+category = "os-and-system"
+tags = ["actors", "supervision", "mailbox"]
+repo = "https://github.com/PraxisGrove/rattle-actor"
+description = "Single-process actor runtime with capped mailboxes, a dead-letter queue and supervisors that restart failed actors."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_actor"
+targets = ["//:rattle_actor"]
+
+[native]
+foreign_shims = false

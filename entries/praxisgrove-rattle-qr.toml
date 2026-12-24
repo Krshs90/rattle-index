@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-qr"
+name = "rattle-qr"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["qr-code", "reed-solomon", "svg"]
+repo = "https://github.com/PraxisGrove/rattle-qr"
+description = "Generates small QR codes, versions 1 to 6, as SVG or ASCII art."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_qr"
+targets = ["//:rattle_qr"]
+
+[native]
+foreign_shims = false

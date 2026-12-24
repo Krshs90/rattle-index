@@ -1,0 +1,15 @@
+id = "apenugon-merm"
+name = "merm"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["mermaid", "svg", "diagrams"]
+repo = "https://github.com/apenugon/merm"
+description = "Renders Mermaid diagrams as SVG in a small static binary, so no browser or Node.js is needed."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in its latest release"

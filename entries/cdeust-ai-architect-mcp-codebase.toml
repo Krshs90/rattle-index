@@ -1,0 +1,15 @@
+id = "cdeust-ai-architect-mcp-codebase"
+name = "ai-architect-mcp-codebase"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["mcp", "code-graph", "tree-sitter"]
+repo = "https://github.com/cdeust/ai-architect-mcp-codebase"
+description = "Turns a repository into a graph that coding agents can question about callers and impact. Some decision rules are proved in Rattle."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

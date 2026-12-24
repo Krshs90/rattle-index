@@ -1,0 +1,17 @@
+id = "relationalproof-rattle-xml"
+name = "rattle-xml (relationalproof)"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["xml", "dom", "namespaces"]
+repo = "https://github.com/relationalproof/rattle-xml"
+description = "XML library covering validation, a document tree, namespaces and output, with a streaming command."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_xml"
+targets = ["//xml:xml"]
+
+[native]
+foreign_shims = false

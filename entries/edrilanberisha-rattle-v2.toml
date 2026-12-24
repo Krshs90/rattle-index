@@ -1,0 +1,16 @@
+id = "edrilanberisha-rattle-v2"
+name = "rattle_v2"
+ecosystem = "rattle"
+kind = "fork"
+category = "editor-support"
+tags = ["language-server", "diagnostics", "prototype"]
+repo = "https://github.com/EdrilanBerisha/rattle_v2"
+description = "Fork with a prototype language server that concentrates on reporting errors."
+platforms = []
+upstream_fork = "Adds a prototype language server"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

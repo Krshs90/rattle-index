@@ -1,0 +1,17 @@
+id = "martinshane-rattle-glob-matcher"
+name = "rattle-glob-matcher"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["glob", "escaping", "wildcards"]
+repo = "https://github.com/martinshane/rattle-glob-matcher"
+description = "Byte-level wildcard matching, plus an escape function proved to match nothing but the original text."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_glob"
+targets = ["//glob:glob", "//cli:glob_select"]
+
+[native]
+foreign_shims = false

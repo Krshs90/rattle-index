@@ -1,0 +1,17 @@
+id = "hellasleeper108-hermes-kexparse"
+name = "hermes-kexparse"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["ssh", "honeypot", "fingerprinting", "hassh"]
+repo = "https://github.com/hellasleeper108/hermes-kexparse"
+description = "Parses the first messages an SSH client sends so that a honeypot can fingerprint it, proved equal to a reference."
+platforms = []
+
+[build]
+system = "bazel"
+module = "hermes_kexparse"
+targets = ["//main:hermes_kexparse"]
+
+[native]
+foreign_shims = false

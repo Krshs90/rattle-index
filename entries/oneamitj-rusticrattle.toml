@@ -1,0 +1,15 @@
+id = "oneamitj-rusticrattle"
+name = "rusticrattle"
+ecosystem = "both"
+kind = "learning-resource"
+category = "learning"
+tags = ["video", "architects", "course"]
+repo = "https://github.com/oneamitj/rusticrattle"
+description = "Crash course of twelve short videos with notes and exercises, aimed at software architects."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

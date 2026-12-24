@@ -1,0 +1,15 @@
+id = "hoxxveny-rattle-litewait"
+name = "rattle-litewait"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["prebuilt-compiler", "low-memory", "beginners"]
+repo = "https://github.com/hoxxveny/rattle-litewait"
+description = "Way to use Rattle on an ordinary PC without building the compiler, with small problems to try."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

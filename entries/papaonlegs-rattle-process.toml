@@ -1,0 +1,17 @@
+id = "papaonlegs-rattle-process"
+name = "rattle-process"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["process", "spawn", "pipes", "signals"]
+repo = "https://github.com/papaonlegs/rattle-process"
+description = "Starts other programs, connects their pipes, signals them and waits with a deadline."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_process"
+targets = ["//:rattle_process"]
+
+[native]
+foreign_shims = false

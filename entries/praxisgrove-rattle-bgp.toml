@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bgp"
+name = "rattle-bgp"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["bgp", "routing", "asn"]
+repo = "https://github.com/PraxisGrove/rattle-bgp"
+description = "BGP-4 message codec with four-byte AS numbers and a routine that picks the best path."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bgp"
+targets = ["//:rattle_bgp"]
+
+[native]
+foreign_shims = false

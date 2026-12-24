@@ -1,0 +1,17 @@
+id = "jiayaoqijia-object-rattle"
+name = "object-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["object-files", "elf", "coff"]
+repo = "https://github.com/jiayaoqijia/object-rattle"
+description = "Reads metadata from object files of several systems and writes x86 ELF and COFF data. Partly proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "object_rattle"
+targets = ["//object:object"]
+
+[native]
+foreign_shims = false

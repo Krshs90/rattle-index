@@ -1,0 +1,18 @@
+id = "katzen24-rattle-escrow"
+name = "rattle-escrow (Katzen24)"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["escrow", "payments", "state-machine"]
+repo = "https://github.com/Katzen24/rattle-escrow"
+description = "Holds a buyer's money until a deal is settled, with a proof that the rules allow only one payout."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,15 @@
+id = "moelsaka01-lastcopy"
+name = "lastcopy"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["duplicates", "files", "cli"]
+repo = "https://github.com/moelsaka01/lastcopy"
+description = "Finds identical files and sets the extras aside, following a plan proved to leave at least one copy in place."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,18 @@
+id = "davesanvil-rattle-keep"
+name = "rattle-keep"
+ecosystem = "rattle"
+kind = "app"
+category = "crypto-and-security"
+tags = ["ssh", "authorization", "homelab"]
+repo = "https://github.com/davesanvil/rattle-keep"
+description = "Gatekeeper for an SSH key that accepts four commands and refuses the rest, with the decision proved."
+platforms = []
+
+[build]
+system = "bazel"
+module = "portcullis"
+targets = ["//:portcullis"]
+subdir = "portcullis"
+
+[native]
+foreign_shims = false

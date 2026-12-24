@@ -1,0 +1,17 @@
+id = "jiayaoqijia-gif-rattle"
+name = "gif-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["gif", "image"]
+repo = "https://github.com/jiayaoqijia/gif-rattle"
+description = "Indexed GIF frames in both directions, with the layout and colour table arithmetic proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "gif_rattle"
+targets = ["//gif:gif"]
+
+[native]
+foreign_shims = false

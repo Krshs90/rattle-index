@@ -1,0 +1,15 @@
+id = "janekkruczkowski-hf-zero"
+name = "hf-zero"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["video-rendering", "html", "animation"]
+repo = "https://github.com/janekkruczkowski/hf-zero"
+description = "Renders HTML animations to video on the CPU or GPU without Chrome, for the scenes it supports."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

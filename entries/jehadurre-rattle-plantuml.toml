@@ -1,0 +1,15 @@
+id = "jehadurre-rattle-plantuml"
+name = "rattle-plantuml"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["plantuml", "sequence-diagram", "svg"]
+repo = "https://github.com/JehadurRE/rattle-plantuml"
+description = "Draws PlantUML sequence diagrams as SVG with no need for a Java installation."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

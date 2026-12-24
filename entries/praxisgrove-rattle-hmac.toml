@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-hmac"
+name = "rattle-hmac"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["hmac", "siphash", "sha2"]
+repo = "https://github.com/PraxisGrove/rattle-hmac"
+description = "HMAC over SHA-256 and SHA-512 with constant-time comparison, and SipHash for short keyed hashes."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_hmac"
+targets = ["//:rattle_hmac"]
+
+[native]
+foreign_shims = false

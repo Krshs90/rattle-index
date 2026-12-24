@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-rsa"
+name = "rattle-rsa"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["rsa", "bigint", "oaep", "pss"]
+repo = "https://github.com/PraxisGrove/rattle-rsa"
+description = "RSA encryption and signatures with OAEP, PSS and the older padding, on its own big integers."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_rsa"
+targets = ["//:rattle_rsa"]
+
+[native]
+foreign_shims = false

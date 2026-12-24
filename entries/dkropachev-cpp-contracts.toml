@@ -1,0 +1,15 @@
+id = "dkropachev-cpp-contracts"
+name = "cpp-contracts"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["c++", "contracts", "seastar"]
+repo = "https://github.com/dkropachev/cpp-contracts"
+description = "Early work on attaching contracts to existing C++ code and verifying them, tried first on the Seastar framework."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

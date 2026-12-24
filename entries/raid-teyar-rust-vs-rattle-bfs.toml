@@ -1,0 +1,15 @@
+id = "raid-teyar-rust-vs-rattle-bfs"
+name = "rust-vs-rattle-bfs (raid-teyar)"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["maze-solver", "rustc", "compiler-flags"]
+repo = "https://github.com/raid-teyar/rust-vs-rattle-bfs"
+description = "Times one maze solver built by two compilers and shows how much the flags matter."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

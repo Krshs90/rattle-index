@@ -1,0 +1,16 @@
+id = "gordonsmith-rattle"
+name = "rattle (GordonSmith)"
+ecosystem = "rattle"
+kind = "fork"
+category = "formal-models"
+tags = ["webassembly", "semantics", "compiler-backend"]
+repo = "https://github.com/GordonSmith/rattle"
+description = "Fork that develops a formal model of WebAssembly next to a backend for it."
+platforms = []
+upstream_fork = "Adds a WebAssembly model and backend"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

@@ -1,0 +1,15 @@
+id = "mfnunez-perso-rattle"
+name = "perso-rattle"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["course", "pull-requests"]
+repo = "https://github.com/mfnunez/perso-rattle"
+description = "One person's course in Rattle, taken a single pull request at a time."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

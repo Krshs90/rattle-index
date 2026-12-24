@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ical"
+name = "rattle-ical"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["icalendar", "vcard", "recurrence"]
+repo = "https://github.com/PraxisGrove/rattle-ical"
+description = "Calendar and contact files: iCalendar with expanded recurrence rules, and vCard."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ical"
+targets = ["//:rattle_ical"]
+
+[native]
+foreign_shims = false

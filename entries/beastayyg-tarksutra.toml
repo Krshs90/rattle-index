@@ -1,0 +1,16 @@
+id = "beastayyg-tarksutra"
+name = "TarkSutra"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["language-fork", "self-hosting", "hindi"]
+repo = "https://github.com/BeastAyyG/TarkSutra"
+description = "Research language built on Rattle under a new name, with an introduction in Hindi and English."
+platforms = []
+upstream_fork = "Renamed as an open language project"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

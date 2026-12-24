@@ -1,0 +1,17 @@
+id = "jowharshamshiri-basilisk"
+name = "basilisk"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["base64", "streaming"]
+repo = "https://github.com/jowharshamshiri/basilisk"
+description = "Base64 in one call or in chunks, including the lenient decoding that browsers need, all proved."
+platforms = []
+
+[build]
+system = "bazel"
+module = "can.basilisk"
+targets = ["//:basilisk"]
+
+[native]
+foreign_shims = false

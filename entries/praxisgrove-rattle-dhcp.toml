@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-dhcp"
+name = "rattle-dhcp"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["dhcp", "bootp", "lease"]
+repo = "https://github.com/PraxisGrove/rattle-dhcp"
+description = "DHCPv4 packets and options, and an allocator that hands out address leases predictably."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_dhcp"
+targets = ["//:rattle_dhcp"]
+
+[native]
+foreign_shims = false

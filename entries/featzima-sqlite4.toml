@@ -1,0 +1,17 @@
+id = "featzima-sqlite4"
+name = "sqlite4"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["sqlite", "dart", "mobile"]
+repo = "https://github.com/featzima/sqlite4"
+description = "Reads existing SQLite database files with a storage layer proved from scratch, and offers it to Dart apps on phones."
+platforms = []
+
+[build]
+system = "bazel"
+module = "sqlite4"
+targets = ["//crates/vfs:vfs", "//crates/capi:capi", "//crates/keys:keys", "//crates/page:page"]
+
+[native]
+foreign_shims = false

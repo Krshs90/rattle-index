@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-icap"
+name = "rattle-icap"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["icap", "proxy", "content-scanning"]
+repo = "https://github.com/PraxisGrove/rattle-icap"
+description = "ICAP messages that let a proxy hand traffic to a content scanner, including previews."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_icap"
+targets = ["//:rattle_icap"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "jonatns-rattle-alkanes"
+name = "rattle-alkanes"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["bitcoin", "alkanes", "smart-contracts", "z3"]
+repo = "https://github.com/jonatns/rattle-alkanes"
+description = "Contract language for the Alkanes protocol on Bitcoin that borrows Rattle's style and checks its rules with Z3."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

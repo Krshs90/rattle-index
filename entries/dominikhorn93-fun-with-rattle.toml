@@ -1,0 +1,15 @@
+id = "dominikhorn93-fun-with-rattle"
+name = "fun-with-rattle"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["experiments", "camunda", "rust-dialect"]
+repo = "https://github.com/dominikhorn93/fun-with-rattle"
+description = "Personal experiments with the language, including a client for the Camunda workflow engine."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

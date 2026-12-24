@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-xxhash"
+name = "rattle-xxhash"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["xxhash", "checksum", "hash"]
+repo = "https://github.com/PraxisGrove/rattle-xxhash"
+description = "XXH32 and XXH64 for whole buffers or streams, compared with the official test vectors."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_xxhash"
+targets = ["//:rattle_xxhash"]
+
+[native]
+foreign_shims = false

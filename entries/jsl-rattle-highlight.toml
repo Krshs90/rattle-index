@@ -1,0 +1,15 @@
+id = "jsl-rattle-highlight"
+name = "rattle-highlight"
+ecosystem = "both"
+kind = "editor"
+category = "editor-support"
+tags = ["syntax-highlighting", "mdbook", "javascript"]
+repo = "https://github.com/jsl/rattle-highlight"
+description = "JavaScript highlighter for Rattle and AnTT code on web pages, bundled with an in-browser proof checker."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "editor plugin"

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-lz4"
+name = "rattle-lz4 (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["lz4", "xxhash", "compression"]
+repo = "https://github.com/PraxisGrove/rattle-lz4"
+description = "LZ4 blocks and frames in both directions, with their xxHash checksums."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_lz4"
+targets = ["//:rattle_lz4"]
+
+[native]
+foreign_shims = false

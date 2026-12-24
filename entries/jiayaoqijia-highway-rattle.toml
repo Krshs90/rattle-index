@@ -1,0 +1,17 @@
+id = "jiayaoqijia-highway-rattle"
+name = "highway-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["highwayhash", "keyed-hash"]
+repo = "https://github.com/jiayaoqijia/highway-rattle"
+description = "HighwayHash in its three output sizes, computed four words at a time and proved correct."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "highway_rattle"
+targets = ["//highway:highway"]
+
+[native]
+foreign_shims = false

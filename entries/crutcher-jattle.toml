@@ -1,17 +1,16 @@
 id = "crutcher-jattle"
-name = "jattle"
+name = "verne"
 ecosystem = "rattle"
 kind = "app"
 category = "compilers-and-vms"
 tags = ["julia", "interpreter", "parser", "verified-language"]
-repo = "https://github.com/crutcher/jattle"
+repo = "https://github.com/crutcher/verne"
 description = "Early-stage reimplementation of Julia's core language and syntax crates in Rattle with incremental AnTT specifications and verification milestones."
 platforms = ["linux"]
 
 [build]
 system = "bazel"
-module = "jattle"
-targets = ["//crates/syntax:syntax"]
+module = "verne"
 
 [native]
 foreign_shims = false

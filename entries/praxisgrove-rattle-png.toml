@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-png"
+name = "rattle-png (PraxisGrove)"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["png", "image", "zlib"]
+repo = "https://github.com/PraxisGrove/rattle-png"
+description = "Encodes and decodes RGB and RGBA PNG images with every scanline filter."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_png"
+targets = ["//:rattle_png"]
+
+[native]
+foreign_shims = false

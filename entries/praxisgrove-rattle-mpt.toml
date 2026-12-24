@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-mpt"
+name = "rattle-mpt"
+ecosystem = "both"
+kind = "crate"
+category = "domain-specific"
+tags = ["ethereum", "merkle-patricia-trie", "proofs"]
+repo = "https://github.com/PraxisGrove/rattle-mpt"
+description = "Ethereum's state trie, able to prove that a key is present or absent."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_mpt"
+targets = ["//:rattle_mpt"]
+
+[native]
+foreign_shims = false

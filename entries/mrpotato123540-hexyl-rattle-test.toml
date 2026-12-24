@@ -1,0 +1,15 @@
+id = "mrpotato123540-hexyl-rattle-test"
+name = "hexyl-rattle-test"
+ecosystem = "rattle"
+kind = "app"
+category = "text-and-parsing"
+tags = ["hex-viewer", "cli", "port"]
+repo = "https://github.com/MrPotato123540/hexyl-rattle-test"
+description = "Partial remake of the hexyl hex viewer with proofs, measured against the original."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

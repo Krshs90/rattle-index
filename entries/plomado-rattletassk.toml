@@ -1,0 +1,15 @@
+id = "plomado-rattletassk"
+name = "rattletassk"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["task-tracker", "jsonl", "ai-agents"]
+repo = "https://github.com/plomado/rattletassk"
+description = "Shared task log in one text file, so that the next agent can see what was found and decided."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

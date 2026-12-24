@@ -1,0 +1,15 @@
+id = "rattle-foundation-vscode-rattle"
+name = "vscode-rattle (rattle-foundation)"
+ecosystem = "rattle"
+kind = "editor"
+category = "editor-support"
+tags = ["vscode", "language-server", "diagnostics"]
+repo = "https://github.com/rattle-foundation/vscode-rattle"
+description = "VS Code extension that shows errors, open goals and counterexamples next to the code, and formats files."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "editor plugin"

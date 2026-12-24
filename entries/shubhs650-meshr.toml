@@ -1,0 +1,16 @@
+id = "shubhs650-meshr"
+name = "meshR"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["mesh-generation", "finite-elements", "geometry"]
+repo = "https://github.com/shubhs650/meshR"
+description = "Prepares geometry and generates meshes for finite element analysis. It is being built in phases."
+platforms = []
+
+[build]
+system = "bazel"
+module = "meshr"
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-wireguard"
+name = "rattle-wireguard"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["wireguard", "vpn", "noise-protocol"]
+repo = "https://github.com/PraxisGrove/rattle-wireguard"
+description = "WireGuard handshake and transport messages, with timestamps and replay protection."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_wireguard"
+targets = ["//:rattle_wireguard"]
+
+[native]
+foreign_shims = false

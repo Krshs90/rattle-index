@@ -1,0 +1,15 @@
+id = "ali-jemo-rattle-android-kit"
+name = "rattle-android-kit"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["android", "arm64", "jni", "apk"]
+repo = "https://github.com/Ali-Jemo/rattle-android-kit"
+description = "Shows how to turn Rattle source into no_std Rust and then into a small native library that an Android app can load."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-aes-gcm-rattle"
+name = "aes-gcm-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["aes-gcm", "aead", "nist"]
+repo = "https://github.com/jiayaoqijia/aes-gcm-rattle"
+description = "AES-GCM encryption for 128-bit and 256-bit keys. Proofs tie it to the NIST documents and rule out opening forged messages."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "aes_gcm_rattle"
+targets = ["//aes_gcm:aes_gcm"]
+
+[native]
+foreign_shims = false

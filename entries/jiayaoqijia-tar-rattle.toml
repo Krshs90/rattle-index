@@ -1,0 +1,17 @@
+id = "jiayaoqijia-tar-rattle"
+name = "tar-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["tar", "streaming"]
+repo = "https://github.com/jiayaoqijia/tar-rattle"
+description = "Streams tar archives without unpacking them to disk; header fields and sizes are proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "tar_rattle"
+targets = ["//tar:tar"]
+
+[native]
+foreign_shims = false

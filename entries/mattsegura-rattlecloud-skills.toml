@@ -1,0 +1,15 @@
+id = "mattsegura-rattlecloud-skills"
+name = "rattlecloud-skills"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["skills", "optimization", "rattle-cloud"]
+repo = "https://github.com/mattsegura/rattlecloud-skills"
+description = "Agent skills that test many candidate solutions against proved rules on Rattle Cloud and rank those that pass."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

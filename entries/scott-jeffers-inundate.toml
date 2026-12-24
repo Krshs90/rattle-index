@@ -1,0 +1,18 @@
+id = "scott-jeffers-inundate"
+name = "Inundate"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["flood-modelling", "hydraulics", "drainage"]
+repo = "https://github.com/scott-jeffers/Inundate"
+description = "Models floods in cities by solving pipe networks and surface flow together. Early stages are still under review."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

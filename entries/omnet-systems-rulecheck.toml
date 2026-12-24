@@ -1,0 +1,15 @@
+id = "omnet-systems-rulecheck"
+name = "rulecheck"
+ecosystem = "rattle"
+kind = "app"
+category = "networking"
+tags = ["firewall", "ipv4", "rule-diff"]
+repo = "https://github.com/omnet-systems/rulecheck"
+description = "Compares two sets of firewall rules and shows a connection they treat differently, if one exists."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

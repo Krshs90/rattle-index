@@ -1,0 +1,16 @@
+id = "paolino-rattle"
+name = "rattle (paolino)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["nix", "reproducible-builds", "binary-cache"]
+repo = "https://github.com/paolino/rattle"
+description = "Fork that builds the compiler and checker with Nix and shares the results through a cache."
+platforms = []
+upstream_fork = "Adds Nix builds and a published cache"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

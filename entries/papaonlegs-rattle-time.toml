@@ -1,0 +1,17 @@
+id = "papaonlegs-rattle-time"
+name = "rattle-time (papaonlegs)"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["datetime", "rfc3339", "calendar"]
+repo = "https://github.com/papaonlegs/rattle-time"
+description = "Converts between epoch seconds and UTC calendar dates, and reads RFC 3339 timestamps strictly."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_time"
+targets = ["//:rattle_time"]
+
+[native]
+foreign_shims = false

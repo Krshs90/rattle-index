@@ -1,0 +1,15 @@
+id = "kimurasaika-ciel"
+name = "ciel"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["browser-automation", "mcp", "permissions"]
+repo = "https://github.com/kimurasaika/ciel"
+description = "Lets agents work in their own tabs of a signed-in Chrome while you watch. A proved kernel decides what they may do."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

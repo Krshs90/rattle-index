@@ -1,0 +1,15 @@
+id = "karpovantonme-keydome"
+name = "keydome"
+ecosystem = "rattle"
+kind = "tool"
+category = "crypto-and-security"
+tags = ["secrets", "claude-code", "redaction"]
+repo = "https://github.com/karpovantonme/keydome"
+description = "Swaps API keys and tokens for placeholders before Claude Code sees them. The final check is proved and runs as WebAssembly."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,15 @@
+id = "dtinfinityai-yukta"
+name = "Yukta"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["claude-code", "self-learning", "guardrails"]
+repo = "https://github.com/DTInfinityAI/Yukta"
+description = "Claude Code add-on that learns from a project's test runs, while proved rules limit what the learned model may do."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

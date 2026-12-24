@@ -1,0 +1,15 @@
+id = "jamestheengineer-language-comparison"
+name = "language_comparison"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["blood", "database", "write-ahead-log"]
+repo = "https://github.com/jamestheengineer/language_comparison"
+description = "Builds the first part of a database in Blood, Rattle and Rust to help choose between the languages."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

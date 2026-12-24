@@ -1,0 +1,15 @@
+id = "zxsathai-rust-rattle-learning"
+name = "rust-rattle-learning"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["chinese", "rust", "study-plan"]
+repo = "https://github.com/zxsathai/rust-rattle-learning"
+description = "Study notes and a sixteen-week plan in Chinese for learning Rust and Rattle with a scripting background."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

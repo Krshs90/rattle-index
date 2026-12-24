@@ -1,0 +1,15 @@
+id = "shubhs650-modal-solver-rattle"
+name = "modal-solver-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["finite-elements", "vibration", "eigenvalues"]
+repo = "https://github.com/shubhs650/modal-solver-rattle"
+description = "Computes how solids, shells and beams vibrate: their natural frequencies and the shapes that go with them."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

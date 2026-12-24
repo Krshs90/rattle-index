@@ -1,0 +1,17 @@
+id = "jiayaoqijia-raptorq-rattle"
+name = "raptorq-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["raptorq", "fountain-code", "erasure-coding"]
+repo = "https://github.com/jiayaoqijia/raptorq-rattle"
+description = "Fountain code for lossy links: whatever block the decoder returns is provably the original."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "raptorq_rattle"
+targets = ["//raptorq:raptorq"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-svg"
+name = "rattle-svg"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["svg", "charts", "candlestick"]
+repo = "https://github.com/PraxisGrove/rattle-svg"
+description = "Builds SVG images with escaped text, and draws sparklines and candlestick charts."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_svg"
+targets = ["//:rattle_svg"]
+
+[native]
+foreign_shims = false

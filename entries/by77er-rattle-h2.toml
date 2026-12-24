@@ -1,0 +1,17 @@
+id = "by77er-rattle-h2"
+name = "rattle-h2"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["http2", "hpack", "streaming"]
+repo = "https://github.com/by77er/rattle-h2"
+description = "HTTP/2 on either end of a connection, streaming bodies both ways over any byte transport."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_h2"
+targets = ["//server:rattle_h2"]
+
+[native]
+foreign_shims = false

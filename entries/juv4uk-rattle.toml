@@ -1,0 +1,16 @@
+id = "juv4uk-rattle"
+name = "rattle (juv4uk)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["github-actions", "bootstrap", "experiments"]
+repo = "https://github.com/juv4uk/rattle"
+description = "Fork that bootstraps the compiler on GitHub's machines and publishes the result."
+platforms = []
+upstream_fork = "Adds staged bootstrap in CI and a compiler release"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

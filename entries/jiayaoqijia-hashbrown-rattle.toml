@@ -1,0 +1,17 @@
+id = "jiayaoqijia-hashbrown-rattle"
+name = "hashbrown-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["hash-map", "hash-set", "swisstable"]
+repo = "https://github.com/jiayaoqijia/hashbrown-rattle"
+description = "The hash table design from Rust's standard library, proved to behave like a map whatever the hasher does."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "hashbrown_rattle"
+targets = ["//hashbrown:hashbrown"]
+
+[native]
+foreign_shims = false

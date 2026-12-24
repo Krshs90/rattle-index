@@ -1,0 +1,15 @@
+id = "anrgusc-rattle2rust"
+name = "rattle2rust"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["risc-v", "rust", "rv32", "lean"]
+repo = "https://github.com/ANRGUSC/rattle2rust"
+description = "Converts a scalar part of Rattle to allocation-free Rust for 32-bit RISC-V and checks the machine code with a Lean tool."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

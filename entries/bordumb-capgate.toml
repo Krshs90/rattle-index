@@ -1,0 +1,15 @@
+id = "bordumb-capgate"
+name = "capgate"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["capabilities", "mcp", "signatures", "filesystem"]
+repo = "https://github.com/bordumb/capgate"
+description = "Gateway through which agents read, write or list files only within a signed grant, and which leaves receipts anyone can replay."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

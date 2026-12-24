@@ -1,0 +1,17 @@
+id = "jiayaoqijia-der-rattle"
+name = "der-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["der", "asn1"]
+repo = "https://github.com/jiayaoqijia/der-rattle"
+description = "Strict DER reader and writer, proved to refuse every non-canonical encoding."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "der_rattle"
+targets = ["//der:der"]
+
+[native]
+foreign_shims = false

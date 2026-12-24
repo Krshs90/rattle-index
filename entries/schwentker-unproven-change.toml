@@ -1,0 +1,15 @@
+id = "schwentker-unproven-change"
+name = "unproven-change"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["interactive", "specification", "web"]
+repo = "https://github.com/schwentker/unproven-change"
+description = "Interactive story of a vault that was proved correct and still got robbed, showing why the contract matters."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

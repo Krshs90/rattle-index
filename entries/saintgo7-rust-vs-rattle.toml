@@ -1,0 +1,15 @@
+id = "saintgo7-rust-vs-rattle"
+name = "rust-vs-rattle (saintgo7)"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["rust", "compiler-comparison"]
+repo = "https://github.com/saintgo7/rust-vs-rattle"
+description = "Ten programs compiled with both rustc and Rattle, along with a look at what a proof changes."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

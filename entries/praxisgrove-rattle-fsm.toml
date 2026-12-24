@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-fsm"
+name = "rattle-fsm"
+ecosystem = "both"
+kind = "crate"
+category = "domain-specific"
+tags = ["state-machine", "saga", "graphviz"]
+repo = "https://github.com/PraxisGrove/rattle-fsm"
+description = "Mealy and Moore state machines with Graphviz export, and sagas that undo completed steps in reverse."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_fsm"
+targets = ["//:rattle_fsm"]
+
+[native]
+foreign_shims = false

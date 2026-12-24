@@ -1,0 +1,15 @@
+id = "dungviettran89-tenet4j"
+name = "Tenet4J"
+ecosystem = "antt"
+kind = "tool"
+category = "interop"
+tags = ["java", "maven", "jml", "contracts"]
+repo = "https://github.com/dungviettran89/Tenet4J"
+description = "Maven plugin that proves contracts written as JML comments on Java methods and fails the build when a proof fails."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

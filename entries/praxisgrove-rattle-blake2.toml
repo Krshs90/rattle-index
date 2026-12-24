@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-blake2"
+name = "rattle-blake2"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["blake2b", "blake2s", "hash", "mac"]
+repo = "https://github.com/PraxisGrove/rattle-blake2"
+description = "BLAKE2b and BLAKE2s hashing with keys, adjustable digest length and incremental input."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_blake2"
+targets = ["//:rattle_blake2"]
+
+[native]
+foreign_shims = false

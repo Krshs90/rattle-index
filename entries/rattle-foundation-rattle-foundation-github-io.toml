@@ -1,0 +1,15 @@
+id = "rattle-foundation-rattle-foundation-github-io"
+name = "rattle-foundation.github.io"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["website", "documentation", "playground"]
+repo = "https://github.com/rattle-foundation/rattle-foundation.github.io"
+description = "Pages of the independent Rattle Foundation project, with documentation and a place to try the language."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

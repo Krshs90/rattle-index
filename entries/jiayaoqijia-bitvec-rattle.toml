@@ -1,0 +1,17 @@
+id = "jiayaoqijia-bitvec-rattle"
+name = "bitvec-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["bitvec", "bit-slice"]
+repo = "https://github.com/jiayaoqijia/bitvec-rattle"
+description = "Growable bit vectors and bit views over ordinary memory, in either order, all with proofs."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "bitvec_rattle"
+targets = ["//bitvec:bitvec"]
+
+[native]
+foreign_shims = false

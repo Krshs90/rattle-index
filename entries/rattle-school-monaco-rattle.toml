@@ -1,0 +1,15 @@
+id = "rattle-school-monaco-rattle"
+name = "monaco-rattle"
+ecosystem = "rattle"
+kind = "editor"
+category = "editor-support"
+tags = ["monaco", "syntax-highlighting", "web"]
+repo = "https://github.com/rattle-school/monaco-rattle"
+description = "Adds both languages to the Monaco web editor and colours contracts as the AnTT they are."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "editor plugin"

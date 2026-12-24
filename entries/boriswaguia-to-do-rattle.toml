@@ -1,0 +1,15 @@
+id = "boriswaguia-to-do-rattle"
+name = "to-do-rattle"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["todo", "specification", "example"]
+repo = "https://github.com/boriswaguia/to-do-rattle"
+description = "Small to-do list that follows each plain rule through to its specification and contract. The author has not compiled it yet."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

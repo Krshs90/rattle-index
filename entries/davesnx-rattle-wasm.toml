@@ -1,0 +1,16 @@
+id = "davesnx-rattle-wasm"
+name = "rattle-wasm (davesnx)"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["webassembly", "wasmgc", "interpreter"]
+repo = "https://github.com/davesnx/rattle-wasm"
+description = "Compiles Rattle libraries to WebAssembly and includes an interpreter for it written in Rattle."
+platforms = []
+upstream_fork = "Adds a WebAssembly backend and interpreter"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

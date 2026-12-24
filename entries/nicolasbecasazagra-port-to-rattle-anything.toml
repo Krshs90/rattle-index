@@ -1,0 +1,15 @@
+id = "nicolasbecasazagra-port-to-rattle-anything"
+name = "port-to-rattle-anything"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["porting", "agent-skill", "contracts"]
+repo = "https://github.com/NicolasBecasAzagra/port-to-rattle-anything"
+description = "Agent skill that ports a program, compares its behaviour with the original and then adds proofs."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

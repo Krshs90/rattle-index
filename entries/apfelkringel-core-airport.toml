@@ -1,0 +1,15 @@
+id = "apfelkringel-core-airport"
+name = "core-airport"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["macos", "cpu", "visualization"]
+repo = "https://github.com/Apfelkringel/core-airport"
+description = "Mac app that draws processes waiting for the CPU as travellers queueing at airport desks."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

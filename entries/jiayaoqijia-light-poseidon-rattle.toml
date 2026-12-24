@@ -1,0 +1,17 @@
+id = "jiayaoqijia-light-poseidon-rattle"
+name = "light-poseidon-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["poseidon", "zero-knowledge", "hash"]
+repo = "https://github.com/jiayaoqijia/light-poseidon-rattle"
+description = "Poseidon hashing for zero-knowledge circuits, proved to match the published construction."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "light_poseidon_rattle"
+targets = ["//light_poseidon:light_poseidon"]
+
+[native]
+foreign_shims = false

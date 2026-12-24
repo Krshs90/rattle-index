@@ -1,0 +1,15 @@
+id = "offlineartisan-rattlecage"
+name = "rattlecage"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["dsp", "audio", "optimization", "skills"]
+repo = "https://github.com/offlineartisan/rattlecage"
+description = "Skills and tools that help agents speed up signal processing code and prove that it still gives the same result."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

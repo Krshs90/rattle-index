@@ -1,0 +1,15 @@
+id = "filipptrigub-safe-rename"
+name = "safe-rename"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["bulk-rename", "files", "cli"]
+repo = "https://github.com/FilippTrigub/safe-rename"
+description = "Renames files in bulk following a plan that is proved never to overwrite or lose any of them."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

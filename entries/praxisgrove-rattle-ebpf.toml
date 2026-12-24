@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ebpf"
+name = "rattle-ebpf"
+ecosystem = "both"
+kind = "crate"
+category = "compilers-and-vms"
+tags = ["ebpf", "assembler", "verifier", "vm"]
+repo = "https://github.com/PraxisGrove/rattle-ebpf"
+description = "Assembles and disassembles eBPF programs, checks them statically and runs them in a small virtual machine."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ebpf"
+targets = ["//:rattle_ebpf"]
+
+[native]
+foreign_shims = false

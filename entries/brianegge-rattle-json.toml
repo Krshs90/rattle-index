@@ -1,0 +1,17 @@
+id = "brianegge-rattle-json"
+name = "rattle-json (brianegge)"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["json", "buffer-safety", "proof-of-concept"]
+repo = "https://github.com/brianegge/rattle-json"
+description = "Small JSON reader and writer made to show which past orjson bugs a proof would have stopped."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_json"
+targets = ["//json:json"]
+
+[native]
+foreign_shims = false

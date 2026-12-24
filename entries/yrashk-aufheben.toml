@@ -1,0 +1,18 @@
+id = "yrashk-aufheben"
+name = "aufheben"
+ecosystem = "rattle"
+kind = "crate"
+category = "testing"
+tags = ["property-based-testing", "hegel", "shrinking"]
+repo = "https://github.com/yrashk/aufheben"
+description = "Property testing that keeps the behaviour of the Hegel tool without relying on its reference server."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

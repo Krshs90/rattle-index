@@ -1,0 +1,17 @@
+id = "jowharshamshiri-hexbite"
+name = "hexbite"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["hex", "base16"]
+repo = "https://github.com/jowharshamshiri/hexbite"
+description = "Hexadecimal text for bytes, where decoding provably returns what was encoded."
+platforms = []
+
+[build]
+system = "bazel"
+module = "can.hexbite"
+targets = ["//:hexbite"]
+
+[native]
+foreign_shims = false

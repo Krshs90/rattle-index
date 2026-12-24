@@ -1,10 +1,10 @@
 id = "oxura-rattle-lsp"
-name = "rattle-lsp (oxura)"
+name = "rattle-core (oxura)"
 ecosystem = "rattle"
 kind = "editor"
 category = "editor-support"
 tags = ["language-server", "structural-editing", "ai-agents"]
-repo = "https://github.com/oxura/rattle-lsp"
+repo = "https://github.com/oxura/rattle-core"
 description = "Language server written in Rattle itself that relies on the compiler for code intelligence and structural edits."
 platforms = []
 

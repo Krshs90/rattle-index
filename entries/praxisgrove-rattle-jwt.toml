@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-jwt"
+name = "rattle-jwt"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["jwt", "jws", "authentication"]
+repo = "https://github.com/PraxisGrove/rattle-jwt"
+description = "Issues and checks JSON Web Tokens signed with HMAC or EdDSA, with key selection and claim checks."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_jwt"
+targets = ["//:rattle_jwt"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,16 @@
+id = "chigwell-rattlex"
+name = "rattlex"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["language-fork", "macos", "releases"]
+repo = "https://github.com/chigwell/rattlex"
+description = "Maintained fork under the name Rattlex, with prebuilt compilers for Linux and Apple Silicon and frequent library fixes."
+platforms = []
+upstream_fork = "Renamed and maintained, with releases and macOS builds"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

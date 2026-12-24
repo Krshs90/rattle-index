@@ -1,0 +1,16 @@
+id = "swcstudiospace-forge-bot"
+name = "forge-bot"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["agent", "erlang", "elixir", "sandbox"]
+repo = "https://github.com/swcstudiospace/forge-bot"
+description = "Agent with a Rattle core and an Erlang host that runs its tools in a virtual machine. Early phase."
+platforms = []
+
+[build]
+system = "bazel"
+module = "forge"
+
+[native]
+foreign_shims = false

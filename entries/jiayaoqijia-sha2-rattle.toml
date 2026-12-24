@@ -1,0 +1,17 @@
+id = "jiayaoqijia-sha2-rattle"
+name = "sha2-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["sha256", "sha512", "hash"]
+repo = "https://github.com/jiayaoqijia/sha2-rattle"
+description = "The whole SHA-2 family, proved correct no matter how the input is split."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "sha2_rattle"
+targets = ["//sha2:sha2"]
+
+[native]
+foreign_shims = false

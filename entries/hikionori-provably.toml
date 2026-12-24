@@ -1,0 +1,15 @@
+id = "hikionori-provably"
+name = "provably"
+ecosystem = "antt"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["rust", "cargo", "contracts"]
+repo = "https://github.com/hikionori/provably"
+description = "Adds contracts to existing Rust functions and has AnTT check them from a cargo command."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,16 @@
+id = "codejunkie99-rattlefx"
+name = "rattlefx"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["motion-graphics", "vfx", "compositing"]
+repo = "https://github.com/codejunkie99/rattlefx"
+description = "Studio for motion graphics and effects with a 3D compositor, built around a Rattle core with proofs."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattlefx"
+
+[native]
+foreign_shims = false

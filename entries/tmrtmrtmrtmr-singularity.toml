@@ -1,0 +1,15 @@
+id = "tmrtmrtmrtmr-singularity"
+name = "singularity"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["self-modifying", "claude", "hot-reload"]
+repo = "https://github.com/tmrtmrtmrtmr/singularity"
+description = "Program that asks Claude for its own next version, proves and builds it, then switches over while running."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

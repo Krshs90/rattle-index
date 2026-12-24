@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-crc"
+name = "rattle-crc"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["crc32", "crc64", "adler32", "checksum"]
+repo = "https://github.com/PraxisGrove/rattle-crc"
+description = "Catalogue of CRC variants from 8 to 64 bits, with Adler-32 and Fletcher-16."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_crc"
+targets = ["//:rattle_crc"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-chacha20poly1305-rattle"
+name = "chacha20poly1305-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["chacha20poly1305", "xchacha20", "aead"]
+repo = "https://github.com/jiayaoqijia/chacha20poly1305-rattle"
+description = "ChaCha20-Poly1305 encryption, long-nonce version included, proved to meet its RFC and reject forgeries."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "chacha20poly1305_rattle"
+targets = ["//chacha20poly1305:chacha20poly1305"]
+
+[native]
+foreign_shims = false

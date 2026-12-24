@@ -1,0 +1,16 @@
+id = "mrbuus-batalgaa"
+name = "batalgaa"
+ecosystem = "antt"
+kind = "proof-lib"
+category = "verification-and-auditing"
+tags = ["sat", "unsat-proofs", "proof-checker"]
+repo = "https://github.com/mrbuus/batalgaa"
+description = "Checks a solver's claim that a formula has no solution, with a checker that is itself proved in AnTT."
+platforms = []
+
+[build]
+system = "antt"
+native_extensions = ["char", "nat", "string"]
+
+[native]
+foreign_shims = false

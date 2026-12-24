@@ -1,0 +1,15 @@
+id = "rattle-unofficial-awesome-rattle"
+name = "awesome-rattle (rattle-unofficial)"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["awesome-list", "resources"]
+repo = "https://github.com/rattle-unofficial/awesome-rattle"
+description = "Community list of links to Rattle libraries, tools and ports."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "curated link list"

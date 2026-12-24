@@ -1,0 +1,15 @@
+id = "vegalabshq-rattle-bootstrap"
+name = "rattle-bootstrap (VegaLabsHQ)"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["bootstrap", "reproducible-builds", "korean"]
+repo = "https://github.com/VegaLabsHQ/rattle-bootstrap"
+description = "Builds the compiler from the official source and packages it so that results can be compared, documented in Korean."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

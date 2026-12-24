@@ -1,0 +1,17 @@
+id = "papaonlegs-rattle-sqlite"
+name = "rattle-sqlite (papaonlegs)"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["sqlite", "file-format", "read-only"]
+repo = "https://github.com/papaonlegs/rattle-sqlite"
+description = "Reads tables and indexes straight from SQLite files and stays safe when a file is damaged."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_sqlite"
+targets = ["//:rattle_sqlite"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "nielsencampos-rattle-streaming-poc"
+name = "rattle-streaming-poc"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["kafka", "postgresql", "streaming"]
+repo = "https://github.com/nielsencampos/rattle-streaming-poc"
+description = "Study project that reads live earthquake data with home-made clients for Kafka and PostgreSQL."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

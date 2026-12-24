@@ -1,0 +1,15 @@
+id = "openrattleorg-stats"
+name = "stats"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["statistics", "project-status"]
+repo = "https://github.com/openrattleorg/stats"
+description = "Counts contributions and other figures for the Open Rattle project every few minutes."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

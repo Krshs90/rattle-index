@@ -1,0 +1,16 @@
+id = "stevenorechow-rattlecrawl"
+name = "rattlecrawl"
+ecosystem = "rattle"
+kind = "fork"
+category = "text-and-parsing"
+tags = ["web-scraping", "html", "pdf", "mcp"]
+repo = "https://github.com/stevenorechow/rattlecrawl"
+description = "Web page and PDF extractor built inside a fork of the Rattle source, with a comparison against other tools."
+platforms = []
+upstream_fork = "Adds a web content extractor with an MCP server"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

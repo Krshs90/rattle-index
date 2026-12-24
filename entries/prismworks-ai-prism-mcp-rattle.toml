@@ -1,0 +1,17 @@
+id = "prismworks-ai-prism-mcp-rattle"
+name = "prism-mcp-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "agent-tooling"
+tags = ["mcp", "sdk", "tool-policy"]
+repo = "https://github.com/prismworks-ai/prism-mcp-rattle"
+description = "Kit for writing MCP clients and servers, with a rule that decides whether a tool call may run at all."
+platforms = []
+
+[build]
+system = "bazel"
+module = "prism_mcp_rattle"
+targets = ["//:prism_mcp_rattle"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-petgraph-rattle"
+name = "petgraph-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["graph", "topological-sort", "shortest-path"]
+repo = "https://github.com/jiayaoqijia/petgraph-rattle"
+description = "Directed graph library with proved reachability, ordering and shortest paths."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "petgraph_rattle"
+targets = ["//petgraph:petgraph"]
+
+[native]
+foreign_shims = false

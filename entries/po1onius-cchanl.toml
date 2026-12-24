@@ -1,0 +1,15 @@
+id = "po1onius-cchanl"
+name = "cchanl"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["guix", "packages", "chinese"]
+repo = "https://github.com/po1onius/cchanl"
+description = "Guix channel with packages for Rattle, built from source or prebuilt, next to Rust toolchains."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

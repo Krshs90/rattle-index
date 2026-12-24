@@ -1,0 +1,15 @@
+id = "makarov-mm-rattle-drape"
+name = "rattle-drape"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["cloth", "physics", "windows"]
+repo = "https://github.com/makarov-mm/rattle-drape"
+description = "Cloth you can pull, cut and drop on Windows. The physics runs in Rattle under WSL and a C++ program draws it."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,18 @@
+id = "co-dh-ratrel"
+name = "ratrel"
+ecosystem = "rattle"
+kind = "crate"
+category = "compilers-and-vms"
+tags = ["relational-programming", "evaluator"]
+repo = "https://github.com/co-dh/ratrel"
+description = "Relational language where a program is a relation. The evaluator is proved to give that relation's answers."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,15 @@
+id = "ethaenall-rattle-macos-benchmarks"
+name = "rattle-macos-benchmarks"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["macos", "build-time", "standard-library"]
+repo = "https://github.com/ethaenall/rattle-macos-benchmarks"
+description = "Measures on a Mac how much time a prebuilt standard library saves compared with rebuilding it."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

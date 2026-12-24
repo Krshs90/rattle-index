@@ -1,0 +1,17 @@
+id = "jiayaoqijia-radix-trie-rattle"
+name = "radix_trie-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "databases"
+tags = ["radix-trie", "prefix-search"]
+repo = "https://github.com/jiayaoqijia/radix_trie-rattle"
+description = "Trie over byte keys whose insert, delete and longest-prefix search are proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "radix_trie_rattle"
+targets = ["//radix_trie:radix_trie"]
+
+[native]
+foreign_shims = false

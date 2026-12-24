@@ -1,0 +1,16 @@
+id = "chigwell-rattlex-io"
+name = "rattlex-io"
+ecosystem = "rattle"
+kind = "crate"
+category = "interop"
+tags = ["python", "bytesio", "streams"]
+repo = "https://github.com/chigwell/rattlex-io"
+description = "In-memory byte stream that follows Python's BytesIO and is tested against it, for the Rattlex fork."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattlex_io"
+
+[native]
+foreign_shims = false

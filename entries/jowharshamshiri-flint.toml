@@ -1,0 +1,16 @@
+id = "jowharshamshiri-flint"
+name = "flint"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["browser-engine", "javascript", "css", "headless"]
+repo = "https://github.com/jowharshamshiri/flint"
+description = "Browser engine without a window, with its own HTML parser, JavaScript engine, layout and painting."
+platforms = []
+
+[build]
+system = "bazel"
+module = "flint"
+
+[native]
+foreign_shims = false

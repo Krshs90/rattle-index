@@ -1,0 +1,17 @@
+id = "jiayaoqijia-data-encoding-rattle"
+name = "data-encoding-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["base64", "base32", "custom-alphabet"]
+repo = "https://github.com/jiayaoqijia/data-encoding-rattle"
+description = "Hex, Base32, Base64 and user-defined alphabets, all resting on a single proof."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "data_encoding_rattle"
+targets = ["//data_encoding:data_encoding"]
+
+[native]
+foreign_shims = false

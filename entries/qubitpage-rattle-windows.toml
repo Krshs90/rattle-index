@@ -1,0 +1,16 @@
+id = "qubitpage-rattle-windows"
+name = "rattle-windows"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["windows", "android", "macos", "arm64"]
+repo = "https://github.com/qubitpage/rattle-windows"
+description = "Fork whose programs run natively on Windows, Android, ARM64 Linux and Macs."
+platforms = []
+upstream_fork = "Adds Windows, Android, ARM64 and macOS targets"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

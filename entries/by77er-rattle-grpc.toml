@@ -1,0 +1,17 @@
+id = "by77er-rattle-grpc"
+name = "rattle-grpc (by77er)"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["grpc", "protobuf", "http2", "rpc"]
+repo = "https://github.com/by77er/rattle-grpc"
+description = "gRPC client and server plus a code generator for .proto files, with proofs about the wire format."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_grpc"
+targets = ["//server:rattle_grpc"]
+
+[native]
+foreign_shims = false

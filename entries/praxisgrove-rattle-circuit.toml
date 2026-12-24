@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-circuit"
+name = "rattle-circuit"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["circuit-breaker", "bulkhead", "timeouts"]
+repo = "https://github.com/PraxisGrove/rattle-circuit"
+description = "Keeps failures contained with a circuit breaker, concurrency bulkheads and timeouts that adapt to latency."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_circuit"
+targets = ["//:rattle_circuit"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "xyzophic-spec-probe"
+name = "spec-probe"
+ecosystem = "rattle"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["specification", "mutation-testing", "playground"]
+repo = "https://github.com/Xyzophic/spec-probe"
+description = "Finds changes that satisfy the written rules yet break the behaviour that was meant."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

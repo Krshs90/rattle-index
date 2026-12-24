@@ -1,0 +1,17 @@
+id = "jiayaoqijia-subtle-rattle"
+name = "subtle-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["constant-time", "side-channel"]
+repo = "https://github.com/jiayaoqijia/subtle-rattle"
+description = "Branch-free comparison and selection for secret values. The results are proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "subtle_rattle"
+targets = ["//subtle:subtle"]
+
+[native]
+foreign_shims = false

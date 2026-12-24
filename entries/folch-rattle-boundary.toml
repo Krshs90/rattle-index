@@ -1,0 +1,15 @@
+id = "folch-rattle-boundary"
+name = "rattle-boundary"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["rust", "runtime-checks", "contracts"]
+repo = "https://github.com/Folch/rattle-boundary"
+description = "Creates run-time checks from Rattle contracts for the Rust code that calls proved functions."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

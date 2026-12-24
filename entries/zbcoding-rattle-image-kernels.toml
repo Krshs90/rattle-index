@@ -1,0 +1,15 @@
+id = "zbcoding-rattle-image-kernels"
+name = "rattle-image-kernels"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["png", "resize", "dithering"]
+repo = "https://github.com/zbcoding/rattle-image-kernels"
+description = "Three image programs that decode, resize and dither, with output identical to the Go tools they replaced."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

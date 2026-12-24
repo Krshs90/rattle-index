@@ -1,0 +1,18 @@
+id = "po1onius-nanio"
+name = "nanio"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["async-runtime", "io-uring", "linux"]
+repo = "https://github.com/po1onius/nanio"
+description = "Asynchronous runtime for Linux in which each worker drives its own io_uring, with a thin layer of C beneath."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

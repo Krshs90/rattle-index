@@ -1,0 +1,17 @@
+id = "jiayaoqijia-num-rational-rattle"
+name = "num-rational-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["rational-numbers", "fractions"]
+repo = "https://github.com/jiayaoqijia/num-rational-rattle"
+description = "Rational numbers kept in lowest terms, with exact arithmetic and comparisons by proof."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "num_rational_rattle"
+targets = ["//num_rational:num_rational"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-socks"
+name = "rattle-socks"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["socks5", "socks4a", "proxy"]
+repo = "https://github.com/PraxisGrove/rattle-socks"
+description = "Proxy handshakes for SOCKS5, including logins and UDP, and for SOCKS4a."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_socks"
+targets = ["//:rattle_socks"]
+
+[native]
+foreign_shims = false

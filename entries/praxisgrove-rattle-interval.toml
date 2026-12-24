@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-interval"
+name = "rattle-interval"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["interval-tree", "segment-tree", "ranges"]
+repo = "https://github.com/PraxisGrove/rattle-interval"
+description = "Range structures: interval lookup, merging and subtracting ranges, and trees for range totals."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_interval"
+targets = ["//:rattle_interval"]
+
+[native]
+foreign_shims = false

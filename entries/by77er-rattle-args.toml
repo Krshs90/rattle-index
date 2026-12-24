@@ -1,0 +1,17 @@
+id = "by77er-rattle-args"
+name = "rattle-args (by77er)"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["command-line", "argument-parser", "subcommands"]
+repo = "https://github.com/by77er/rattle-args"
+description = "Command line parser where options are a struct and subcommands an enum. Proofs tie its behaviour to a grammar."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_args"
+targets = ["//args:args"]
+
+[native]
+foreign_shims = false

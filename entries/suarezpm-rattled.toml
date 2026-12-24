@@ -1,0 +1,15 @@
+id = "suarezpm-rattled"
+name = "RATTLEd"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["studies", "proof-limits", "research"]
+repo = "https://github.com/SuarezPM/RATTLEd"
+description = "Series of studies on what proofs in Rattle really promise and where that promise ends."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

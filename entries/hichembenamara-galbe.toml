@@ -1,0 +1,15 @@
+id = "hichembenamara-galbe"
+name = "galbe"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["3d-modeling", "experiment"]
+repo = "https://github.com/hichembenamara/galbe"
+description = "Unfinished 3D modelling program made to try out the language, no longer maintained."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

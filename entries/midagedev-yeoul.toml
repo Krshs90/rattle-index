@@ -1,0 +1,18 @@
+id = "midagedev-yeoul"
+name = "yeoul"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["terminal-emulator", "vt", "rust"]
+repo = "https://github.com/midagedev/yeoul"
+description = "Terminal engine without input or output of its own. The same source builds with stable Rust and with Rattle."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "built by the repository's own scripts"

@@ -1,0 +1,16 @@
+id = "proven-api-proven"
+name = "Proven"
+ecosystem = "rattle"
+kind = "app"
+category = "networking"
+tags = ["api-framework", "coding-agents", "contracts"]
+repo = "https://github.com/proven-api/Proven"
+description = "API framework where people declare the rules, agents write the handlers, and a build needs the proofs to pass."
+platforms = []
+
+[build]
+system = "bazel"
+module = "proven"
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "brandonapol-rattle-ssg"
+name = "rattle-ssg"
+ecosystem = "rattle"
+kind = "app"
+category = "text-and-parsing"
+tags = ["static-site", "html", "generator"]
+repo = "https://github.com/brandonapol/rattle-ssg"
+description = "Small site generator that builds a plain HTML website out of a folder of text files."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_ssg"
+targets = ["//cli:rattle_ssg"]
+
+[native]
+foreign_shims = false

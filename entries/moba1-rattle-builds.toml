@@ -1,0 +1,15 @@
+id = "moba1-rattle-builds"
+name = "rattle-builds (moba1)"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["prebuilt-compiler", "releases"]
+repo = "https://github.com/moba1/rattle-builds"
+description = "Unofficial downloads of the compiler through GitHub Releases."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

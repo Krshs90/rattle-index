@@ -1,0 +1,17 @@
+id = "asifurrahmanpial-rattlemix"
+name = "rattlemix"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["repomix", "codebase", "prompt"]
+repo = "https://github.com/asifurrahmanpial/rattlemix"
+description = "Packs a codebase into a single file for a language model and matches Repomix byte for byte, only faster."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattlemix"
+targets = ["//:rattlemix"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "velobyteai-evolve"
+name = "EVOLVE"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["optimization", "contracts", "code-library"]
+repo = "https://github.com/VelobyteAI/EVOLVE"
+description = "Serves work through whichever proved implementation meets your contract, and swaps in faster ones as they are found."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,15 @@
+id = "davesanvil-rattle-warden"
+name = "rattle-warden"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["code-review", "weakened-tests", "ci"]
+repo = "https://github.com/davesanvil/rattle-warden"
+description = "Flags the lines in a change that weaken tests, proofs or CI checks, so a reviewer looks there first."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,15 @@
+id = "haow85-minimind-in-rattle"
+name = "MiniMind_in_Rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["language-model", "inference", "minimind"]
+repo = "https://github.com/haow85/MiniMind_in_Rattle"
+description = "Port of the small MiniMind 3 language model, written in the Rust dialect."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

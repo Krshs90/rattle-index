@@ -1,0 +1,15 @@
+id = "hcrosse-rattle-arm"
+name = "rattle-arm"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["arm64", "macos", "code-generation"]
+repo = "https://github.com/hcrosse/rattle-arm"
+description = "Compiles Rattle programs to native ARM64 executables for Mac and Linux, and models the instruction set in AnTT."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

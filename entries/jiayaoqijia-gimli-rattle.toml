@@ -1,0 +1,17 @@
+id = "jiayaoqijia-gimli-rattle"
+name = "gimli-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compilers-and-vms"
+tags = ["dwarf", "debug-info"]
+repo = "https://github.com/jiayaoqijia/gimli-rattle"
+description = "DWARF debugging data: reads and writes units, attributes and line tables. Only selected parts are proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "gimli_rattle"
+targets = ["//gimli:gimli"]
+
+[native]
+foreign_shims = false

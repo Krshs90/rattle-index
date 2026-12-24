@@ -1,0 +1,16 @@
+id = "abhishekxdg-rattle"
+name = "rattle (Abhishekxdg)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["bug-fixes", "x86-model", "maintenance"]
+repo = "https://github.com/Abhishekxdg/rattle"
+description = "Fork with small fixes for the x86 examples and the tools around the proof checker."
+platforms = []
+upstream_fork = "Fixes in the x86 examples, AnTT facade and benchmarks"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

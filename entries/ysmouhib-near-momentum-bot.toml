@@ -1,0 +1,18 @@
+id = "ysmouhib-near-momentum-bot"
+name = "near-momentum-bot"
+ecosystem = "rattle"
+kind = "app"
+category = "domain-specific"
+tags = ["trading", "backtesting", "arbitrage"]
+repo = "https://github.com/ysmouhib/near-momentum-bot"
+description = "Research lab for trading strategies with a Python backtester and a simulator in Rattle. For study, not live trading."
+platforms = []
+
+[build]
+system = "bazel"
+module = "near_rattle_core"
+targets = ["//:rattle_kernel", "//:near_rattle_core"]
+subdir = "rattle_core/crate"
+
+[native]
+foreign_shims = false

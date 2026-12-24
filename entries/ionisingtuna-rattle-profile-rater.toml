@@ -1,0 +1,15 @@
+id = "ionisingtuna-rattle-profile-rater"
+name = "rattle-profile-rater"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["github-profile", "web-server", "scoring"]
+repo = "https://github.com/ionisingTuna/rattle-profile-rater"
+description = "Local web app that scores how a GitHub profile presents itself, with server and scoring written in Rattle."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

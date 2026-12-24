@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-trie"
+name = "rattle-trie"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["radix-tree", "router", "prefix-search"]
+repo = "https://github.com/PraxisGrove/rattle-trie"
+description = "Compressed radix tree for prefix search, and an HTTP router with parameters and wildcards."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_trie"
+targets = ["//:rattle_trie"]
+
+[native]
+foreign_shims = false

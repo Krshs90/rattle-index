@@ -1,0 +1,18 @@
+id = "fwmu-rat-sdk"
+name = "rat-sdk"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["solana", "sdk", "smart-contracts"]
+repo = "https://github.com/fwmu/rat-sdk"
+description = "Toolkit for on-chain Solana programs in which locating the accounts is proved to stay within bounds."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

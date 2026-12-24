@@ -1,0 +1,15 @@
+id = "clar17y-pocketrealm-rattle"
+name = "PocketRealm-Rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["game", "rpg", "differential-testing"]
+repo = "https://github.com/Clar17y/PocketRealm-Rattle"
+description = "Role-playing game with eleven locations, built with agents to measure how proved game logic performs."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

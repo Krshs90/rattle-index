@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-imap"
+name = "rattle-imap"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["imap", "email"]
+repo = "https://github.com/PraxisGrove/rattle-imap"
+description = "Builds IMAP commands and parses server replies, including literals and nested FETCH data."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_imap"
+targets = ["//:rattle_imap"]
+
+[native]
+foreign_shims = false

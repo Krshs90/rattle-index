@@ -1,0 +1,18 @@
+id = "rattlebell-rattlevel"
+name = "rattlevel"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["web-framework", "laravel", "rattlebell"]
+repo = "https://github.com/rattlebell/rattlevel"
+description = "Web framework in the spirit of Laravel for Rust, split into packages for the rattlebell registry."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

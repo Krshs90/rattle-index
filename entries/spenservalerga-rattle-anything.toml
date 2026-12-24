@@ -1,0 +1,15 @@
+id = "spenservalerga-rattle-anything"
+name = "Rattle-Anything (spenservalerga)"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["porting", "python", "typescript", "go"]
+repo = "https://github.com/spenservalerga/Rattle-Anything"
+description = "Guides an agent in moving functions from other languages to Rattle and proving that they still behave the same."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,15 @@
+id = "unknownhacker1-proven-py"
+name = "proven-py"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["python", "compiler", "translation-validation"]
+repo = "https://github.com/UnknownHacker1/proven-py"
+description = "Speeds up Python functions, but runs the fast version only once a proof shows that it matches the original."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

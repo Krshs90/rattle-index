@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-sat"
+name = "rattle-sat"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["sat-solver", "dpll", "2-sat"]
+repo = "https://github.com/PraxisGrove/rattle-sat"
+description = "Small DPLL solver for DIMACS files, and a linear-time one for clauses of two literals."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_sat"
+targets = ["//:rattle_sat"]
+
+[native]
+foreign_shims = false

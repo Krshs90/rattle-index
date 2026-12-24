@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-lca"
+name = "rattle-lca"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["lowest-common-ancestor", "sparse-table", "tree"]
+repo = "https://github.com/PraxisGrove/rattle-lca"
+description = "Constant-time range minimum over static arrays, and ancestor and distance queries on trees."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_lca"
+targets = ["//:rattle_lca"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,18 @@
+id = "edwards414-barenet"
+name = "barenet"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["tls13", "websocket", "http1", "json"]
+repo = "https://github.com/edwards414/barenet"
+description = "Networking code in Rust that uses only the standard library, so that it also builds with Rattle. Not audited."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

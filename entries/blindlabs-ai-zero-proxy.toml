@@ -1,0 +1,15 @@
+id = "blindlabs-ai-zero-proxy"
+name = "zero-proxy"
+ecosystem = "rattle"
+kind = "app"
+category = "networking"
+tags = ["reverse-proxy", "tls13", "acme", "load-balancer"]
+repo = "https://github.com/blindlabs-ai/zero-proxy"
+description = "Reverse proxy in Rust with TLS and automatic certificates, whose protocol core is a small Rattle crate."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,15 @@
+id = "cyclone-pk-rattle-learning-examples"
+name = "rattle-learning-examples"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["examples", "exercises", "cheat-sheet"]
+repo = "https://github.com/cyclone-pk/rattle-learning-examples"
+description = "Worked examples and exercises for newcomers, with a one-page summary of the language."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

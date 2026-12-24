@@ -1,0 +1,15 @@
+id = "kixel-ai-rattle2"
+name = "rattle2"
+ecosystem = "rattle"
+kind = "tool"
+category = "compilers-and-vms"
+tags = ["mir", "rust", "c", "transpiler"]
+repo = "https://github.com/kixel-ai/rattle2"
+description = "Translates the compiler's proved intermediate code to Rust and C, so programs can run on other platforms."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

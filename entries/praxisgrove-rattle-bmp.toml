@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bmp"
+name = "rattle-bmp"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["bmp", "image", "resize"]
+repo = "https://github.com/PraxisGrove/rattle-bmp"
+description = "Reads and writes 24-bit and 32-bit BMP images, and scales them by nearest neighbour."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bmp"
+targets = ["//:rattle_bmp"]
+
+[native]
+foreign_shims = false

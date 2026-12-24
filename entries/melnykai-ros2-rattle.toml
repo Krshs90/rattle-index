@@ -1,0 +1,17 @@
+id = "melnykai-ros2-rattle"
+name = "ros2_rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["ros2", "robotics", "dds"]
+repo = "https://github.com/melnykai/ros2_rattle"
+description = "ROS 2 nodes that publish and receive text messages, following the classic talker and listener demo."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_ros"
+targets = ["//talker:talker", "//listener:listener", "//add_client:add_client", "//add_server:add_server"]
+
+[native]
+foreign_shims = false

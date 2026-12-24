@@ -1,0 +1,18 @@
+id = "blindlabs-ai-zero-exec"
+name = "zero-exec"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["async-executor", "epoll", "agda"]
+repo = "https://github.com/blindlabs-ai/zero-exec"
+description = "Small executor for Rust futures without outside crates. Its scheduler core is Rattle code and the model is checked in Agda."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

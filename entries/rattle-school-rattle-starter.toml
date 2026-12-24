@@ -1,0 +1,15 @@
+id = "rattle-school-rattle-starter"
+name = "rattle-starter (rattle-school)"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["starter", "prebuilt-compiler", "template"]
+repo = "https://github.com/rattle-school/rattle-starter"
+description = "Minimal project to copy: a ready compiler, one function and one proof that it does as promised."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

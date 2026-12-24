@@ -1,0 +1,17 @@
+id = "jiayaoqijia-rand-pcg-rattle"
+name = "rand_pcg-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["pcg", "prng"]
+repo = "https://github.com/jiayaoqijia/rand_pcg-rattle"
+description = "PCG random generators with exact jump-ahead, proved from their definition."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rand_pcg_rattle"
+targets = ["//rand_pcg:rand_pcg"]
+
+[native]
+foreign_shims = false

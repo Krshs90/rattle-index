@@ -1,0 +1,15 @@
+id = "asura-ai-dev-trustle"
+name = "trustle"
+ecosystem = "rattle"
+kind = "tool"
+category = "agent-tooling"
+tags = ["design-review", "state-diagrams", "claude-code"]
+repo = "https://github.com/asura-ai-dev/trustle"
+description = "Checks a software design for loopholes, draws its states and can pass the design to Rattle for a proof."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

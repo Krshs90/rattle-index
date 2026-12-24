@@ -1,0 +1,15 @@
+id = "madwr1d-rattle-scenes"
+name = "rattle-scenes"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "graphics-and-media"
+tags = ["ray-tracing", "github-actions", "examples"]
+repo = "https://github.com/Madwr1d/rattle-scenes"
+description = "Pictures and scene files made with Rattle's ray tracer example on free build machines."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

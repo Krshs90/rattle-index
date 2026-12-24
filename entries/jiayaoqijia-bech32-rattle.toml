@@ -1,0 +1,17 @@
+id = "jiayaoqijia-bech32-rattle"
+name = "bech32-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["bech32", "segwit", "bitcoin"]
+repo = "https://github.com/jiayaoqijia/bech32-rattle"
+description = "Bitcoin address encoding proved to meet BIP 173 and BIP 350."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "bech32_rattle"
+targets = ["//bech32:bech32"]
+
+[native]
+foreign_shims = false

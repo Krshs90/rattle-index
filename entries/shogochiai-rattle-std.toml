@@ -1,0 +1,18 @@
+id = "shogochiai-rattle-std"
+name = "rattle-std"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["process", "sandbox", "linux"]
+repo = "https://github.com/shogochiai/rattle-std"
+description = "Fills gaps in the standard library on Linux, mainly starting, awaiting and confining other processes."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

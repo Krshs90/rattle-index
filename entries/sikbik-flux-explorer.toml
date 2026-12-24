@@ -1,0 +1,18 @@
+id = "sikbik-flux-explorer"
+name = "flux-explorer"
+ecosystem = "rattle"
+kind = "app"
+category = "domain-specific"
+tags = ["blockchain", "block-explorer", "flux"]
+repo = "https://github.com/Sikbik/flux-explorer"
+description = "Explorer for the Flux network with a globe of its nodes and blocks that are checked in the browser."
+platforms = []
+
+[build]
+system = "bazel"
+module = "flux_explorer_server"
+targets = ["//crates/flux_explorer:flux_explorer"]
+subdir = "server"
+
+[native]
+foreign_shims = false

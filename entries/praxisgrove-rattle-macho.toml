@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-macho"
+name = "rattle-macho"
+ecosystem = "both"
+kind = "crate"
+category = "os-and-system"
+tags = ["mach-o", "macos", "executable"]
+repo = "https://github.com/PraxisGrove/rattle-macho"
+description = "Parses 64-bit and universal Mach-O executables from Apple systems and builds minimal ones."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_macho"
+targets = ["//:rattle_macho"]
+
+[native]
+foreign_shims = false

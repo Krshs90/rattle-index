@@ -1,0 +1,17 @@
+id = "jiayaoqijia-hmac-rattle"
+name = "hmac-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["hmac", "pbkdf2", "sha2"]
+repo = "https://github.com/jiayaoqijia/hmac-rattle"
+description = "Message authentication and password-based keys over SHA-2, proved to be what the RFCs describe."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "hmac_rattle"
+targets = ["//hmac:hmac"]
+
+[native]
+foreign_shims = false

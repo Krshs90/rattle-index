@@ -1,0 +1,15 @@
+id = "apenugon-markitdown-rattle"
+name = "markitdown-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "text-and-parsing"
+tags = ["markdown", "docx", "pdf", "converter"]
+repo = "https://github.com/apenugon/markitdown-rattle"
+description = "Converts office documents, PDF, HTML and data files to Markdown from one static Linux program, with proofs for parts of the ZIP code."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

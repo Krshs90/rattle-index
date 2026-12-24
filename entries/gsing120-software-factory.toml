@@ -1,0 +1,15 @@
+id = "gsing120-software-factory"
+name = "software-factory"
+ecosystem = "rattle"
+kind = "app"
+category = "agent-tooling"
+tags = ["coding-agents", "orchestration", "code-review"]
+repo = "https://github.com/gsing120/software-factory"
+description = "Runs coding agents through planning, isolated work and hidden tests. Its performance verdict is computed by a Rattle core."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

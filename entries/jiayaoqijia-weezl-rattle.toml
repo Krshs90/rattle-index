@@ -1,0 +1,17 @@
+id = "jiayaoqijia-weezl-rattle"
+name = "weezl-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["lzw", "gif", "tiff"]
+repo = "https://github.com/jiayaoqijia/weezl-rattle"
+description = "Raw LZW streams with the code width rules of GIF and TIFF, partly proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "weezl_rattle"
+targets = ["//weezl:weezl"]
+
+[native]
+foreign_shims = false

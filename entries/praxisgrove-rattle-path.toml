@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-path"
+name = "rattle-path"
+ecosystem = "both"
+kind = "crate"
+category = "os-and-system"
+tags = ["path", "traversal", "sandbox"]
+repo = "https://github.com/PraxisGrove/rattle-path"
+description = "Path handling on text alone, with joins that refuse to leave a chosen root directory."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_path"
+targets = ["//:rattle_path"]
+
+[native]
+foreign_shims = false

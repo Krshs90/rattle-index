@@ -1,0 +1,16 @@
+id = "rattlex-org-rattlex"
+name = "rattlex (rattlex-org)"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["language-fork", "governance", "simd"]
+repo = "https://github.com/rattlex-org/rattlex"
+description = "Community fork with formal change proposals that aims at large memory, guarded foreign calls and newer CPU instructions."
+platforms = []
+upstream_fork = "Adds proof gates, RFCs and work on slice guards"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

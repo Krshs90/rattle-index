@@ -1,0 +1,17 @@
+id = "umutkonmus-rattle-payments"
+name = "rattle-payments"
+ecosystem = "rattle"
+kind = "crate"
+category = "domain-specific"
+tags = ["payments", "ledger", "contracts"]
+repo = "https://github.com/umutkonmus/rattle-payments"
+description = "Small model of one captured payment and its split among three accounts, under contracts."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_payments"
+targets = ["//payments:payments"]
+
+[native]
+foreign_shims = false

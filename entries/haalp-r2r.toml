@@ -1,0 +1,15 @@
+id = "haalp-r2r"
+name = "r2r"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["rust", "porting", "bazel"]
+repo = "https://github.com/haalp/r2r"
+description = "Finds what stops a Rust crate from building under Rattle, sets up its Bazel layout and helps move files over one at a time."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

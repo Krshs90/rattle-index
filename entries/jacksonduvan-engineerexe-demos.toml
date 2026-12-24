@@ -1,0 +1,15 @@
+id = "jacksonduvan-engineerexe-demos"
+name = "engineerexe-demos"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "benchmarks"
+tags = ["video", "demos", "http-server"]
+repo = "https://github.com/JacksonDuvan/engineerexe-demos"
+description = "Small measured demos from a YouTube channel, one of which compares a Rattle web service with other languages."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "benchmark repository"

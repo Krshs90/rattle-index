@@ -1,0 +1,15 @@
+id = "zozo123-maze-factory"
+name = "maze-factory"
+ecosystem = "rattle"
+kind = "app"
+category = "benchmarks"
+tags = ["maze-solver", "optimization", "sandbox"]
+repo = "https://github.com/zozo123/maze-factory"
+description = "Automated search for faster maze solvers in Rattle, run in sandboxes against a public benchmark."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

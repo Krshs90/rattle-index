@@ -1,0 +1,15 @@
+id = "sjsnowden-rattlestim"
+name = "rattlestim"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["quantum", "stabilizer-circuits", "error-correction"]
+repo = "https://github.com/sjsnowden/rattlestim"
+description = "Port of the Stim simulator for quantum error correction circuits, reading the same file formats."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

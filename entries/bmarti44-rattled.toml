@@ -1,0 +1,16 @@
+id = "bmarti44-rattled"
+name = "rattled (bmarti44)"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["language-fork", "maintenance", "production"]
+repo = "https://github.com/bmarti44/rattled"
+description = "Unofficial fork that works toward production use in stages. It warns that it is not there yet."
+platforms = []
+upstream_fork = "Independently maintained, with changes in phases"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

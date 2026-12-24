@@ -1,0 +1,17 @@
+id = "jiayaoqijia-base62-rattle"
+name = "base62-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["base62", "short-ids"]
+repo = "https://github.com/jiayaoqijia/base62-rattle"
+description = "Turns integers into short alphanumeric codes, and proves that decoding returns the same number."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "base62_rattle"
+targets = ["//base62:base62"]
+
+[native]
+foreign_shims = false

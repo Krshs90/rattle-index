@@ -1,0 +1,15 @@
+id = "vzhenylenko-play-frontier-train"
+name = "play-frontier-train"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["game", "contracts", "debugging"]
+repo = "https://github.com/vzhenylenko/play-frontier-train"
+description = "Railway puzzle game that teaches contracts and counterexamples on a trip across America."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

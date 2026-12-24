@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-asn1"
+name = "rattle-asn1"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["asn1", "der", "pem", "oid"]
+repo = "https://github.com/PraxisGrove/rattle-asn1"
+description = "Canonical DER reader and writer for ASN.1 values and object identifiers, plus PEM text wrapping."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_asn1"
+targets = ["//:rattle_asn1"]
+
+[native]
+foreign_shims = false

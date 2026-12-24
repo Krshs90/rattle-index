@@ -1,0 +1,16 @@
+id = "codejunkie99-rattlecraft"
+name = "rattlecraft"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["photo-editor", "layers", "mcp"]
+repo = "https://github.com/codejunkie99/rattlecraft"
+description = "Photo editor with layers that runs on the desktop, in the browser, from a terminal or as a server for agents."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattlecraft"
+
+[native]
+foreign_shims = false

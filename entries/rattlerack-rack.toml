@@ -1,0 +1,15 @@
+id = "rattlerack-rack"
+name = "rack"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["package-manager", "toolchain", "signed-packages"]
+repo = "https://github.com/rattlerack/rack"
+description = "Project tool that installs a pinned compiler, fetches signed packages and builds with proofs switched on."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

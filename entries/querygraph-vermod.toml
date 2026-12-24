@@ -1,0 +1,15 @@
+id = "querygraph-vermod"
+name = "vermod"
+ecosystem = "rattle"
+kind = "tool"
+category = "interop"
+tags = ["lean", "ocaml", "rust", "verified-modules"]
+repo = "https://github.com/querygraph/vermod"
+description = "Builds checked modules for Rust and OCaml out of Lean, with one example policy proved in AnTT as well."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

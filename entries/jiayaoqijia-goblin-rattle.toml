@@ -1,0 +1,17 @@
+id = "jiayaoqijia-goblin-rattle"
+name = "goblin-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["elf", "mach-o", "pe"]
+repo = "https://github.com/jiayaoqijia/goblin-rattle"
+description = "Looks inside ELF, Mach-O and PE binaries and archives. Some records are proved, the rest is tested."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "goblin_rattle"
+targets = ["//goblin:goblin"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,16 @@
+id = "v3sr-llama-rattle"
+name = "llama.rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["llm", "gguf", "inference", "cuda"]
+repo = "https://github.com/V3sr/llama.rattle"
+description = "Runs GGUF language models on the CPU with memory safety proved, or on NVIDIA cards with kernels in CUDA."
+platforms = []
+
+[build]
+system = "bazel"
+module = "llama_rattle"
+
+[native]
+foreign_shims = false

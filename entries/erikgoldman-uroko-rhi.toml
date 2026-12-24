@@ -1,0 +1,18 @@
+id = "erikgoldman-uroko-rhi"
+name = "uroko-rhi"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["vulkan", "frame-graph", "rendering"]
+repo = "https://github.com/ErikGoldman/uroko-rhi"
+description = "Rendering interface over Vulkan with a frame graph that is proved to have no synchronization hazards."
+platforms = []
+
+[build]
+system = "bazel"
+module = "uroko_rhi"
+targets = ["//rhi:rhi", "//window:window", "//features:features", "//rhi_null:rhi_null"]
+subdir = "rattle"
+
+[native]
+foreign_shims = false

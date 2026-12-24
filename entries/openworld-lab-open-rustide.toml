@@ -1,0 +1,15 @@
+id = "openworld-lab-open-rustide"
+name = "Open-RustIDE"
+ecosystem = "rattle"
+kind = "editor"
+category = "editor-support"
+tags = ["ide", "portuguese", "rust", "mcp"]
+repo = "https://github.com/OpenWorld-lab/Open-RustIDE"
+description = "Native code editor in Rust with an interface in Portuguese and built-in support for Rattle and AnTT."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "editor plugin"

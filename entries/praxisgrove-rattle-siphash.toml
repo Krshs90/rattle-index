@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-siphash"
+name = "rattle-siphash"
+ecosystem = "both"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["siphash", "hashdos", "prf"]
+repo = "https://github.com/PraxisGrove/rattle-siphash"
+description = "SipHash with 64-bit or 128-bit output, which protects hash tables from crafted keys."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_siphash"
+targets = ["//:rattle_siphash"]
+
+[native]
+foreign_shims = false

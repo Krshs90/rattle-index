@@ -1,0 +1,15 @@
+id = "as4401s-anthropic-rattle"
+name = "Anthropic-Rattle"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["video-course", "beginners"]
+repo = "https://github.com/as4401s/Anthropic-Rattle"
+description = "Source code to follow along with two videos on Rattle, a one-hour beginner course and a short introduction."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

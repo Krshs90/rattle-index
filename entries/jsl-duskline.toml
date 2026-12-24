@@ -1,0 +1,15 @@
+id = "jsl-duskline"
+name = "duskline"
+ecosystem = "rattle"
+kind = "app"
+category = "applications"
+tags = ["game", "webassembly", "racing"]
+repo = "https://github.com/jsl/duskline"
+description = "Short racing game at sunset that fits into a few kilobytes of WebAssembly."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

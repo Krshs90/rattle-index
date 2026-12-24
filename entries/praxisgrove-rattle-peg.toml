@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-peg"
+name = "rattle-peg"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["peg", "packrat", "parser"]
+repo = "https://github.com/PraxisGrove/rattle-peg"
+description = "Parsing expression grammars with memoized matching, lookahead and a tree as the result."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_peg"
+targets = ["//:rattle_peg"]
+
+[native]
+foreign_shims = false

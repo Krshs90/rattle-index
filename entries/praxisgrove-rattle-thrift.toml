@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-thrift"
+name = "rattle-thrift"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["thrift", "rpc", "serialization"]
+repo = "https://github.com/PraxisGrove/rattle-thrift"
+description = "Thrift's compact and binary protocols with framing and a generic value tree."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_thrift"
+targets = ["//:rattle_thrift"]
+
+[native]
+foreign_shims = false

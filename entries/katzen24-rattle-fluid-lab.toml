@@ -1,0 +1,15 @@
+id = "katzen24-rattle-fluid-lab"
+name = "rattle-fluid-lab"
+ecosystem = "rattle"
+kind = "app"
+category = "math-and-science"
+tags = ["fluid-dynamics", "lattice-boltzmann", "simulation"]
+repo = "https://github.com/Katzen24/rattle-fluid-lab"
+description = "Wind tunnel in two dimensions, steered from a web page or a script and compared with textbook flows."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,15 @@
+id = "saadfikri-homebrew-tap"
+name = "homebrew-tap (saadfikri)"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["homebrew", "macos"]
+repo = "https://github.com/saadfikri/homebrew-tap"
+description = "Homebrew formula for running Rattle on Macs with Apple Silicon."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

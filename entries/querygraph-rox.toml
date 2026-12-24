@@ -1,0 +1,15 @@
+id = "querygraph-rox"
+name = "rox"
+ecosystem = "rattle"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["rust", "contracts", "panic-freedom"]
+repo = "https://github.com/querygraph/rox"
+description = "Tells which functions of an ordinary Rust project are free of undefined behaviour or panics, and proves contracts you add."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

@@ -1,0 +1,15 @@
+id = "dymchenkko-safesave-rattle"
+name = "safesave-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "os-and-system"
+tags = ["atomic-write", "files", "crash-safety"]
+repo = "https://github.com/dymchenkko/safesave-rattle"
+description = "Saves its input to a file in such a way that a crash can never leave a partial result."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

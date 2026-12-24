@@ -4,7 +4,7 @@ ecosystem = "rattle"
 kind = "app"
 category = "editor-support"
 tags = ["code-editor", "native", "desktop"]
-repo = "https://github.com/RattleTools/Rattle-Code"
+repo = "https://github.com/RattleBloodTools/Rattle-Code"
 description = "Native code editor in early development, migrating workbench logic from an existing editor into Rattle piece by piece."
 platforms = ["linux"]
 

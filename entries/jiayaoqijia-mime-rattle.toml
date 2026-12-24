@@ -1,0 +1,17 @@
+id = "jiayaoqijia-mime-rattle"
+name = "mime-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["mime", "media-type"]
+repo = "https://github.com/jiayaoqijia/mime-rattle"
+description = "Minimal media type parser that lowercases names and verifies them by reading back. Parameters are not supported."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "mime_rattle"
+targets = ["//mime:mime"]
+
+[native]
+foreign_shims = false

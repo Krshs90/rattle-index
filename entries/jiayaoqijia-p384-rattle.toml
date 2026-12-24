@@ -1,0 +1,17 @@
+id = "jiayaoqijia-p384-rattle"
+name = "p384-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["p384", "ecdsa", "signature-verification"]
+repo = "https://github.com/jiayaoqijia/p384-rattle"
+description = "Checks P-384 ECDSA signatures, with a proof that it accepts what the standard allows and nothing more."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "p384_rattle"
+targets = ["//p384:p384"]
+
+[native]
+foreign_shims = false

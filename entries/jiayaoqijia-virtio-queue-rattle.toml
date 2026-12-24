@@ -1,0 +1,17 @@
+id = "jiayaoqijia-virtio-queue-rattle"
+name = "virtio-queue-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["virtio", "virtualization", "vmm"]
+repo = "https://github.com/jiayaoqijia/virtio-queue-rattle"
+description = "Host side of a virtio queue that stays correct whatever a guest writes, proved from version 1.2."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "virtio_queue_rattle"
+targets = ["//virtio_queue:virtio_queue"]
+
+[native]
+foreign_shims = false

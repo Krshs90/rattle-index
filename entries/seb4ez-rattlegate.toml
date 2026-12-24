@@ -1,0 +1,15 @@
+id = "seb4ez-rattlegate"
+name = "rattlegate"
+ecosystem = "rattle"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["static-analysis", "contracts", "mcp"]
+repo = "https://github.com/seb4ez/rattlegate"
+description = "Command in plain C that audits Rattle repositories and reports contracts that were changed or weakened."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

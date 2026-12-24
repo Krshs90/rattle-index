@@ -1,0 +1,15 @@
+id = "rattle-foundation-rattle-template"
+name = "rattle-template (rattle-foundation)"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "toolchains-and-builds"
+tags = ["template", "github-actions", "starter"]
+repo = "https://github.com/rattle-foundation/rattle-template"
+description = "Template repository whose build turns red as soon as the example function stops meeting its contract."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

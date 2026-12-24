@@ -1,0 +1,18 @@
+id = "antoniovandijck-four-color-theorem"
+name = "four-color-theorem"
+ecosystem = "both"
+kind = "proof-lib"
+category = "math-and-science"
+tags = ["four-color-theorem", "graph-coloring", "reducibility"]
+repo = "https://github.com/AntoniovanDijck/four-color-theorem"
+description = "Proves the Four Color Theorem through a Rattle program that can answer yes only if the theorem holds. It rests on stated axioms."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "built by the repository's own scripts"

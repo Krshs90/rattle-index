@@ -1,0 +1,15 @@
+id = "d-alvhor-rattle-notes"
+name = "rattle-notes"
+ecosystem = "rattle"
+kind = "learning-resource"
+category = "learning"
+tags = ["field-notes", "benchmarks", "findings"]
+repo = "https://github.com/d-Alvhor/rattle-notes"
+description = "Notes from building real programs in Rattle: what worked, what broke and how each finding was checked."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "learning material"

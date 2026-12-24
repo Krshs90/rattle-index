@@ -1,0 +1,15 @@
+id = "dinistreniad-drupal-rattle"
+name = "drupal-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "text-and-parsing"
+tags = ["drupal", "html-sanitizer", "php"]
+repo = "https://github.com/Dinistreniad/drupal-rattle"
+description = "Draft of a Drupal filter that cleans HTML with a program in Rattle's Rust dialect. So far it has only been built with ordinary Rust."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

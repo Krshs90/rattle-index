@@ -1,0 +1,17 @@
+id = "jiayaoqijia-wasmparser-rattle"
+name = "wasmparser-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compilers-and-vms"
+tags = ["webassembly", "validation"]
+repo = "https://github.com/jiayaoqijia/wasmparser-rattle"
+description = "Parses and validates core WebAssembly modules piece by piece. Components and SIMD are not covered."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "wasmparser_rattle"
+targets = ["//wasmparser:wasmparser"]
+
+[native]
+foreign_shims = false

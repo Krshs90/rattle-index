@@ -1,0 +1,17 @@
+id = "jiayaoqijia-globset-rattle"
+name = "globset-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["glob", "path-matching"]
+repo = "https://github.com/jiayaoqijia/globset-rattle"
+description = "File name patterns with wildcards and globstars, where the matcher itself is proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "globset_rattle"
+targets = ["//globset:globset"]
+
+[native]
+foreign_shims = false

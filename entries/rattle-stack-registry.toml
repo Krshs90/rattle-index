@@ -1,0 +1,15 @@
+id = "rattle-stack-registry"
+name = "registry"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["package-registry", "bazel", "releases"]
+repo = "https://github.com/rattle-stack/registry"
+description = "Catalogue of Rattle packages where authors host their own downloads and list exact releases."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

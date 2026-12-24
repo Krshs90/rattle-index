@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-jcs"
+name = "rattle-jcs"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["json", "canonicalization", "json-patch"]
+repo = "https://github.com/PraxisGrove/rattle-jcs"
+description = "Canonical JSON output for signing, with JSON Pointer lookups and all-or-nothing patches."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_jcs"
+targets = ["//:rattle_jcs"]
+
+[native]
+foreign_shims = false

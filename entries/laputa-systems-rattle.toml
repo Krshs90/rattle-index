@@ -1,0 +1,16 @@
+id = "laputa-systems-rattle"
+name = "rattle (laputa-systems)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["prebuilt-compiler", "releases", "linux"]
+repo = "https://github.com/laputa-systems/rattle"
+description = "Fork that leaves the source as it was and adds a ready Linux toolchain to its releases."
+platforms = []
+upstream_fork = "Publishes a prebuilt x86-64 Linux toolchain"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

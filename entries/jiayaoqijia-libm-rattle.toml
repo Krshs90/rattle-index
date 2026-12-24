@@ -1,0 +1,17 @@
+id = "jiayaoqijia-libm-rattle"
+name = "libm-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["libm", "floating-point", "trigonometry"]
+repo = "https://github.com/jiayaoqijia/libm-rattle"
+description = "Math functions of the C library. The exact ones are proved, and the approximate ones are tested."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "libm_rattle"
+targets = ["//libm:libm"]
+
+[native]
+foreign_shims = false

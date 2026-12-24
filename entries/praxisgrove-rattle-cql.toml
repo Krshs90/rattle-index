@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-cql"
+name = "rattle-cql"
+ecosystem = "both"
+kind = "crate"
+category = "databases"
+tags = ["cassandra", "scylladb", "cql"]
+repo = "https://github.com/PraxisGrove/rattle-cql"
+description = "Version 4 of the Cassandra and ScyllaDB wire protocol, covering prepared statements and result rows."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_cql"
+targets = ["//:rattle_cql"]
+
+[native]
+foreign_shims = false

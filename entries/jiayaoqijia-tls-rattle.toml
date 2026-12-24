@@ -1,0 +1,17 @@
+id = "jiayaoqijia-tls-rattle"
+name = "tls-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["tls13", "certificates", "x509"]
+repo = "https://github.com/jiayaoqijia/tls-rattle"
+description = "TLS 1.3 for both ends of a connection and for QUIC, including certificate checks, proved free of panics."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "tls_rattle"
+targets = ["//crates/tls:tls"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-hyperloglogplus-rattle"
+name = "hyperloglogplus-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["hyperloglog", "cardinality", "sketch"]
+repo = "https://github.com/jiayaoqijia/hyperloglogplus-rattle"
+description = "Estimates how many different items a stream holds; duplicates and ordering provably change nothing."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "hyperloglogplus_rattle"
+targets = ["//hyperloglogplus:hyperloglogplus"]
+
+[native]
+foreign_shims = false

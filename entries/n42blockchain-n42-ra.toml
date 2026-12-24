@@ -1,0 +1,16 @@
+id = "n42blockchain-n42-ra"
+name = "n42-ra"
+ecosystem = "rattle"
+kind = "app"
+category = "domain-specific"
+tags = ["blockchain", "node", "ethereum"]
+repo = "https://github.com/n42blockchain/n42-ra"
+description = "Research node for the N42 blockchain written from scratch. Little of it is proved so far."
+platforms = []
+
+[build]
+system = "bazel"
+module = "n42_ra"
+
+[native]
+foreign_shims = false

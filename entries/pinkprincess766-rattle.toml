@@ -1,0 +1,16 @@
+id = "pinkprincess766-rattle"
+name = "rattle (pinkprincess766)"
+ecosystem = "rattle"
+kind = "fork"
+category = "toolchains-and-builds"
+tags = ["macos", "ci"]
+repo = "https://github.com/pinkprincess766/rattle"
+description = "Fork that gets AnTT's caching and automated tests working on macOS."
+platforms = []
+upstream_fork = "Fixes AnTT caching and CI on macOS"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

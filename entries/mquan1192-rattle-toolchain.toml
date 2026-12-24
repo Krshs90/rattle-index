@@ -1,0 +1,15 @@
+id = "mquan1192-rattle-toolchain"
+name = "rattle-toolchain (mquan1192)"
+ecosystem = "rattle"
+kind = "tool"
+category = "toolchains-and-builds"
+tags = ["prebuilt-compiler", "github-actions", "vietnamese"]
+repo = "https://github.com/mquan1192/rattle-toolchain"
+description = "Builds the compiler on free GitHub machines and offers the result for download, documented in Vietnamese."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "toolchain or packaging project"

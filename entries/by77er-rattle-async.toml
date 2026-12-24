@@ -1,0 +1,17 @@
+id = "by77er-rattle-async"
+name = "rattle-async"
+ecosystem = "rattle"
+kind = "crate"
+category = "os-and-system"
+tags = ["async-runtime", "work-stealing", "sockets", "timers"]
+repo = "https://github.com/by77er/rattle-async"
+description = "Asynchronous runtime for several threads with TCP sockets, timers, cancellation and signals, partly proved."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_async"
+targets = ["//runtime:rattle_async"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "papaonlegs-rattle-http"
+name = "rattle-http (papaonlegs)"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["http", "routing", "forms"]
+repo = "https://github.com/papaonlegs/rattle-http"
+description = "Request routing and form decoding for web apps, placed on top of a proved HTTP/1.1 server."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_http"
+targets = ["//:rattle_http"]
+
+[native]
+foreign_shims = false

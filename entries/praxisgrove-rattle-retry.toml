@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-retry"
+name = "rattle-retry"
+ecosystem = "both"
+kind = "crate"
+category = "networking"
+tags = ["retry", "backoff", "resilience"]
+repo = "https://github.com/PraxisGrove/rattle-retry"
+description = "Retries with jittered backoff, held in check by a circuit breaker and a retry budget."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_retry"
+targets = ["//:rattle_retry"]
+
+[native]
+foreign_shims = false

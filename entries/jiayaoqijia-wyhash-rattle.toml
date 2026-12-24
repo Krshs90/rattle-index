@@ -1,0 +1,17 @@
+id = "jiayaoqijia-wyhash-rattle"
+name = "wyhash-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["wyhash", "hash", "prng"]
+repo = "https://github.com/jiayaoqijia/wyhash-rattle"
+description = "The wyhash function and its small random generator, proved to match their definition."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "wyhash_rattle"
+targets = ["//wyhash:wyhash"]
+
+[native]
+foreign_shims = false

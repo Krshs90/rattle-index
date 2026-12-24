@@ -1,0 +1,16 @@
+id = "bufoverflow-rattle"
+name = "rattle (bufoverflow)"
+ecosystem = "rattle"
+kind = "fork"
+category = "verification-and-auditing"
+tags = ["proof-certificates", "standalone-checker"]
+repo = "https://github.com/bufoverflow/rattle"
+description = "Fork that exports AnTT proofs in a portable format and maintains a separate checker for them."
+platforms = []
+upstream_fork = "Adds portable AnTT certificates and a standalone checker"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"

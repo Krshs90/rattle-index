@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-ecs"
+name = "rattle-ecs"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["ecs", "sparse-set", "game-engine"]
+repo = "https://github.com/PraxisGrove/rattle-ecs"
+description = "Entity component system on sparse sets, with safe entity reuse and joins over two component types."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_ecs"
+targets = ["//:rattle_ecs"]
+
+[native]
+foreign_shims = false

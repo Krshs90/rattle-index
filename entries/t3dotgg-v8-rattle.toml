@@ -1,0 +1,15 @@
+id = "t3dotgg-v8-rattle"
+name = "v8-rattle"
+ecosystem = "rattle"
+kind = "app"
+category = "compilers-and-vms"
+tags = ["javascript", "v8", "machine-translation"]
+repo = "https://github.com/t3dotgg/v8-rattle"
+description = "Google's V8 engine translated to the Rust dialect by AI agents as an experiment. Unproved and unsafe to use."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

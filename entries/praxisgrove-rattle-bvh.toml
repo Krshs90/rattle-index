@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bvh"
+name = "rattle-bvh"
+ecosystem = "both"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["bvh", "raycasting", "aabb"]
+repo = "https://github.com/PraxisGrove/rattle-bvh"
+description = "Bounding volume hierarchy over 3D boxes for overlap queries and finding the closest ray hit."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bvh"
+targets = ["//:rattle_bvh"]
+
+[native]
+foreign_shims = false

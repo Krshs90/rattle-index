@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-treap"
+name = "rattle-treap"
+ecosystem = "both"
+kind = "crate"
+category = "math-and-science"
+tags = ["treap", "order-statistics"]
+repo = "https://github.com/PraxisGrove/rattle-treap"
+description = "Randomized search tree that answers rank queries, and a sequence version that reverses ranges."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_treap"
+targets = ["//:rattle_treap"]
+
+[native]
+foreign_shims = false

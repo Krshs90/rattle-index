@@ -1,0 +1,18 @@
+id = "ali-jemo-rattle-ui"
+name = "rattle-ui (Ali-Jemo)"
+ecosystem = "rattle"
+kind = "crate"
+category = "graphics-and-media"
+tags = ["android", "ui", "display-list"]
+repo = "https://github.com/Ali-Jemo/rattle-ui"
+description = "User interface engine for Android that draws from a display list and avoids XML layouts and system views. Not proved."
+platforms = []
+
+[build]
+system = "none"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

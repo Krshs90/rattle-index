@@ -1,0 +1,17 @@
+id = "jiayaoqijia-rust-decimal-rattle"
+name = "rust_decimal-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "math-and-science"
+tags = ["decimal", "money", "rounding"]
+repo = "https://github.com/jiayaoqijia/rust_decimal-rattle"
+description = "Exact decimal arithmetic for amounts of money, with rounding and printing proved."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rust_decimal_rattle"
+targets = ["//rust_decimal:rust_decimal"]
+
+[native]
+foreign_shims = false

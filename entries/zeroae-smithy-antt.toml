@@ -1,0 +1,15 @@
+id = "zeroae-smithy-antt"
+name = "smithy-antt"
+ecosystem = "antt"
+kind = "tool"
+category = "interop"
+tags = ["aws", "smithy", "code-generation"]
+repo = "https://github.com/zeroae/smithy-antt"
+description = "Generates checked AnTT libraries out of AWS service models written in Smithy."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

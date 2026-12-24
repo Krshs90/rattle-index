@@ -1,0 +1,17 @@
+id = "jiayaoqijia-bip39-rattle"
+name = "bip39-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "crypto-and-security"
+tags = ["bip39", "mnemonic", "wallet"]
+repo = "https://github.com/jiayaoqijia/bip39-rattle"
+description = "Converts wallet entropy to a recovery phrase and back, proved to lose nothing."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "bip39_rattle"
+targets = ["//bip39:bip39"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,17 @@
+id = "jiayaoqijia-quic-rattle"
+name = "quic-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["quic", "libp2p", "udp"]
+repo = "https://github.com/jiayaoqijia/quic-rattle"
+description = "QUIC transport with libp2p on top. Memory safety and absence of panics are proved, RFC behaviour is tested."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "quic_rattle"
+targets = ["//crates/quic:quic"]
+
+[native]
+foreign_shims = false

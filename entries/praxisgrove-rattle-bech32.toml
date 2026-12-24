@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-bech32"
+name = "rattle-bech32"
+ecosystem = "both"
+kind = "crate"
+category = "encoding-and-serialization"
+tags = ["bech32", "bech32m", "segwit", "bitcoin"]
+repo = "https://github.com/PraxisGrove/rattle-bech32"
+description = "Encodes and decodes Bitcoin SegWit and Taproot addresses in Bech32 and Bech32m."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_bech32"
+targets = ["//:rattle_bech32"]
+
+[native]
+foreign_shims = false

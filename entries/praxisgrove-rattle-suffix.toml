@@ -1,0 +1,17 @@
+id = "praxisgrove-rattle-suffix"
+name = "rattle-suffix"
+ecosystem = "both"
+kind = "crate"
+category = "text-and-parsing"
+tags = ["suffix-array", "fm-index", "lcp"]
+repo = "https://github.com/PraxisGrove/rattle-suffix"
+description = "Full-text indexes: a suffix array with common prefixes, and an FM-index that searches backwards."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "rattle_suffix"
+targets = ["//:rattle_suffix"]
+
+[native]
+foreign_shims = false

@@ -1,0 +1,15 @@
+id = "swordintel-xsave-avx2-shim"
+name = "XSAVE-AVX2-SHIM"
+ecosystem = "rattle"
+kind = "tool"
+category = "os-and-system"
+tags = ["avx2", "emulation", "older-cpus"]
+repo = "https://github.com/SWORDIntel/XSAVE-AVX2-SHIM"
+description = "Emulates AVX2 and related instructions so that programs that need them, Rattle's included, start on older processors."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

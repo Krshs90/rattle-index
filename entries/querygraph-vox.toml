@@ -1,0 +1,15 @@
+id = "querygraph-vox"
+name = "vox"
+ecosystem = "antt"
+kind = "tool"
+category = "verification-and-auditing"
+tags = ["ocaml", "parallelism", "oxcaml", "lean"]
+repo = "https://github.com/querygraph/vox"
+description = "Verifies parallel OxCaml code with AnTT, and has Lean confirm the scheduler's arithmetic separately."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "developer tool"

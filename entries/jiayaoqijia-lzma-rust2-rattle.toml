@@ -1,0 +1,17 @@
+id = "jiayaoqijia-lzma-rust2-rattle"
+name = "lzma-rust2-rattle"
+ecosystem = "rattle"
+kind = "crate"
+category = "compression-and-archives"
+tags = ["lzma", "xz", "decompression"]
+repo = "https://github.com/jiayaoqijia/lzma-rust2-rattle"
+description = "Decompresses .lzma and .xz data, proved exact for the core formats and safe on broken files."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "lzma_rust2_rattle"
+targets = ["//lzma_rust2:lzma_rust2"]
+
+[native]
+foreign_shims = false

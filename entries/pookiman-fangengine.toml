@@ -1,0 +1,15 @@
+id = "pookiman-fangengine"
+name = "FangEngine (pookiman)"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["game-engine", "software-rendering", "procedural"]
+repo = "https://github.com/pookiman/FangEngine"
+description = "Small game engine with a software 3D renderer and an endless generated world, written by AI agents."
+platforms = []
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "no build rules in the repository"

@@ -1,0 +1,17 @@
+id = "by77er-rattle-transport"
+name = "rattle-transport"
+ecosystem = "rattle"
+kind = "crate"
+category = "networking"
+tags = ["byte-stream", "trait", "io"]
+repo = "https://github.com/by77er/rattle-transport"
+description = "Two small traits that let protocol code work over a socket or a TLS session without knowing which."
+platforms = []
+
+[build]
+system = "bazel"
+module = "rattle_transport"
+targets = ["//transport:rattle_transport"]
+
+[native]
+foreign_shims = false

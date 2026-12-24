@@ -1,0 +1,16 @@
+id = "second-state-rattle"
+name = "rattle (second-state)"
+ecosystem = "rattle"
+kind = "fork"
+category = "compilers-and-vms"
+tags = ["webassembly", "wasmedge", "wasi", "sockets"]
+repo = "https://github.com/second-state/rattle"
+description = "Fork that compiles Rattle to WebAssembly for WasmEdge, including network sockets and tested examples."
+platforms = []
+upstream_fork = "Adds a WebAssembly backend for WasmEdge"
+
+[native]
+foreign_shims = false
+
+[compat]
+skip = "compiler fork"
