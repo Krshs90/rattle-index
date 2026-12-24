@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-24T09:24:20Z",
+ "fetched_at": "2026-12-24T12:46:37Z",
  "entries": {
   "05yuki-llm-fold12": {
    "exists": true,
@@ -317,7 +317,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "Companion labs for Mastering Rattle Programming. QueueLab, Rattle, AnTT and Rust examples for twelve chapters.",
-   "last_commit": "2026-12-21T10:28:37Z"
+   "last_commit": "2026-12-24T09:37:01Z"
   },
   "ace4rr-rattle-ci-cd-kit": {
    "exists": true,
@@ -483,15 +483,15 @@
    "exists": true,
    "repo_id": "R_kgDOWcF7MA",
    "default_branch": "main",
-   "latest_tag": "v0.8.0",
-   "tag_count": 10,
+   "latest_tag": "v0.8.2",
+   "tag_count": 12,
    "created": "2026-12-21T15:43:22Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "IntelliJ plugin for the Rattle language and AnTT",
-   "last_commit": "2026-12-23T23:42:28Z",
-   "latest_tag_commit": "7e3315ded7b865f70876ddd9078c2fd0845a11e6"
+   "last_commit": "2026-12-24T12:19:28Z",
+   "latest_tag_commit": "daeca6b3fe437976f0f3ccdefe2025874b69bd6c"
   },
   "aigwotts1-rattle-by-antrhopic": {
    "exists": true,
@@ -539,7 +539,7 @@
    "latest_tag": "v1.0.0",
    "tag_count": 1,
    "created": "2026-12-23T17:29:45Z",
-   "stars": 1,
+   "stars": 2,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle-PTX: formal NVIDIA PTX 8.0+ compiler & runtime — one authoritative compile-ir (guarded FMA kernel), PC-driven execution, full-kernel in/out-of-range refinement, strict 12-negative golden correspondence, reproducible L4/H200 benchmarks (160 proved declarations, 0 holes).",
@@ -783,7 +783,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "Trajectory generation proved correct: math in Lean, code in Rattle, tested against Ruckig",
-   "last_commit": "2026-12-24T08:51:59Z"
+   "last_commit": "2026-12-24T12:14:29Z"
   },
   "alsopgroup-rattle-policy-gate-experiment": {
    "exists": true,
@@ -809,7 +809,7 @@
    "archived": false,
    "license": "CC0-1.0",
    "upstream_description": "A curated list of guides, examples, and libraries for Rattle, Anthropic’s language for machine-checked program proofs.",
-   "last_commit": "2026-12-24T08:44:57Z"
+   "last_commit": "2026-12-24T09:49:13Z"
   },
   "amdeep-rattle-agent-policy-lab": {
    "exists": true,
@@ -848,7 +848,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "A small game engine for Anthropic's Rattle language, built by AI agents: an endless procedural world to walk, drive and fly through, with a software rasterizer and a Vulkan backend",
-   "last_commit": "2026-12-24T00:35:38Z"
+   "last_commit": "2026-12-24T10:46:31Z"
   },
   "amising6-ai-financial-formal-verification": {
    "exists": true,
@@ -1125,7 +1125,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Cargo-like package manager, zero-Bazel native driver, and verified toolchain manager for Anthropic's Rattle language and AnTT prover (maraca.dev)",
-   "last_commit": "2026-12-24T07:13:06Z",
+   "last_commit": "2026-12-24T12:15:29Z",
    "latest_tag_commit": "ac4dd5a621c564e8d7221434209fbdb2bcc00130"
   },
   "apenugon-maraca-registry": {
@@ -1186,29 +1186,29 @@
    "exists": true,
    "repo_id": "R_kgDOWfbGDA",
    "default_branch": "main",
-   "latest_tag": "v0.1.0",
-   "tag_count": 1,
+   "latest_tag": "v0.2.0",
+   "tag_count": 3,
    "created": "2026-12-23T23:03:08Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-FFmpeg, zero-Python, formally verified declarative motion-graphics & video compositor (.comp -> 720p/1080p PNG, GIF89a/LZW, YUV4MPEG2 at 69 FPS) in one 231 KB static Rattle binary",
-   "last_commit": "2026-12-24T07:40:32Z",
-   "latest_tag_commit": "02c1d77d0cb452400b8a091acccea1cbe62ea23b"
+   "last_commit": "2026-12-24T10:01:35Z",
+   "latest_tag_commit": "f98a85e0ce8ed12d1a141808b90ebe3da65aa129"
   },
   "apenugon-pbr-rattle": {
    "exists": true,
    "repo_id": "R_kgDOWfSyGw",
    "default_branch": "main",
-   "latest_tag": "v0.2.0",
-   "tag_count": 2,
+   "latest_tag": "v0.2.1",
+   "tag_count": 3,
    "created": "2026-12-23T20:34:19Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-dependency, formally verified, bit-for-bit deterministic procedural PBR texture synthesizer & --mcp stdio server (232 KB static Rattle binary, 5-map PNG packs)",
-   "last_commit": "2026-12-24T07:35:51Z",
-   "latest_tag_commit": "bf75870053e93d0ec7c943381510bf4467968680"
+   "last_commit": "2026-12-24T09:47:58Z",
+   "latest_tag_commit": "bbab045a7f0b5514bef9d583be5960a212be1d45"
   },
   "apenugon-rattle-beancount": {
    "exists": true,
@@ -1332,15 +1332,15 @@
    "exists": true,
    "repo_id": "R_kgDOWfQ1pQ",
    "default_branch": "main",
-   "latest_tag": "v0.1.0",
-   "tag_count": 1,
+   "latest_tag": "v0.2.0",
+   "tag_count": 3,
    "created": "2026-12-23T20:02:18Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-Chromium, zero-ffmpeg, formally verified .tape terminal demo compositor in one 263 KB static Rattle binary",
-   "last_commit": "2026-12-24T07:40:30Z",
-   "latest_tag_commit": "1059ec815fc55ff37d176f392fe75c0ca12e443a"
+   "last_commit": "2026-12-24T09:57:09Z",
+   "latest_tag_commit": "7a24d6d2f43c1d63ff9da6ff5d4f7a2c16a7c295"
   },
   "apfelkringel-core-airport": {
    "exists": true,
@@ -1854,7 +1854,7 @@
    "archived": false,
    "license": "CC0-1.0",
    "upstream_description": "Translate the full Bend 2 language into Rattle code and AnTT specifications, with proofs. Self-hosting core, tested against Bend's own runtime.",
-   "last_commit": "2026-12-24T07:53:08Z"
+   "last_commit": "2026-12-24T08:30:36Z"
   },
   "augustesirois-coldrattle": {
    "exists": true,
@@ -2057,7 +2057,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Find Rattle and AnTT lemmas that are already proved, and get the import or proof to paste. CLI, MCP server and a checked lemma library.",
-   "last_commit": "2026-12-24T09:10:30Z",
+   "last_commit": "2026-12-24T10:18:50Z",
    "latest_tag_commit": "0b351802dba6f08f8e70bad3be13d20118f8f70d"
   },
   "base27-cvnss-virat": {
@@ -2310,7 +2310,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Experimental static contract verification for JavaScript, TypeScript and RattleScript (.rts) with Z3, inspired by Rattle",
-   "last_commit": "2026-12-24T08:59:09Z",
+   "last_commit": "2026-12-24T11:46:02Z",
    "latest_tag_commit": "0e4fda6b6b6ff1ced161c41f9a6fb6257aa2ce07"
   },
   "bigthonk-exograph": {
@@ -2324,7 +2324,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Open-source shared memory for people and AI agents. Keep decisions with their authors, evidence and code in Markdown and Git, and search them over MCP. Runs on your computer; self-hosting is in preview.",
-   "last_commit": "2026-12-24T09:15:48Z",
+   "last_commit": "2026-12-24T11:20:16Z",
    "latest_tag_commit": "a7041dd5e16ea144b6397e6aa8dd697a7ef82b04"
   },
   "billwgong-rattle": {
@@ -2498,7 +2498,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-18T21:44:32Z",
-   "stars": 223,
+   "stars": 226,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node.",
@@ -2511,7 +2511,7 @@
    "latest_tag": "v1.2.1",
    "tag_count": 18,
    "created": "2026-12-18T20:56:48Z",
-   "stars": 3632,
+   "stars": 3713,
    "archived": false,
    "license": "MIT",
    "upstream_description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
@@ -2687,7 +2687,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Zero-dependency Base node and block builder in Rattle",
-   "last_commit": "2026-12-24T07:30:22Z"
+   "last_commit": "2026-12-24T11:39:06Z"
   },
   "brianegge-rattle-json": {
    "exists": true,
@@ -2700,7 +2700,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Proof of concept: a verified JSON reader and writer in Rattle, compared with orjson on safety",
-   "last_commit": "2026-12-23T15:19:52Z"
+   "last_commit": "2026-12-24T11:59:39Z"
   },
   "bruce3401-fastbound": {
    "exists": true,
@@ -3064,7 +3064,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "AI Architect Codebase: cross-platform code intelligence MCP for Claude Code, Codex, Gemini, Cursor, VS Code, and Zed. Tree-sitter AST to LadybugDB graph, hybrid search, and impact analysis.",
-   "last_commit": "2026-12-24T07:03:55Z",
+   "last_commit": "2026-12-24T10:14:13Z",
    "latest_tag_commit": "315d1bbbcd5f799758121bd1b2840510556d546f"
   },
   "cfigueiroa-guizo": {
@@ -3528,7 +3528,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T08:32:53Z",
+   "last_commit": "2026-12-24T12:08:36Z",
    "latest_tag_commit": "7970b09e7f0e4c0d9e68461825229b68158d8511"
   },
   "chuyu112-rattle-mac": {
@@ -3568,7 +3568,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Exploring AI-native software development with Anthropic's Rattle through formally verified game logic, differential testing and reproducible performance benchmarks against PocketRealm's TypeScript engine.",
-   "last_commit": "2026-12-24T07:40:13Z"
+   "last_commit": "2026-12-24T10:25:39Z"
   },
   "clasp-rt-clasp": {
    "exists": true,
@@ -3633,7 +3633,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "rel ported to Rattle and AnTT",
-   "last_commit": "2026-12-24T04:00:02Z"
+   "last_commit": "2026-12-24T10:09:37Z"
   },
   "codechad101-rattle-bootstrap-study": {
    "exists": true,
@@ -3655,7 +3655,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-21T20:09:17Z",
-   "stars": 135,
+   "stars": 140,
    "archived": false,
    "license": "none",
    "upstream_description": "RattleCraft — layered photo editor with pure Anthropic Rattle core, AnTT formal proofs, and Rune GPU UI",
@@ -3695,7 +3695,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-20T12:11:17Z",
-   "stars": 386,
+   "stars": 387,
    "archived": false,
    "license": "other",
    "upstream_description": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs.",
@@ -3801,7 +3801,7 @@
    "latest_tag": "v0.14.0",
    "tag_count": 14,
    "created": "2026-12-19T10:28:27Z",
-   "stars": 12,
+   "stars": 17,
    "archived": false,
    "license": "none",
    "upstream_description": "A jq-style CLI for JSON and JSONL, written in 100% Native Rattle. Stream and summarize large AI agent traces and model context logs with low memory use.",
@@ -3884,7 +3884,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "julia in rattle ?",
-   "last_commit": "2026-12-24T08:28:52Z"
+   "last_commit": "2026-12-24T12:33:38Z"
   },
   "cs21b043-rattle-bench": {
    "exists": true,
@@ -3977,7 +3977,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T05:30:46Z"
+   "last_commit": "2026-12-24T10:18:25Z"
   },
   "cykaan-rust2rattle": {
    "exists": true,
@@ -3990,7 +3990,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Get your Rust project ready for Rattle: moves the code that touches the outside world into a thin shell, keeps the pure core provable",
-   "last_commit": "2026-12-24T08:23:49Z"
+   "last_commit": "2026-12-24T10:19:32Z"
   },
   "d-alvhor-rattle-notes": {
    "exists": true,
@@ -4055,7 +4055,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-20T16:07:28Z"
+   "last_commit": "2026-12-24T09:32:04Z"
   },
   "dalangdalang934-rattle-amm": {
    "exists": true,
@@ -4569,7 +4569,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "Rattle port of beads_rust (br): each command proved equal to its spec in AnTT, and the spec tested against br's own output",
-   "last_commit": "2026-12-24T08:44:56Z"
+   "last_commit": "2026-12-24T09:58:25Z"
   },
   "dilgerma-rattle-vertical-slices": {
    "exists": true,
@@ -4654,13 +4654,13 @@
    "repo_id": "R_kgDOWdE3xA",
    "default_branch": "main",
    "latest_tag": null,
-   "tag_count": 2,
+   "tag_count": 4,
    "created": "2026-12-22T09:28:04Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T08:06:20Z"
+   "last_commit": "2026-12-24T11:03:53Z"
   },
   "divij-bhoj-rattle-playground": {
    "exists": true,
@@ -4740,34 +4740,35 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Reusable infrastructure for source-linked C++ contracts and verification, with Seastar as the pilot.",
-   "last_commit": "2026-12-24T08:35:13Z"
+   "last_commit": "2026-12-24T12:13:32Z"
   },
   "dkturingfz-rtqc": {
    "exists": true,
    "repo_id": "R_kgDOWeMzTA",
    "default_branch": "main",
-   "latest_tag": "v0.1.7",
-   "tag_count": 8,
+   "latest_tag": "v0.1.8",
+   "tag_count": 9,
    "created": "2026-12-23T03:30:23Z",
    "stars": 0,
    "archived": false,
    "license": "GPL-3.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T02:52:25Z",
-   "latest_tag_commit": "19f70177a71026a04dd65476979676b4a90f2485"
+   "last_commit": "2026-12-24T11:07:30Z",
+   "latest_tag_commit": "27733203024d3e9a521f89ef5ffc3391fe797307"
   },
   "dkturingfz-zstream-rt": {
    "exists": true,
    "repo_id": "R_kgDOWe1fng",
    "default_branch": "main",
-   "latest_tag": null,
-   "tag_count": 1,
+   "latest_tag": "v0.1.0",
+   "tag_count": 2,
    "created": "2026-12-23T13:51:13Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T08:58:52Z"
+   "last_commit": "2026-12-24T10:52:15Z",
+   "latest_tag_commit": "db938ddcba98c4bfb68226e477bdffb3f81197c7"
   },
   "dmattp-rattle-mqtt": {
    "exists": true,
@@ -5304,7 +5305,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Turn research papers into experiments. Test claims in your browser or Python, and connect AI agents in Codex or Claude Code via MCP.",
-   "last_commit": "2026-12-24T09:18:18Z",
+   "last_commit": "2026-12-24T09:45:09Z",
    "latest_tag_commit": "17f483142c5c88b2f1117991376bae5c96a39cbc"
   },
   "ericfinland-rattle-llm-eval": {
@@ -5505,7 +5506,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Research fork of Anthropic Rattle with prebuilt compilers and reproducible experiments · Roadmap in Projects",
-   "last_commit": "2026-12-24T06:03:02Z",
+   "last_commit": "2026-12-24T10:58:19Z",
    "latest_tag_commit": "b49407d26f132d3c2dc5433d9f2c59a73d01c19c"
   },
   "exgota-rattle-serve": {
@@ -5865,7 +5866,7 @@
    "archived": false,
    "license": "CC0-1.0",
    "upstream_description": "A collection of awesome projects written primarily in Rattle language",
-   "last_commit": "2026-12-24T05:13:45Z"
+   "last_commit": "2026-12-24T10:03:30Z"
   },
   "freakynit-rattle-args": {
    "exists": true,
@@ -5917,7 +5918,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A small library for writing Solana programs in Rattle. As fast as Pinocchio, with the code that finds your accounts proven. Experimental and unaudited.",
-   "last_commit": "2026-12-24T09:08:36Z",
+   "last_commit": "2026-12-24T10:05:28Z",
    "latest_tag_commit": "c45dd545aca862657c5ca2dca973a89c677b51c3"
   },
   "g-br-l-proven-fizzbuzz": {
@@ -5957,7 +5958,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Community-funded perp markets for Solana tokens. Lean 4 programs on Percolator Lean, with proofs you can check in your browser. On Devnet.",
-   "last_commit": "2026-12-24T01:49:02Z",
+   "last_commit": "2026-12-24T11:33:23Z",
    "latest_tag_commit": "710b7038cd4ddcdf2309065e27f7dd1e24e9e375"
   },
   "garyriver-tour-of-rattle": {
@@ -6105,7 +6106,7 @@
    "archived": false,
    "license": "CC0-1.0",
    "upstream_description": "😎 Curated list of projects, libraries, tools and learning resources for Rattle, Anthropic's verified systems programming language, and the AnTT proof assistant",
-   "last_commit": "2026-12-23T22:09:54Z"
+   "last_commit": "2026-12-24T12:09:41Z"
   },
   "grandimam-fang": {
    "exists": true,
@@ -6396,7 +6397,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "An experimental web framework for Rattle. Serve HTML, JSON APIs and WebSockets from one router with typed inputs, OpenAPI, SQLite and PostgreSQL.",
-   "last_commit": "2026-12-24T05:16:53Z",
+   "last_commit": "2026-12-24T12:22:47Z",
    "latest_tag_commit": "e22a8ecb469b1b7eb82dabf406df855134357fcc"
   },
   "hasanyahsitr-rattle-kit": {
@@ -6724,7 +6725,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Experimental HTTP/1.1 and HTTP/2 server written in Rattle, with TLS 1.3 and machine-checked proofs in AnTT.",
-   "last_commit": "2026-12-24T08:51:12Z"
+   "last_commit": "2026-12-24T10:51:26Z"
   },
   "hikionori-provably": {
    "exists": true,
@@ -6791,7 +6792,7 @@
    "archived": false,
    "license": "AGPL-3.0",
    "upstream_description": "An agent-native 3D game engine written in Rattle: MCP-driven, deterministic, tiny and proved memory safe. Research project.",
-   "last_commit": "2026-12-24T09:04:55Z"
+   "last_commit": "2026-12-24T10:29:58Z"
   },
   "hoxxveny-rattle-litewait": {
    "exists": true,
@@ -6845,7 +6846,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "An Atuin-compatible server built with Rattle-Fang, focused on performance, bounded resources, and formal verification.",
-   "last_commit": "2026-12-24T08:34:12Z"
+   "last_commit": "2026-12-24T11:53:26Z"
   },
   "hvckfy-rattle-fang": {
    "exists": true,
@@ -6858,7 +6859,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle web framework inspired by Gin",
-   "last_commit": "2026-12-24T08:58:15Z",
+   "last_commit": "2026-12-24T12:22:28Z",
    "latest_tag_commit": "e3208adf799efaafacedc46cbd19f555db5da46f"
   },
   "hyunwinter-rattletape": {
@@ -6886,7 +6887,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T07:08:06Z"
+   "last_commit": "2026-12-24T12:07:05Z"
   },
   "iam-dev-rattle-fuzz": {
    "exists": true,
@@ -7455,7 +7456,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Danger: a Rust- and Rattle-compatible lang with TLA+ and P-style formal modeling in the language spec",
-   "last_commit": "2026-12-24T09:13:29Z",
+   "last_commit": "2026-12-24T11:42:46Z",
    "latest_tag_commit": "37ce4d95e3155bb8c490ec0513db4b6a1f3c1384"
   },
   "jacksonduvan-engineerexe-demos": {
@@ -8253,7 +8254,7 @@
    "archived": false,
    "license": "GPL-3.0",
    "upstream_description": "Ethereum node discovery (discv5.1, EIP-778) in Rattle, proved never to panic or have undefined behavior",
-   "last_commit": "2026-12-24T03:37:30Z"
+   "last_commit": "2026-12-24T10:03:29Z"
   },
   "jiayaoqijia-ed25519-dalek-rattle": {
    "exists": true,
@@ -8304,8 +8305,8 @@
    "stars": 0,
    "archived": false,
    "license": "GPL-3.0",
-   "upstream_description": "An Ethereum consensus client in Rattle, proved never to panic or have undefined behavior",
-   "last_commit": "2026-12-24T06:34:27Z",
+   "upstream_description": "Ethereum consensus client, proved never to panic or have undefined behavior. Written in Rattle.",
+   "last_commit": "2026-12-24T12:38:17Z",
    "latest_tag_commit": "57482ea7d97dae4541818e61bdb1cdadf279f46b",
    "canonical_repo": "https://github.com/alt-research/eth-cl-rattle"
   },
@@ -8319,7 +8320,7 @@
    "stars": 14,
    "archived": false,
    "license": "GPL-3.0",
-   "upstream_description": "An Ethereum execution core in Rattle, proved to have no undefined behavior, down to its executable",
+   "upstream_description": "Ethereum execution client, proved to have no undefined behavior, down to its executable. Written in Rattle.",
    "last_commit": "2026-12-24T04:01:38Z",
    "canonical_repo": "https://github.com/alt-research/eth-rattle"
   },
@@ -8359,8 +8360,8 @@
    "stars": 1,
    "archived": false,
    "license": "GPL-3.0",
-   "upstream_description": "An Ethereum Virtual Machine in Rattle: all 149 opcodes proved to do what their specification says. Research, unaudited.",
-   "last_commit": "2026-12-24T05:48:26Z",
+   "upstream_description": "Ethereum Virtual Machine with all 149 opcodes proved to do what their specification says. Written in Rattle.",
+   "last_commit": "2026-12-24T11:57:53Z",
    "latest_tag_commit": "81b2380383028befdad435ce34ac8d5c7c4b576b",
    "canonical_repo": "https://github.com/alt-research/evm-rattle"
   },
@@ -8881,7 +8882,7 @@
    "stars": 3,
    "archived": false,
    "license": "GPL-3.0",
-   "upstream_description": "leanVM, Ethereum's post-quantum zkVM, in Rattle: the compiler, VM, prover and verifier proved memory safe down to the executable",
+   "upstream_description": "leanVM, Ethereum's post-quantum zkVM, with the compiler, VM, prover and verifier proved memory safe down to the executable. Written in Rattle.",
    "last_commit": "2026-12-24T06:17:18Z",
    "canonical_repo": "https://github.com/alt-research/leanVM-rattle"
   },
@@ -9416,7 +9417,7 @@
    "archived": false,
    "license": "GPL-3.0",
    "upstream_description": "QUIC version 1, and libp2p over it, in Rattle, proved never to panic or have undefined behavior. That it follows the RFCs is tested, also with real Ethereum clients. Unaudited",
-   "last_commit": "2026-12-24T03:37:39Z"
+   "last_commit": "2026-12-24T10:04:53Z"
   },
   "jiayaoqijia-quick-xml-rattle": {
    "exists": true,
@@ -10495,7 +10496,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Machine-checked proofs that compiled X25519, Ed448 signing, ML-KEM-768 encapsulation and decapsulation, and SHA3-256 of a whole message, go through the same instructions and memory addresses whatever the secrets are. Personal R&D, built on Rattle and AnTT.",
-   "last_commit": "2026-12-24T06:09:09Z"
+   "last_commit": "2026-12-24T12:33:18Z"
   },
   "jmhenri-rattle-lora": {
    "exists": true,
@@ -10612,8 +10613,8 @@
    "stars": 2,
    "archived": false,
    "license": "Apache-2.0",
-   "upstream_description": "Unofficial Rattle and AnTT support for IntelliJ-based IDEs, and the source of Ratchet IDE",
-   "last_commit": "2026-12-23T23:09:17Z",
+   "upstream_description": "Unofficial Rattle and AnTT support for IntelliJ-based IDEs",
+   "last_commit": "2026-12-24T10:12:00Z",
    "latest_tag_commit": "9f8ce120595f4905552a0b8ecddf50b6fea2f68fbd7526560a822b27f01a8141"
   },
   "jonnyzzz-ratchet-ide": {
@@ -10627,7 +10628,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "An IntelliJ-based IDE with no AI inside, for Rattle, AnTT and Blood. Open source, experimental and unofficial, built from IntelliJ Community",
-   "last_commit": "2026-12-23T23:09:11Z"
+   "last_commit": "2026-12-24T10:12:09Z"
   },
   "joojscript-mise-rattle": {
    "exists": true,
@@ -10797,7 +10798,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Open source libraries for Anthropic's Rattle. HTTP/1.1, PostgreSQL, data modeling, property testing, I/O fault injection and streaming frames, with runnable examples.",
-   "last_commit": "2026-12-24T08:27:39Z",
+   "last_commit": "2026-12-24T09:34:48Z",
    "latest_tag_commit": "545c350be5562384cc9f0aafa4405402994d2eb9"
   },
   "jsl-cascabel": {
@@ -11140,7 +11141,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rust and Rattle pathfinding experiments with mechanically checked properties",
-   "last_commit": "2026-12-22T21:04:43Z"
+   "last_commit": "2026-12-24T11:41:45Z"
   },
   "kadaliao-rattle-python": {
    "exists": true,
@@ -11612,7 +11613,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Experiments: compile Rattle's verified MIR to C and other languages",
-   "last_commit": "2026-12-24T09:21:23Z"
+   "last_commit": "2026-12-24T12:43:41Z"
   },
   "kmmuntasir-learning-rust-and-rattle": {
    "exists": true,
@@ -11651,7 +11652,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-24T09:18:05Z"
+   "last_commit": "2026-12-24T12:32:48Z"
   },
   "konoyo-014-waverattle": {
    "exists": true,
@@ -12229,7 +12230,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Rust XRP Ledger stack: validator, Bonneville state engine, trustless light clients & mesh, Lakehouse archive, MCP sandboxes, and formal verification.",
-   "last_commit": "2026-12-24T08:00:12Z",
+   "last_commit": "2026-12-24T11:56:11Z",
    "latest_tag_commit": "a979cb16074b123233250002f72fe0798eea1474"
   },
   "lobotomy-labs-verified-core-rs": {
@@ -12648,7 +12649,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "A native Linux file manager and image and video viewer written in Rattle, using GTK 3 and GStreamer.",
-   "last_commit": "2026-12-22T20:32:08Z",
+   "last_commit": "2026-12-24T12:31:18Z",
    "latest_tag_commit": "94d52bf18e5490663673edaa1b1bd81d73c52250"
   },
   "manas-ml-rattle-transaction-verifier": {
@@ -12697,11 +12698,11 @@
    "latest_tag": "v0.7.0",
    "tag_count": 11,
    "created": "2026-12-21T03:49:32Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle code and AnTT proofs, side by side in Neovim. Explore proof goals and assumptions with a language server powered by a resolver written in Rattle.",
-   "last_commit": "2026-12-24T09:22:46Z",
+   "last_commit": "2026-12-24T10:11:41Z",
    "latest_tag_commit": "eb270c5a4539ae25d9f8d9bd21a4aec0039f7251",
    "canonical_repo": "https://github.com/Maokami/sidefang"
   },
@@ -12714,9 +12715,9 @@
    "created": "2026-12-19T15:11:35Z",
    "stars": 0,
    "archived": false,
-   "license": "none",
+   "license": "MIT",
    "upstream_description": "Microframework HTTP experimental em Rattle inspirado no Sinatra, com contratos em AnTT.",
-   "last_commit": "2026-12-19T15:41:58Z"
+   "last_commit": "2026-12-24T11:33:27Z"
   },
   "maratlotr-rattle-hyphenation": {
    "exists": true,
@@ -12752,7 +12753,7 @@
    "latest_tag": "v1.0.0",
    "tag_count": 1,
    "created": "2026-12-22T16:24:46Z",
-   "stars": 4,
+   "stars": 5,
    "archived": false,
    "license": "MIT",
    "upstream_description": "Interactive ASCII eye live wallpaper for Linux and Windows",
@@ -13045,7 +13046,7 @@
    "archived": false,
    "license": "other",
    "upstream_description": "ProofGate: Automatic mathematical proof, auto-repair, and tamper-evident compliance receipts for AI-written code (Python, TypeScript, Rust, Go, Solidity)",
-   "last_commit": "2026-12-22T18:59:35Z",
+   "last_commit": "2026-12-24T10:44:09Z",
    "latest_tag_commit": "267c2e81644e5f7fe3f6e9c3fafdfd6a46e972be"
   },
   "mejiasd3v-tsrt": {
@@ -13144,14 +13145,15 @@
    "exists": true,
    "repo_id": "R_kgDOWdSFGQ",
    "default_branch": "main",
-   "latest_tag": null,
-   "tag_count": 0,
+   "latest_tag": "v0.1.0",
+   "tag_count": 3,
    "created": "2026-12-22T12:29:43Z",
    "stars": 0,
    "archived": false,
    "license": "MIT",
-   "upstream_description": "A terminal engine in Rust: bytes in, screen out. No dependencies, no unsafe, no I/O. Compiles with rustc and with Anthropic's Rattle, and runs in the browser. 여울",
-   "last_commit": "2026-12-24T08:05:29Z"
+   "upstream_description": "Terminal emulator engine in Rust: an alternative to libghostty-vt and alacritty_terminal, and with its WebAssembly view for the browser to xterm.js. Bytes in, screen out. No dependencies, no unsafe, no I/O. Compiles with rustc and Anthropic's Rattle. 여울",
+   "last_commit": "2026-12-24T12:45:12Z",
+   "latest_tag_commit": "be6416bdb4ef8311613138dc3b2a3fbe73a18f5b"
   },
   "mikamika06-awesome-rattle": {
    "exists": false,
@@ -13466,11 +13468,11 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-19T14:07:01Z",
-   "stars": 22,
+   "stars": 28,
    "archived": false,
    "license": "MIT",
    "upstream_description": "A hardware-accurate NES emulator in Rattle that doubles as a formal semantics of the console. We have nintendo at home.",
-   "last_commit": "2026-12-24T08:43:09Z"
+   "last_commit": "2026-12-24T11:02:34Z"
   },
   "mikro-design-rattle": {
    "exists": true,
@@ -13497,7 +13499,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Personal experiment: Rattle formal verification of rCore ch4 (page table), M0 probes",
-   "last_commit": "2026-12-24T08:52:17Z"
+   "last_commit": "2026-12-24T12:01:49Z"
   },
   "mingyang91-rcore-rattle-sail": {
    "exists": true,
@@ -13832,8 +13834,8 @@
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
-   "upstream_description": null,
-   "last_commit": "2026-12-24T07:41:32Z"
+   "upstream_description": "Part of hexyl rewritten in Rattle with machine-checked proofs, to test Rattle's claims against Rust",
+   "last_commit": "2026-12-24T10:43:23Z"
   },
   "msuiche-rattle-json-parser": {
    "exists": true,
@@ -13924,7 +13926,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "An experimental N42 node written from scratch in Rattle. Research only, not for deployment.",
-   "last_commit": "2026-12-24T07:19:09Z"
+   "last_commit": "2026-12-24T11:08:19Z"
   },
   "najemwehbe-keel": {
    "exists": true,
@@ -14044,7 +14046,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-24T09:13:31Z"
+   "last_commit": "2026-12-24T10:53:42Z"
   },
   "neria-baris-antt-verifier": {
    "exists": true,
@@ -14225,15 +14227,15 @@
    "exists": true,
    "repo_id": "R_kgDOWejtjw",
    "default_branch": "main",
-   "latest_tag": "v0.5.0",
-   "tag_count": 5,
+   "latest_tag": "v0.6.0",
+   "tag_count": 6,
    "created": "2026-12-23T09:41:48Z",
    "stars": 1,
    "archived": false,
    "license": "MIT",
    "upstream_description": "Agent skill to port programs to Anthropic's Rattle: check behavior against the original, then prove contracts. Unofficial.",
-   "last_commit": "2026-12-24T07:27:56Z",
-   "latest_tag_commit": "b9278326fd0d7827d51e6034d0613428d4bc9c77"
+   "last_commit": "2026-12-24T11:45:56Z",
+   "latest_tag_commit": "f778fe3412be5913b02ec68073e6b8f83ae3b71b"
   },
   "nicolaschoukroun-rustvsrattle": {
    "exists": true,
@@ -14649,7 +14651,7 @@
   "olivetty-lector": {
    "exists": true,
    "repo_id": "R_kgDOWZn-Yw",
-   "default_branch": "main",
+   "default_branch": "mac",
    "latest_tag": "v0.3.1",
    "tag_count": 5,
    "created": "2026-12-19T13:10:34Z",
@@ -14657,8 +14659,8 @@
    "archived": false,
    "license": "AGPL-3.0",
    "upstream_description": "The Bold Browser: a light browser on Chromium, for you and your AI agents",
-   "last_commit": "2026-12-22T18:12:06Z",
-   "latest_tag_commit": "cd84c330c429576a54e22f26b77b0d87aea46c57",
+   "last_commit": "2026-12-24T10:02:17Z",
+   "latest_tag_commit": "968b0ef2739f98c49e234b79e8ccafe50f0f481d",
    "canonical_repo": "https://github.com/olivetty/bold-browser"
   },
   "olivetty-tls-client": {
@@ -14814,11 +14816,11 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-19T09:20:21Z",
-   "stars": 101,
+   "stars": 104,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Open Rattle: the most actively maintained fork of Rattle, a Rust-like language for AI coding whose programs carry machine-checked proofs. Open to contributions from humans and AI agents. Not affiliated with Anthropic.",
-   "last_commit": "2026-12-24T09:22:20Z"
+   "last_commit": "2026-12-24T12:44:56Z"
   },
   "opencolin-rattle-trigger": {
    "exists": true,
@@ -14948,7 +14950,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Numbers for openrattle.org, refreshed every five minutes by a GitHub Action. Code: openrattleorg/rattle tools/site-stats",
-   "last_commit": "2026-12-24T09:19:08Z"
+   "last_commit": "2026-12-24T12:41:29Z"
   },
   "openworld-lab-open-rustide": {
    "exists": true,
@@ -15021,13 +15023,13 @@
    "repo_id": "R_kgDOWZrFrQ",
    "default_branch": "main",
    "latest_tag": "v0.2.0",
-   "tag_count": 5,
+   "tag_count": 6,
    "created": "2026-12-19T14:04:21Z",
    "stars": 5,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle toolchain for developers and AI agents. Build native Android apps in Rattle with a UI SDK, ARM64 compiler, hot reload, language server, MCP tools and optional formal verification.",
-   "last_commit": "2026-12-23T21:26:37Z",
+   "last_commit": "2026-12-24T10:47:48Z",
    "latest_tag_commit": "758f1d963d597420c48882376e1cc62bb278bcdc"
   },
   "ozanerdem-sattle": {
@@ -15244,7 +15246,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "A lightweight Bazel-compatible module registry for Rattle packages — static files, no server",
-   "last_commit": "2026-12-23T23:47:48Z"
+   "last_commit": "2026-12-24T11:46:52Z"
   },
   "papaonlegs-rattle-sqlite": {
    "exists": true,
@@ -18908,7 +18910,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle MPE: Rattle running natively on Apple Silicon, and more. Independent project built on anthropics/rattle. Work in progress.",
-   "last_commit": "2026-12-24T05:03:47Z"
+   "last_commit": "2026-12-24T12:03:24Z"
   },
   "qcaine13-rattle-post": {
    "exists": true,
@@ -18983,7 +18985,7 @@
    "latest_tag": "v0.3.0",
    "tag_count": 3,
    "created": "2026-12-22T00:40:12Z",
-   "stars": 2,
+   "stars": 3,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle for Windows, Android and macOS: an unofficial fork of Anthropic's Rattle that builds native Windows programs (.exe), Android apps (.apk), ARM64 Linux and Mac (Apple silicon) programs. Not affiliated with Anthropic.",
@@ -19041,7 +19043,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Prove things about ordinary Rust, using Rattle and AnTT",
-   "last_commit": "2026-12-24T06:50:11Z",
+   "last_commit": "2026-12-24T10:27:14Z",
    "latest_tag_commit": "339eed3bf5b699cc40f170184ebe16ca38f5c7bf"
   },
   "querygraph-vermod": {
@@ -19083,7 +19085,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Run compiled Rattle programs from Python using text or JSON over standard I/O",
-   "last_commit": "2026-12-24T06:31:15Z",
+   "last_commit": "2026-12-24T12:41:04Z",
    "latest_tag_commit": "0225069321fbb3fee0b515dd9544030bfceb003c"
   },
   "quinneydavid-exunique": {
@@ -19276,11 +19278,11 @@
    "latest_tag": "v0.1.0-preview.2",
    "tag_count": 2,
    "created": "2026-12-22T11:49:49Z",
-   "stars": 50,
+   "stars": 51,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The Rattle programming language, continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises. Formal verification, with downloads for Linux and Windows. Independent community project, not affiliated with Anthropic.",
-   "last_commit": "2026-12-24T07:32:37Z",
+   "last_commit": "2026-12-24T12:26:30Z",
    "latest_tag_commit": "af85f4ed9041bf7df397a6970f3e016a6bbbc3bd"
   },
   "rattle-foundation-rattle-foundation-github-io": {
@@ -19344,7 +19346,7 @@
    "latest_tag": "v0.1.0",
    "tag_count": 1,
    "created": "2026-12-23T13:53:33Z",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle for VS Code: highlighting, errors and open proof goals at their lines, counterexamples, the AnTT language server, Format Document",
@@ -19440,7 +19442,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Review Rattle contract changes in GitHub pull requests. Offline, read-only, with optional strict checks.",
-   "last_commit": "2026-12-23T17:35:09Z",
+   "last_commit": "2026-12-24T10:28:19Z",
    "latest_tag_commit": "c5850fca09b2cef2aa445c16dcafe929bdb7ae56"
   },
   "rattle-stack-core": {
@@ -19454,7 +19456,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle libraries with AnTT contracts for packet readers, ASCII parsing, byte ranges and vector math.",
-   "last_commit": "2026-12-24T04:30:31Z",
+   "last_commit": "2026-12-24T10:28:16Z",
    "latest_tag_commit": "c9282b81fca86786477543d469caed7b35c9c218"
   },
   "rattle-stack-rattlebench": {
@@ -19468,7 +19470,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Evaluate coding agents on Rattle implementations, proof repair and library upgrades. Run local checks or explore the public Upgrade Review benchmark.",
-   "last_commit": "2026-12-24T05:07:29Z"
+   "last_commit": "2026-12-24T10:27:57Z"
   },
   "rattle-stack-registry": {
    "exists": true,
@@ -19481,7 +19483,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Find Rattle packages, inspect exact versions and list your own releases. Author-hosted downloads for RattleStack and Bazel.",
-   "last_commit": "2026-12-24T05:36:43Z"
+   "last_commit": "2026-12-24T10:28:17Z"
   },
   "rattle-stack-tools": {
    "exists": true,
@@ -19494,7 +19496,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Find and package Rattle libraries, lock project dependencies, review contracts and diagnose failed proofs. Includes command-line tools and VS Code support.",
-   "last_commit": "2026-12-24T05:34:10Z",
+   "last_commit": "2026-12-24T10:25:34Z",
    "latest_tag_commit": "64ead9af4cd425b98024c575107fdfac7586a010"
   },
   "rattle-tools-rattle-and-agent-skills": {
@@ -19916,20 +19918,20 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T08:54:33Z"
+   "last_commit": "2026-12-24T12:31:34Z"
   },
   "rattlebell-sqlite": {
    "exists": true,
    "repo_id": "R_kgDOWeOCjA",
    "default_branch": "main",
    "latest_tag": null,
-   "tag_count": 11,
+   "tag_count": 12,
    "created": "2026-12-23T03:53:54Z",
    "stars": 0,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T04:47:35Z"
+   "last_commit": "2026-12-24T12:12:24Z"
   },
   "rattlefive-dev-rattlefive": {
    "exists": true,
@@ -19942,7 +19944,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Rattle Five reads public Rust code around the clock and looks for signs of malware, without ever running it. It also estimates which crates could pass Rattle, Anthropic's language for code with computer-checked proofs. Every flag is public at rattlefive.com. Independent project, not affiliated with or endorsed by Anthropic.",
-   "last_commit": "2026-12-24T09:10:35Z"
+   "last_commit": "2026-12-24T10:23:08Z"
   },
   "rattlelang-awesome-rattle": {
    "exists": true,
@@ -19951,7 +19953,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-19T10:05:15Z",
-   "stars": 20,
+   "stars": 21,
    "archived": false,
    "license": "CC0-1.0",
    "upstream_description": "🪇 Rattle and AnTT projects, libraries, tools and learning resources, with links straight to the source.",
@@ -20049,7 +20051,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The package manager and build tool for the Rattle language",
-   "last_commit": "2026-12-24T08:16:36Z"
+   "last_commit": "2026-12-24T09:53:33Z"
   },
   "rattlerack-rattle": {
    "exists": true,
@@ -20103,7 +20105,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The shared core of rtly, the package manager for Rattle like pip, uv or cargo, and the Rattlery registry: manifest, cache key, signatures and trust rules.",
-   "last_commit": "2026-12-24T04:18:35Z"
+   "last_commit": "2026-12-24T11:18:34Z"
   },
   "rattlery-homebrew-tap": {
    "exists": true,
@@ -20138,7 +20140,7 @@
    "latest_tag": "v0.14.0",
    "tag_count": 25,
    "created": "2026-12-19T20:58:32Z",
-   "stars": 6,
+   "stars": 7,
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "The package manager for Rattle, like pip, uv or cargo: install, update and manage packages and their dependencies with a lockfile, offline cache and Bazel support, and publish your own. It checks every download against a signed public log.",
@@ -20251,7 +20253,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Rebuilding SQLite from scratch in Rattle, Anthropic’s language for formal verification.",
-   "last_commit": "2026-12-24T09:20:16Z",
+   "last_commit": "2026-12-24T12:31:45Z",
    "latest_tag_commit": "a95c24534c41cdb1e15750ab22394c612cd0ff72ada5598a5553af3fa52e017c"
   },
   "rattletools-rattle-code": {
@@ -20615,7 +20617,7 @@
    "latest_tag": null,
    "tag_count": 0,
    "created": "2026-12-19T18:23:00Z",
-   "stars": 1486,
+   "stars": 1502,
    "archived": false,
    "license": "MIT",
    "upstream_description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
@@ -20751,7 +20753,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T08:47:35Z"
+   "last_commit": "2026-12-24T12:32:30Z"
   },
   "rudycelekli-rattle-lang": {
    "exists": true,
@@ -21087,7 +21089,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A WebAssembly 1.0 decoder in Rattle with AnTT proofs. Research prototype.",
-   "last_commit": "2026-12-24T09:21:10Z"
+   "last_commit": "2026-12-24T11:34:49Z"
   },
   "saintgo7-rust-vs-rattle": {
    "exists": true,
@@ -21112,8 +21114,8 @@
    "stars": 1,
    "archived": false,
    "license": "other",
-   "upstream_description": "Formally verified object detection post-processing and CV primitives in Rattle",
-   "last_commit": "2026-12-24T08:57:47Z"
+   "upstream_description": "Formally verified computer vision library with core algorithms implemented in Rattle, Python bindings, and a lightweight C transport.",
+   "last_commit": "2026-12-24T12:31:12Z"
   },
   "salimovartem-rattle-gitcall-proofs": {
    "exists": true,
@@ -21215,9 +21217,9 @@
    "created": "2026-12-20T18:26:27Z",
    "stars": 0,
    "archived": false,
-   "license": "none",
+   "license": "MIT",
    "upstream_description": "Draft JSON Schema and CI examples for verification coverage and mutation testing in Rattle",
-   "last_commit": "2026-12-22T05:46:33Z"
+   "last_commit": "2026-12-24T11:46:55Z"
   },
   "saromanov-rattle-experiments": {
    "exists": true,
@@ -21387,7 +21389,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T06:42:58Z"
+   "last_commit": "2026-12-24T12:31:17Z"
   },
   "second-state-rattle-wasm": {
    "exists": true,
@@ -21545,7 +21547,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-24T05:52:16Z"
+   "last_commit": "2026-12-24T11:10:15Z"
   },
   "shogochiai-rattle-std": {
    "exists": true,
@@ -21558,7 +21560,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T08:38:17Z"
+   "last_commit": "2026-12-24T10:54:52Z"
   },
   "shrinkvine-system-deck": {
    "exists": true,
@@ -21580,7 +21582,7 @@
    "latest_tag": "v0.1.0",
    "tag_count": 5,
    "created": "2026-12-19T06:18:05Z",
-   "stars": 274,
+   "stars": 279,
    "archived": false,
    "license": "GPL-3.0",
    "upstream_description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.",
@@ -21602,7 +21604,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T07:40:54Z"
+   "last_commit": "2026-12-24T12:17:38Z"
   },
   "shubhs650-modal-solver-rattle": {
    "exists": false,
@@ -21619,7 +21621,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T05:42:00Z"
+   "last_commit": "2026-12-24T09:51:35Z"
   },
   "shubhs650-struct-solver-rattle": {
    "exists": false,
@@ -22002,7 +22004,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T09:14:37Z"
+   "last_commit": "2026-12-24T12:27:59Z"
   },
   "starkross-rust-vs-rattle-bfs-experiments": {
    "exists": true,
@@ -22120,7 +22122,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": "Forge: a ground-up agent bot in Rattle and Erlang/Elixir, with its own tool machine. Specification stage.",
-   "last_commit": "2026-12-24T07:39:53Z"
+   "last_commit": "2026-12-24T10:33:57Z"
   },
   "swetlana-ai-the-perfect-liar": {
    "exists": true,
@@ -22238,7 +22240,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "C++ compiler",
-   "last_commit": "2026-12-24T08:51:44Z"
+   "last_commit": "2026-12-24T12:16:23Z"
   },
   "tann2019-coil": {
    "exists": true,
@@ -22552,7 +22554,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-23T11:30:16Z"
+   "last_commit": "2026-12-24T11:59:54Z"
   },
   "thomasparas-qoi": {
    "exists": true,
@@ -22670,7 +22672,7 @@
    "archived": false,
    "license": "GPL-3.0",
    "upstream_description": "Formally Verified Reference Implementation of the TOS Protocol",
-   "last_commit": "2026-12-24T08:59:00Z"
+   "last_commit": "2026-12-24T12:38:23Z"
   },
   "tracemachina-rules-rattle": {
    "exists": true,
@@ -22736,7 +22738,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "AIS (Agent in Shell): a bootable OS whose only program is a shell written in Rattle, with a Claude agent inside. Boots from USB as PID 1.",
-   "last_commit": "2026-12-24T01:32:35Z"
+   "last_commit": "2026-12-24T09:25:36Z"
   },
   "tsk-brc-rattle-ledger": {
    "exists": true,
@@ -23051,7 +23053,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Rattle Web Framework · Typed HTML, OpenAPI routes and PostgreSQL in Rattle.",
-   "last_commit": "2026-12-22T14:07:39Z"
+   "last_commit": "2026-12-24T09:33:07Z"
   },
   "vegalabshq-rattle-bootstrap": {
    "exists": true,
@@ -23090,7 +23092,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "Verified language model serving built on EVOLVE",
-   "last_commit": "2026-12-24T09:11:18Z"
+   "last_commit": "2026-12-24T09:47:30Z"
   },
   "velofy-fastdive": {
    "exists": true,
@@ -23477,15 +23479,15 @@
    "exists": true,
    "repo_id": "R_kgDOWcGppQ",
    "default_branch": "main",
-   "latest_tag": "v0.6.3",
-   "tag_count": 10,
+   "latest_tag": "v0.6.4",
+   "tag_count": 11,
    "created": "2026-12-21T15:53:01Z",
    "stars": 1,
    "archived": false,
    "license": "MIT",
    "upstream_description": "Turn Anthropic's Rattle language (.rt) into standard Rust Cargo projects. Import a GitHub repo or drop a ZIP, inspect migration blockers by line, and export runnable Rust in your browser (WASM) or offline CLI.",
-   "last_commit": "2026-12-24T08:50:36Z",
-   "latest_tag_commit": "c3a7463a615b42ac476a20f5340f19a39b443fdc"
+   "last_commit": "2026-12-24T11:45:04Z",
+   "latest_tag_commit": "38c1ba1cef5a49014141acebf341aa4a6b8738f7"
   },
   "wurly200a-rattle-demos": {
    "exists": true,
@@ -23587,13 +23589,13 @@
    "repo_id": "R_kgDOWX56uA",
    "default_branch": "main",
    "latest_tag": "v0.4.0",
-   "tag_count": 10,
+   "tag_count": 11,
    "created": "2026-12-18T02:36:56Z",
    "stars": 2,
    "archived": false,
    "license": "MIT",
    "upstream_description": "CLI-first cross-platform UI verification, live VM/device workbench, and 7-OS design conformance engine",
-   "last_commit": "2026-12-23T15:33:44Z",
+   "last_commit": "2026-12-24T12:02:54Z",
    "latest_tag_commit": "e9e1bddccb9615a57f7475bdda11d00c9506bdc1"
   },
   "xiaolai-rattle-on": {
@@ -23607,7 +23609,7 @@
    "archived": false,
    "license": "ISC",
    "upstream_description": "Prove a design with Rattle, design focused tests, and verify real implementations against the same cases.",
-   "last_commit": "2026-12-24T02:01:24Z"
+   "last_commit": "2026-12-24T12:13:42Z"
   },
   "xinweib-exp-rattle-probe": {
    "exists": true,
@@ -23806,7 +23808,7 @@
    "archived": false,
    "license": "none",
    "upstream_description": null,
-   "last_commit": "2026-12-24T09:12:41Z"
+   "last_commit": "2026-12-24T12:44:54Z"
   },
   "ysainikataria12-spec-rattle-dev": {
    "exists": true,
