@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-24T01:17:08Z",
+ "fetched_at": "2026-12-24T01:20:05Z",
  "entries": {
   "0sumtx-rattle-draft-proof": {
    "exists": true,
@@ -1560,7 +1560,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": "A Solana sBPF interpreter, written in Rattle and proved equal to a formal sBPF specification. 0 differences against Agave 4.3.2; faster than Agave's own interpreter.",
-   "last_commit": "2026-12-23T20:20:58Z",
+   "last_commit": "2026-12-24T01:16:07Z",
    "latest_tag_commit": "6fd568f46d4cdd02161ae38ecf0bbd8c6437a68f"
   },
   "bayrameker-witnessplan": {
@@ -1760,7 +1760,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T01:14:35Z",
+   "last_commit": "2026-12-24T01:16:57Z",
    "latest_tag_commit": "a7041dd5e16ea144b6397e6aa8dd697a7ef82b04"
   },
   "billwgong-rattle": {
@@ -1893,7 +1893,7 @@
    "latest_tag": "v1.2.1",
    "tag_count": 18,
    "created": "2026-12-18T20:56:48Z",
-   "stars": 3501,
+   "stars": 3502,
    "archived": false,
    "license": "MIT",
    "upstream_description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
@@ -2120,7 +2120,7 @@
    "archived": false,
    "license": "MIT",
    "upstream_description": "Stolos (Fleet IDE): a local-first coding workspace with approval before edits and proof after every turn.",
-   "last_commit": "2026-12-23T23:05:13Z",
+   "last_commit": "2026-12-24T01:17:21Z",
    "latest_tag_commit": "2bbe20ef781f2d6dcb05afdeec63e4e6468a3713"
   },
   "cb-sigma-cargo-rattle": {
@@ -2464,7 +2464,7 @@
    "archived": false,
    "license": "Apache-2.0",
    "upstream_description": null,
-   "last_commit": "2026-12-24T00:29:12Z",
+   "last_commit": "2026-12-24T01:18:27Z",
    "latest_tag_commit": "7970b09e7f0e4c0d9e68461825229b68158d8511"
   },
   "chuyu112-rattle-mac": {
