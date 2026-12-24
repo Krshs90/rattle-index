@@ -1,5 +1,6 @@
 """Wrapper over the `gh` CLI: REST, paginated REST and GraphQL with retries."""
 
+import datetime
 import json
 import re
 import subprocess
@@ -9,6 +10,10 @@ import time
 _last_search = {"repos": 0.0, "code": 0.0}
 _SEARCH_GAP = {"repos": 2.2, "code": 6.5}
 CALL_TIMEOUT = 90
+WINDOW_MAX = 950
+WINDOW_MIN = datetime.timedelta(hours=1)
+REPO_SEARCH = """query($s:String!,$c:String){search(query:$s,type:REPOSITORY,first:100,after:$c){
+  repositoryCount pageInfo{hasNextPage endCursor} nodes{... on Repository{nameWithOwner}}}}"""
 
 
 def _gh(args, stdin=None):
@@ -101,6 +106,38 @@ def search(kind, q, max_results=1000):
             break
         page += 1
     return items
+
+
+def search_repos(q, since, until=None, field="pushed"):
+    """Full names of every repository matching q whose `field` date is in the window.
+
+    GitHub returns at most 1000 results for a query, so a window with more is halved until each
+    part fits. GraphQL search also has a far larger allowance than REST search.
+    """
+    def moment(x):
+        x = datetime.datetime.fromisoformat(x) if isinstance(x, str) else x
+        return x if x.tzinfo else x.replace(tzinfo=datetime.timezone.utc)
+
+    names = {}
+    windows = [(moment(since), moment(until or datetime.datetime.now(datetime.timezone.utc)))]
+    while windows:
+        start, end = windows.pop()
+        text = f"{q} {field}:{start:%Y-%m-%dT%H:%M:%SZ}..{end:%Y-%m-%dT%H:%M:%SZ}"
+        cursor = None
+        while True:
+            doc = graphql(REPO_SEARCH, partial=True, s=text, **({"c": cursor} if cursor else {}))
+            found = doc["data"]["search"]
+            if cursor is None and found["repositoryCount"] > WINDOW_MAX and end - start > WINDOW_MIN:
+                middle = start + (end - start) / 2
+                windows += [(start, middle), (middle, end)]
+                break
+            for node in found["nodes"]:
+                if node:
+                    names.setdefault(node["nameWithOwner"].lower(), node["nameWithOwner"])
+            if not found["pageInfo"]["hasNextPage"]:
+                break
+            cursor = found["pageInfo"]["endCursor"]
+    return list(names.values())
 
 
 def paginate(path, params=None):
