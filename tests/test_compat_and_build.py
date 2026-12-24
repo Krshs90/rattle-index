@@ -366,6 +366,11 @@ class TestCompatAndBuild(unittest.TestCase):
             self.assertIn(st, build.CI_ICON)
             self.assertIn(f'"{st}"', text)
 
+    def test_every_readme_line_icon_has_a_small_file(self):
+        small = compat.ROOT / build.README_ICON / "small"
+        names = {"star", "warn", "archived", *build.README_TIER_SHORT, *(build.CI_ICON[c] for c in build.README_CI)}
+        self.assertEqual({n for n in names if not (small / f"{n}.svg").exists()}, set())
+
     def test_plan_modes(self):
         m = {"exists": True, "default_branch": "main", "latest_tag": None}
         e_bazel = {"kind": "crate", "repo": "https://github.com/a/b", "build": {"system": "bazel"}}
