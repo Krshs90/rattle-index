@@ -5,7 +5,7 @@ kind = "tool"
 category = "verification-and-auditing"
 tags = ["sarif", "code-scanning", "github-action", "static-analysis", "rust"]
 repo = "https://github.com/Krshs90/rattle-guard"
-description = "Zero-dependency Rust CLI and GitHub Marketplace action that runs 13 static checks across .rt, .antt, Bazel, and verdict axiom files without invoking AnTT. Supports git diff PR mode, TOML overrides, SARIF 2.1.0, and an offline HTML report."
+description = "Flags contracts that promise less than they appear to, and Bazel targets built without their proofs, using 27 text-based rules for .rt, .antt and Bazel files. It never runs Rattle or AnTT, so it proves nothing. It can also compare a branch with its base, write SARIF, and run in a browser."
 platforms = ["linux", "macos", "windows"]
 
 [native]
